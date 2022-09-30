@@ -18,7 +18,6 @@ right-clicking on a supported device will perform that action.
     * Remove (Permission is required)
 
 # Recipes
-## Crafting Tabe
 | Crafting Table | Column 1 | Column 2 | Column 3 | 
 | --- | --- | --- | --- | 
 | Row 1 | RD | RD | RD |
