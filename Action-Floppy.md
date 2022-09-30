@@ -19,12 +19,15 @@ right-clicking on a supported device will perform that action.
 
 # Recipes
 ## Crafting Tabe
-![action_floppy_recipe](https://user-images.githubusercontent.com/47284617/193359333-fcdca2ea-d53c-4242-9e01-dcb4fa187d65.png)
-| AMOUNT | ITEM | TAG |
-| --- | --- | --- |
-| 1 | Magnetic Coated Disk | forge:cctvcraft/items/magnetic_coated_disk |
-| 3 | Iron Ingots | forge:ingots/iron |
-| 5 | Red Dye | forge:dyes/red |
+| Crafting Table | Column 1 | Column 2 | Column 3 | 
+| --- | --- | --- | --- | 
+| Row 1 | RD | RD | RD |
+| Row 2 | RD | MCD | RD |
+| Row 3 | II | II | II |
+
+- II = Iron Ingot
+- RD = Red Dye
+- MCD = Magnetic Coated Disk
 
 # Tags
 * forge:cctvcraft/items/action_floppy_disk    
