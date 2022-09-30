@@ -7,7 +7,7 @@ There are three kinds of cameras all with different view perspectives.
 * Ceiling Camera
 * Small Camera
 
-# Toggling On/Off
+## Toggling On/Off
 Cameras can be turned on and off by snaking and right-clicking on the block.  
 Cameras must be on in order to view the camera.  
 A red pixel will show when the camera is off, or if it the camera is on a green one will show.
