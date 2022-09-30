@@ -21,3 +21,29 @@ Make sure the camera is in the "on" state to copy the camera's location.
 Jammers that are turned on near cameras will temporarily turn off all cameras around them.  
 When the Jammer is turned off or broken the cameras turn back on.
 
+# Overlays
+### 4.0.0 Filter
+There are a few layers of overlays for the camera mode these are filters that display a custom texture over the screen.  
+There is 4 base images these cycle on a 10 tick timer to animate the overlay background.  
+There is then Vignette overlays which indicate the distance of the camera.  
+And then there are mode overlays mainly the night-vision mode that gives a green tint over the screen.
+
+* Vignette Filter Layers
+    * **Layer 1:** _0 to 512 Blocks from the monitor._
+    * **Layer 2:** _513 to 1024 Blocks from the monitor._
+    * **Layer 3:** _1025 to 1536 Blocks from the monitor._
+    * **Layer 4:** _1357 to 2048 Blocks from the monitor._
+    * **OUT OF RANGE:** _2049 and >_
+
+### 3.0.0 Filter
+Based on the camera range the camera will have a specific filter that makes visibility harder to see.  
+Every mode has this filter so it will still happen when using Night Vision Mode.
+
+* Filter Layers
+    * **Layer 1:** _0 to 160 Blocks from the monitor._
+    * **Layer 2:** _161 to 320 Blocks from the monitor._
+    * **Layer 3:** _321 to 640 Blocks from the monitor._
+    * **Layer 4:** _641 to 1280 Blocks from the monitor._
+    * **Layer 5:** _1281 to 2560 Blocks from the monitor._
+    * **Layer 6:** _2561 to 5120 Blocks from the monitor._
+    * **OUT OF RANGE:** _5121 and >_
