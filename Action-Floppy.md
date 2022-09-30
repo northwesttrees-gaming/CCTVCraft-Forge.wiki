@@ -1,8 +1,4 @@
 # Overview
-| ICON | DESCRIPTION |
-| --- | --- |
-| ![action_floppy_icon](https://user-images.githubusercontent.com/47284617/193359140-ac5c5519-1a5d-4cea-b9bc-10ba97aa44de.png) | This tool is used for advanced actions for devices. |
-
 The Action Floppy Disk is used to perform actions for some blocks. 
 Sneaking while right-clicking with the tool will cycle the Action Command selection. 
 right-clicking on a supported device will perform that action.
