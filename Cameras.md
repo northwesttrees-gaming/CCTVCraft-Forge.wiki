@@ -1,7 +1,7 @@
 # Overview
 Cameras are a block that can be linked to monitoring blocks using remote floppy disks and then viewed within a reasonable distance from the monitor.
 
-## Camera Types
+# Camera Types
 There are three kinds of cameras all with different view perspectives.
 * Block Camera
 * Ceiling Camera
