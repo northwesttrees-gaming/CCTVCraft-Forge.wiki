@@ -1,13 +1,13 @@
 # Overview
 Cameras are a block that can be linked to monitoring blocks using remote floppy disks and then viewed within a reasonable distance from the monitor.
 
-# Camera Types
+## Camera Types
 There are three kinds of cameras all with different view perspectives.
 * Block Camera
 * Ceiling Camera
 * Small Camera
 
-## Toggling On/Off
+# Toggling On/Off
 Cameras can be turned on and off by snaking and right-clicking on the block.  
 Cameras must be on in order to view the camera.  
 A red pixel will show when the camera is off, or if it the camera is on a green one will show.
