@@ -19,7 +19,7 @@ The Drone Blade item is used as a crafting resource for some things in CCTV Craf
 - Namespace:
   - cctvcraft
 - Recipe Tag:
-  - cctvcraft:recipe/antenna
+  - cctvcraft:recipe/drone_blade
 
 # NBT
 - None
