@@ -25,6 +25,7 @@ CCTV Craft is a Minecraft Modification. Whether you want to spy on your friend's
 * [Lense](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Lense)
 * [Magnetic Coated Disk](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Magnetic-Coated-Disk)
 * [Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate)
+* [Motor](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Motor)
 
 ## Misc
 * [Advancements](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Advancements)
