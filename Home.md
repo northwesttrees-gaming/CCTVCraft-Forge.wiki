@@ -27,6 +27,7 @@ CCTV Craft is a Minecraft Modification. Whether you want to spy on your friend's
 * [Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate)
 * [Motor](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Motor)
 * [Solar Cell](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Solar-Cell)
+* [Wooden Board](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Wooden-Board)
 
 ## Misc
 * [Advancements](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Advancements)
