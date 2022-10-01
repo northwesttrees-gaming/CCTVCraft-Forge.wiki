@@ -3,7 +3,9 @@
 ## 4.3.0 | Forge 1.18.2 & 1.19.2 | Upcoming Version
 * Added Drones
 * Added new blocks "Drone Charging Station, Solar Panel, 16 Drones"
-* Added Items "Solar Cell, Metal Plate, Wooden Board, Drone Blade, and Motor"
+* Added Items "Solar Cell, Metal Plate, Wooden Board, Drone Blade, Metal Wire, and Motor"
+* Added recipes for new resource items.
+* Added Barbed Wire recipe.
 * Added modes to drones "Night Vision, Flashlight"
 * Added many key binds to drones
 * Added drone actions "Move Block"
@@ -14,15 +16,16 @@
 * Added key binds to move the drone up, down, left, right, forward, and backward.
 * Added key binds to increase the drone movement speed up or down.
 * Added new overlay for drones when controlling them to display energy left in the block.
+* Cleaned up overlays for the original camera view mode to add support for drones.
 * Drones use existing key binds for Modes "M" and exiting camera view "X"
 * Drones have a total of 18 storage slots and 6 ammo slots.
 * Drones will shut off when energy points reach 0.
 * Drones can't fly anywhere other than air blocks.
-* The drone flashlight mode can reach a total of 24 blocks away.
-* Cleaned up overlays for the original camera view mode to add support for drones.
-* The drone action "Move Block" will grab blocks in front of the drone and move them.
-* Solar Panel Blocks will charge better in clear weather while thundering will lower charge.
 * Drones docked on top of charging stations will convert FE into energy points for the drone.
+* Solar Panel Blocks will charge better in clear weather while thundering will lower charge.
+* The drone flashlight mode can reach a total of 24 blocks away.
+* The drone action "Move Block" will grab blocks in front of the drone and move them.
+* Updated recipe group names.
 
 ## 4.2.1 | Forge 1.18.2
 
