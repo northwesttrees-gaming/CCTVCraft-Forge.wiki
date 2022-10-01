@@ -47,3 +47,54 @@ Every mode has this filter so it will still happen when using Night Vision Mode.
     * **Layer 5:** _1281 to 2560 Blocks from the monitor._
     * **Layer 6:** _2561 to 5120 Blocks from the monitor._
     * **OUT OF RANGE:** _5121 and >_
+
+# Recipes
+## Block Camera
+| Crafting Table | Column 1 | Column 2 | Column 3 | 
+| --- | --- | --- | --- | 
+| Row 1 | A | A | A |
+| Row 2 | A | B | A |
+| Row 3 | C | D | C |
+- A = Iron Ingot
+- B = Lense
+- C = Redstone Dust
+- D = Gold Ingot
+### Details
+- Recipe Group:
+  - device_camera_ceiling
+- Namespace:
+  - cctvcraft
+
+## Ceiling Camera
+| Crafting Table | Column 1 | Column 2 | Column 3 | 
+| --- | --- | --- | --- | 
+| Row 1 |  | A |  |
+| Row 2 | A | A | B |
+| Row 3 | C | A | D |
+- A = Iron Ingot
+- B = Gold Ingot
+- C = Lense
+- D = Redstone Dust
+
+### Details
+- Recipe Group:
+  - device_camera_ceiling
+- Namespace:
+  - cctvcraft
+
+## Small Camera
+| Crafting Table | Column 1 | Column 2 | Column 3 | 
+| --- | --- | --- | --- | 
+| Row 1 |  | A |  |
+| Row 2 | B | C | B |
+| Row 3 |  | D |  |
+- A = Gold Ingot
+- B = Iron Ingot
+- C = Lense
+- D = Redstone Dust
+
+### Details
+- Recipe Group:
+  - device_camera_small
+- Namespace:
+  - cctvcraft
