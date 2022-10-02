@@ -23,29 +23,31 @@ Barbed Wire was added in beta 4.1.0. Barbed wire is a block that can be placed d
 | Recipe Group | barbed_wire |
 
 # Properties
-- Rotation: Player-side S/W/N/E
-- Transparency type: Cutout
-- Water logging: true
-- Hardness: 10
-- Resistance: 25
-- Can Wal though the block: true
+- Rotation: Player-side D/U/N/S/W/E
+- Transparency type: Solid
+- Water logging: false
+- Hardness: 5
+- Resistance: 15
+- Can Wal though the block: false
 - Tool to break: Pickaxe
 - Tool harvest level: Iron
 - Requires tool: true
-- Sound: Chain
-- Drop: it's self
+- Sound: Metal
+- Drop: Camera Block Off
 - Creative tab: CCTV Craft
 - Tickrate: 1
-- Map color: Iron
-- Piston Reaction: Block
-- Ai Pathfinding: Blocked
+- Map color: QUARTZ
+- Piston Reaction: BLOCK
+- Ai Pathfinding: BLOCKED
 - Tile entity: true
 - Generation: none
 
 # Tags
 | Type | Tag |
 | --- | --- |
-| Block / Item | cctvcraft:barbed_wire |
+| Block / Item | cctvcraft:cameras/camera_block |
+| Block / Item | cctvcraft:cameras/camera_block/off |
+| Block / Item | cctvcraft:cameras/camera_block/on |
 
 # Notes
 - Barbed wire did not have a recipe until version 4.3.0.
