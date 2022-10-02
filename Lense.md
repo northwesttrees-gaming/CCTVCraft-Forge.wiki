@@ -10,16 +10,16 @@ The Lense item is used as a crafting resource for some things in CCTV Craft.
 - A = Iron Nugget
 - B = Glass
 
-## Uses
-- Cameras
+### Recipe tags
+- A: cctvcraft:recipe/iron_nugget
+- B: cctvcraft:recipe/glass
 
-## Details
-- Recipe Group:
-  - resource_lense
-- Namespace:
-  - cctvcraft
-- Recipe Tag:
-  - cctvcraft:recipe/lense
+### Namespace
+- cctvcraft
 
-# NBT
-- None
+### Recipe group
+- lense
+
+# Tags
+### Item tags
+- cctvcraft:recipe/lense
