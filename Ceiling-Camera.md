@@ -47,3 +47,6 @@ This is a sub-page of the wiki page for [cameras](https://github.com/northwesttr
 | Block / Item | cctvcraft:cameras/ceiling_camera |
 | Block / Item | cctvcraft:cameras/ceiling_camera/off |
 | Block / Item | cctvcraft:cameras/ceiling_camera/on |
+| Block / Item | cctvcraft:cameras |
+| Block / Item | cctvcraft:cameras/off |
+| Block / Item | cctvcraft:cameras/on |
