@@ -22,19 +22,44 @@ When Jammer were on and turned off cameras will automatically go back to the def
 | Row 1 |  | A |  |
 | Row 2 | B | C | B |
 | Row 3 | B | D | B |
-- A = Antenna
-- B = Iron Ingot
-- C = Redstone Dust
-- D = Gold Ingot
 
-### Recipe tags
-- A: cctvcraft:recipe/antenna
-- B: cctvcraft:recipe/iron_ingot
-- C: cctvcraft:recipe/redstone_dust
-- D: cctvcraft:recipe/gold_ingot
+| ID | Name | Tag |
+| --- | --- | --- |
+| A | Antenna | cctvcraft:recipe/antenna |
+| B | Iron Ingot | ctvcraft:recipe/iron_ingot |
+| C | Redstone Dust | cctvcraft:recipe/redstone_dust |
+| D | Gold Ingot | cctvcraft:recipe/gold_ingot |
 
-### Recipe namespace
-- cctvcraft
+| Information | Value |
+| --- | --- |
+| Namespace | cctvcraft |
+| Recipe Group | jammer |
 
-### Recipe group
-- jammer
+# Properties
+- Rotation: Player-side D/U/N/S/W/E
+- Transparency type: Cutout
+- Water logging: true
+- Material: IRON
+- Hardness: 10
+- Resistance: 25
+- Can Wal though the block: false
+- Tool to break: Pickaxe
+- Tool harvest level: Stone
+- Requires tool: true
+- Sound: METAL
+- Drop: it's self
+- Creative tab: CCTV Craft
+- Tickrate: 1
+- Map color: IRON
+- Piston Reaction: BLOCK
+- Ai Pathfinding: DEFAULT
+- Tile entity: true
+- Generation: none
+
+# Tags
+| Type | Tag |
+| --- | --- |
+| Block / Item | cctvcraft:jammer |
+
+# Notes
+- Tags were added in 4.3.0.
