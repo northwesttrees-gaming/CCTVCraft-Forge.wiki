@@ -5,7 +5,7 @@ Cameras are a block that can be linked to monitoring blocks using remote floppy 
 There are three kinds of cameras all with different view perspectives.
 * [Block Camera](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Camera-Block)
 * [Ceiling Camera](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Ceiling-Camera)
-* Small Camera
+* [Small Camera](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Small-Camera)
 
 # Toggling on/off
 Cameras can be turned on and off by snaking and right-clicking on the block.  
