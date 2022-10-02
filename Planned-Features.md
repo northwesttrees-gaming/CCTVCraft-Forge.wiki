@@ -1,17 +1,23 @@
 # Proximity Scanner
-- Can detect specific animals
-- Can detect specific mobs
-- Can detect specific players
-- The range can be adjusted
-- The block can be linked to Alarm Systems, Jammers, and Dynamite.
-- Uses Sensor for the main crafting resource.
+- Can toggle animal detection on/off
+- Can toggle mob detection on/off
+- Can toggle player detection on/off
+- Can toggle member detection on/off
+- Can toggle owner detection on/off
+- Can toggle drone detection on/off
+- Can control the distance for detection.
+- Can control the size of detection.
+- Can enable/disable Redstone signal on detection.
+- Can be linked to Jammers, Dynomite, and Alarm Systems.
+- Permission support.
 
 # Alarm
-- Can play a sound when the block is in the on the state.
-- Uses custom sounds.
-- A few options for sounds to be played.
-- Has three inputs for Alarm Systems that can play their own sounds.
-- Uses speakers for main crafting resource
+- When on, the block will play a sound loop.
+- Groups of alarms can be linked to Alarm Systems
+- Block listens to Alarm Systems when linked to them.
+- Block can be triggered with Redstone.
+- A few sounds to pick from.
+- New crafting resources called speakers for this block.
 
 # Alarm System
 - Can link to one or more Alarms
