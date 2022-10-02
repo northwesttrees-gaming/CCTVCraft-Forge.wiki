@@ -49,7 +49,7 @@ Every mode has this filter so it will still happen when using Night Vision Mode.
     * **OUT OF RANGE:** _5121 and >_
 
 # Recipes
-## Block Camera
+## Camera Block
 | Crafting Table | Column 1 | Column 2 | Column 3 | 
 | --- | --- | --- | --- | 
 | Row 1 | A | A | A |
@@ -59,11 +59,18 @@ Every mode has this filter so it will still happen when using Night Vision Mode.
 - B = Lense
 - C = Redstone Dust
 - D = Gold Ingot
-### Details
-- Recipe Group:
-  - device_camera_ceiling
-- Namespace:
-  - cctvcraft
+
+### Recipe tags
+- A: cctvcraft:recipe/iron_ingot
+- B: cctvcraft:recipe/lense
+- C: cctvcraft:recipe/redstone_dust
+- D: cctvcraft:recipe/gold_ingot
+
+### Namespace
+- cctvcraft
+
+### Recipe group
+- camera_block
 
 ## Ceiling Camera
 | Crafting Table | Column 1 | Column 2 | Column 3 | 
@@ -76,11 +83,17 @@ Every mode has this filter so it will still happen when using Night Vision Mode.
 - C = Lense
 - D = Redstone Dust
 
-### Details
-- Recipe Group:
-  - device_camera_ceiling
-- Namespace:
-  - cctvcraft
+### Recipe tags
+- A: cctvcraft:recipe/iron_ingot
+- B: cctvcraft:recipe/gold_ingot
+- C: cctvcraft:recipe/lense
+- D: cctvcraft:recipe/redstone_dust
+
+### Namespace
+- cctvcraft
+
+### Recipe group
+- ceiling_camera
 
 ## Small Camera
 | Crafting Table | Column 1 | Column 2 | Column 3 | 
@@ -93,8 +106,14 @@ Every mode has this filter so it will still happen when using Night Vision Mode.
 - C = Lense
 - D = Redstone Dust
 
-### Details
-- Recipe Group:
-  - device_camera_small
-- Namespace:
-  - cctvcraft
+### Recipe tags
+- A: cctvcraft:recipe/gold_ingot
+- B: cctvcraft:recipe/iron_ingot
+- C: cctvcraft:recipe/lense
+- D: cctvcraft:recipe/redstone_dust
+
+### Namespace
+- cctvcraft
+
+### Recipe group
+- small_camera
