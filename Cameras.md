@@ -49,25 +49,6 @@ Every mode has this filter so it will still happen when using Night Vision Mode.
     * **OUT OF RANGE:** _5121 and >_
 
 # Recipes
-## Camera Block
-| Crafting Table | Column 1 | Column 2 | Column 3 | 
-| --- | --- | --- | --- | 
-| Row 1 | A | A | A |
-| Row 2 | A | B | A |
-| Row 3 | C | D | C |
-
-| ID | Name | Tag |
-| --- | --- | --- |
-| A | Iron Ingot | cctvcraft:recipe/iron_ingot |
-| B | Lense | cctvcraft:recipe/lense |
-| C | Redstone Dust | cctvcraft:recipe/redstone_dust |
-| D | Gold Ingot | cctvcraft:recipe/gold_ingot |
-
-| Information | Value |
-| --- | --- |
-| Namespace | cctvcraft |
-| Recipe Group | camera_block |
-
 ## Ceiling Camera
 | Crafting Table | Column 1 | Column 2 | Column 3 | 
 | --- | --- | --- | --- | 
