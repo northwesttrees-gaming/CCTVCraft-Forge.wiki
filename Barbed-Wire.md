@@ -1,6 +1,5 @@
 # Overview
-Barbed Wire was added in beta 4.1.0. Barbed wire is a block that can be placed down that connects to other barbed wire blocks.  
-The block deals damage to the entity that comes in contact with the block.
+Barbed Wire was added in beta 4.1.0. Barbed wire is a block that can be placed down that connects to other barbed wire blocks. The block deals damage to the entity that comes in contact with the block.
 
 # Recipes
 > Currently this block is not craftable. This will be fixed in 4.3.0
