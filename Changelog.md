@@ -2,6 +2,7 @@
 
 ## 4.3.0 | Forge 1.18.2 & 1.19.2 | Upcoming Version
 * Added Drones
+* Added Gun projectiles
 * Added new blocks "Drone Charging Station, Solar Panel, 16 Drones"
 * Added Items "Solar Cell, Metal Plate, Wooden Board, Drone Blade, Metal Wire, and Motor"
 * Added recipes for new resource items.
