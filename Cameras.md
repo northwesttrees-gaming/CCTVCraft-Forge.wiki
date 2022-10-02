@@ -55,22 +55,18 @@ Every mode has this filter so it will still happen when using Night Vision Mode.
 | Row 1 | A | A | A |
 | Row 2 | A | B | A |
 | Row 3 | C | D | C |
-- A = Iron Ingot
-- B = Lense
-- C = Redstone Dust
-- D = Gold Ingot
 
-### Recipe tags
-- A: cctvcraft:recipe/iron_ingot
-- B: cctvcraft:recipe/lense
-- C: cctvcraft:recipe/redstone_dust
-- D: cctvcraft:recipe/gold_ingot
+| ID | Name | Tag |
+| --- | --- | --- |
+| A | Iron Ingot | cctvcraft:recipe/iron_ingot |
+| B | Lense | cctvcraft:recipe/lense |
+| C | Redstone Dust | cctvcraft:recipe/redstone_dust |
+| D | Gold Ingot | cctvcraft:recipe/gold_ingot |
 
-### Namespace
-- cctvcraft
-
-### Recipe group
-- camera_block
+| Information | Value |
+| --- | --- |
+| Namespace | cctvcraft |
+| Recipe Group | camera_block |
 
 ## Ceiling Camera
 | Crafting Table | Column 1 | Column 2 | Column 3 | 
@@ -78,22 +74,18 @@ Every mode has this filter so it will still happen when using Night Vision Mode.
 | Row 1 |  | A |  |
 | Row 2 | A | A | B |
 | Row 3 | C | A | D |
-- A = Iron Ingot
-- B = Gold Ingot
-- C = Lense
-- D = Redstone Dust
 
-### Recipe tags
-- A: cctvcraft:recipe/iron_ingot
-- B: cctvcraft:recipe/gold_ingot
-- C: cctvcraft:recipe/lense
-- D: cctvcraft:recipe/redstone_dust
+| ID | Name | Tag |
+| --- | --- | --- |
+| A | Iron Ingot | cctvcraft:recipe/iron_ingot |
+| B | Gold Ingot | cctvcraft:recipe/gold_ingot |
+| C | Lense | cctvcraft:recipe/lense |
+| D | Redstone Dust | cctvcraft:recipe/redstone_dust |
 
-### Namespace
-- cctvcraft
-
-### Recipe group
-- ceiling_camera
+| Information | Value |
+| --- | --- |
+| Namespace | cctvcraft |
+| Recipe Group | ceiling_camera |
 
 ## Small Camera
 | Crafting Table | Column 1 | Column 2 | Column 3 | 
@@ -101,19 +93,15 @@ Every mode has this filter so it will still happen when using Night Vision Mode.
 | Row 1 |  | A |  |
 | Row 2 | B | C | B |
 | Row 3 |  | D |  |
-- A = Gold Ingot
-- B = Iron Ingot
-- C = Lense
-- D = Redstone Dust
 
-### Recipe tags
-- A: cctvcraft:recipe/gold_ingot
-- B: cctvcraft:recipe/iron_ingot
-- C: cctvcraft:recipe/lense
-- D: cctvcraft:recipe/redstone_dust
+| ID | Name | Tag |
+| --- | --- | --- |
+| A | Gold Ingot | cctvcraft:recipe/gold_ingot |
+| B | Iron Ingot | cctvcraft:recipe/iron_ingot |
+| C | Lense | cctvcraft:recipe/lense |
+| D | Redstone Dust | cctvcraft:recipe/redstone_dust |
 
-### Namespace
-- cctvcraft
-
-### Recipe group
-- small_camera
+| Information | Value |
+| --- | --- |
+| Namespace | cctvcraft |
+| Recipe Group | small_camera |
