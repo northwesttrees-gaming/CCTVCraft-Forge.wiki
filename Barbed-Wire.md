@@ -7,9 +7,10 @@ The block deals damage to the entity that comes in contact with the block.
 
 | Crafting Table | Column 1 | Column 2 | Column 3 | 
 | --- | --- | --- | --- | 
-| Row 1 | ? | ? | ? |
-| Row 2 | ? | ? | ? |
-| Row 3 | ? | ? | ? |
+| Row 1 |  | A |  |
+| Row 2 | A |  | A |
+| Row 3 |  | A |  |
+- A = Metal Wire
 
 # Damage
 - Entities will take damage when they collide inside the block.  
