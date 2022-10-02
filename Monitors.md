@@ -65,19 +65,53 @@ You can toggle this mod using the key bind M.
 | Row 1 | A | A | A |
 | Row 2 | B | C | D |
 | Row 3 | A | A | A |
-- A = Iron Ingot
-- B = Display
-- C = Redstone Dust
-- D = Gold Ingot
 
-### Recipe tags
-- A: cctvcraft:recipe/iron_ingot
-- B: cctvcraft:recipe/display
-- C: cctvcraft:recipe/redstone_dust
-- D: cctvcraft:recipe/gold_ingot
+| ID | Name | Tag |
+| --- | --- | --- |
+| A | Iron Ingot | cctvcraft:recipe/iron_ingot |
+| B | Lense | cctvcraft:recipe/display |
+| C | Redstone Dust | cctvcraft:recipe/redstone_dust |
+| D | Gold Ingot | cctvcraft:recipe/gold_ingot |
 
-### Recipe namespace
-- cctvcraft
+| Information | Value |
+| --- | --- |
+| Namespace | cctvcraft |
+| Recipe Group | monitor |
 
-### Recipe group
-- monitor
+# Properties
+- Rotation: Player-side S/W/N/E
+- Transparency type: CUTOUT
+- Water logging: true
+- Material: IRON
+- Hardness: 5
+- Resistance: 15
+- Can Wal though the block: false
+- Tool to break: Pickaxe
+- Tool harvest level: Iron
+- Requires tool: true
+- Sound: METAL
+- Drop: Monitor Off
+- Creative tab: CCTV Craft
+- Tickrate: 1
+- Map color: IRON
+- Piston Reaction: BLOCK
+- Ai Pathfinding: BLOCKED
+- Tile entity: true
+- Generation: none
+
+# Inventory
+- Enabled
+- 6 Slots (0-5)
+- Max Stack Size (64)
+- Drop Items (true)
+- GUI (none)
+
+# Tags
+| Type | Tag |
+| --- | --- |
+| Block / Item | cctvcraft:monitors/monitor |
+| Block / Item | cctvcraft:monitors/monitor/off |
+| Block / Item | cctvcraft:monitors/monitor/on |
+| Block / Item | cctvcraft:monitors |
+| Block / Item | cctvcraft:monitors/off |
+| Block / Item | cctvcraft:monitors/on |
