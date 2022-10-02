@@ -24,6 +24,7 @@ This is a sub-page of the wiki page for [cameras](https://github.com/northwesttr
 - Rotation: Player-side D/U/N/S/W/E
 - Transparency type: Solid
 - Water logging: false
+- Material: IRON
 - Hardness: 5
 - Resistance: 15
 - Can Wal though the block: false
