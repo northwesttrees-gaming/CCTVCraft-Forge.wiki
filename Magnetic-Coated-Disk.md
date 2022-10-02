@@ -7,19 +7,14 @@ The Magnetic Coated Disk item is used as a crafting resource for some things in 
 | Row 1 |  | A |  |
 | Row 2 | A | B | A |
 | Row 3 |  | A |  |
-- A = Iron Ingot
-- B = Redstone Dust
 
-## Uses
-- Monitors
+| ID | Name | Tag |
+| --- | --- | --- |
+| A | Iron Ingot | cctvcraft:recipe/iron_ingot |
+| B | Redstone Dust | cctvcraft:recipe/redstone_dust |
 
-## Details
-- Recipe Group:
-  - resource_magnetic_coated_disk
-- Namespace:
-  - cctvcraft
-- Recipe Tag:
-  - cctvcraft:recipe/magnetic_coated_disk
-
-# NBT
-- None
+| Information | Value |
+| --- | --- |
+| Namespace | cctvcraft |
+| Recipe Group | magnetic_coated_disk |
+| Recipe Tag | cctvcraft:recipe/magnetic_coated_disk |
