@@ -10,16 +10,16 @@ The Drone Blade item is used as a crafting resource for some things in CCTV Craf
 - A = Metal Plate
 - B = Motor
 
-## Uses
-- Drones
+### Recipe tags
+- A: cctvcraft:recipe/metal_plate
+- B: cctvcraft:recipe/motor
 
-## Details
-- Recipe Group:
-  - resource_drone_blade
-- Namespace:
-  - cctvcraft
-- Recipe Tag:
-  - cctvcraft:recipe/drone_blade
+### Namespace
+- cctvcraft
 
-# NBT
-- None
+### Recipe group
+- drone_blade
+
+# Tags
+### Item tags
+- cctvcraft:recipe/drone_blade
