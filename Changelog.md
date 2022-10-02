@@ -10,6 +10,7 @@
 * Added modes to drones "Night Vision, Flashlight"
 * Added many key binds to drones
 * Added drone actions "Move Block"
+* Added support for permission cards for drones.
 * Added tags for new recipes
 * Added new recipes
 * Added drone inventory screen
@@ -23,6 +24,7 @@
 * Drones will shut off when energy points reach 0.
 * Drones can't fly anywhere other than air blocks.
 * Drones docked on top of charging stations will convert FE into energy points for the drone.
+* Permission Cards now use a block tag for allowed blocks.
 * Solar Panel Blocks will charge better in clear weather while thundering will lower charge.
 * The drone flashlight mode can reach a total of 24 blocks away.
 * The drone action "Move Block" will grab blocks in front of the drone and move them.
