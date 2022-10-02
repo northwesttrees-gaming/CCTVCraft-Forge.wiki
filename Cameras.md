@@ -3,7 +3,7 @@ Cameras are a block that can be linked to monitoring blocks using remote floppy 
 
 # Camera types
 There are three kinds of cameras all with different view perspectives.
-* Block Camera
+* [Block Camera](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Camera-Block)
 * Ceiling Camera
 * Small Camera
 
