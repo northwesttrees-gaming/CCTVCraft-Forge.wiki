@@ -42,5 +42,10 @@ Barbed Wire was added in beta 4.1.0. Barbed wire is a block that can be placed d
 - Tile entity: true
 - Generation: none
 
+# Tags
+| Type | Tag |
+| --- | --- |
+| Block / Item | cctvcraft:barbed_wire |
+
 # Notes
 - Barbed wire did not have a recipe until version 4.3.0.
