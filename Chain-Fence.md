@@ -12,23 +12,20 @@ Barbed wire can be placed on top of the fence to deal damage to entities that tr
 | Row 1 | A |  | A |
 | Row 2 |  | A |  |
 | Row 3 | A |  | A |
-- A = Metal Wire
 
-### Recipe tags
-- A: cctvcraft:recipe/metal_wire
+| ID | Name | Tag |
+| --- | --- | --- |
+| A | Metal Wire | cctvcraft:recipe/metal_wire |
 
-### Recipe namespace
-- cctvcraft
-
-### Recipe group
-- chain_fence
+| Information | Value |
+| --- | --- |
+| Namespace | cctvcraft |
+| Recipe Group | chain_fence |
 
 # Tags
-### Block tags
-- cctvcraft:chain_fence
-
-### Item tags
-- cctvcraft:chain_fence
+| Type | Tag |
+| --- | --- |
+| Block / Item | cctvcraft:chain_fence |
 
 # Notes
 - Before 4.3.0 Metal Wire was Iron Ingots.
