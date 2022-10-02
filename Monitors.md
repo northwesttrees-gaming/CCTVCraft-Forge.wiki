@@ -58,3 +58,26 @@ Commands should look like the below.
 ### Camera modes
 At the moment there is only a night vision mode for camera views.  
 You can toggle this mod using the key bind M.
+
+# Recipes
+| Crafting Table | Column 1 | Column 2 | Column 3 | 
+| --- | --- | --- | --- | 
+| Row 1 | A | A | A |
+| Row 2 | B | C | D |
+| Row 3 | A | A | A |
+- A = Iron Ingot
+- B = Display
+- C = Redstone Dust
+- D = Gold Ingot
+
+### Recipe tags
+- A: cctvcraft:recipe/iron_ingot
+- B: cctvcraft:recipe/display
+- C: cctvcraft:recipe/redstone_dust
+- D: cctvcraft:recipe/gold_ingot
+
+### Recipe namespace
+- cctvcraft
+
+### Recipe group
+- monitor
