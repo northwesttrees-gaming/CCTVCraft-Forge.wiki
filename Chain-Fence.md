@@ -26,6 +26,7 @@ Barbed wire can be placed on top of the fence to deal damage to entities that tr
 - Rotation: Player-side S/W/N/E
 - Transparency type: Cutout
 - Water logging: true
+- Material: IRON
 - Hardness: 5
 - Resistance: 6
 - Can Wal though the block: false
