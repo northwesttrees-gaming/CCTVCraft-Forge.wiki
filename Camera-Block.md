@@ -46,3 +46,6 @@ This is a sub-page of the wiki page for [cameras](https://github.com/northwesttr
 | Block / Item | cctvcraft:cameras/camera_block |
 | Block / Item | cctvcraft:cameras/camera_block/off |
 | Block / Item | cctvcraft:cameras/camera_block/on |
+| Block / Item | cctvcraft:cameras |
+| Block / Item | cctvcraft:cameras/off |
+| Block / Item | cctvcraft:cameras/on |
