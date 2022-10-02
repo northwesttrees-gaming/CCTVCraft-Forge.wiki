@@ -22,6 +22,26 @@ Barbed wire can be placed on top of the fence to deal damage to entities that tr
 | Namespace | cctvcraft |
 | Recipe Group | chain_fence |
 
+# Properties
+- Rotation: Player-side S/W/N/E
+- Transparency type: Cutout
+- Water logging: true
+- Hardness: 5
+- Resistance: 6
+- Can Wal though the block: false
+- Tool to break: Pickaxe
+- Tool harvest level: Stone
+- Requires tool: true
+- Sound: Metal
+- Drop: it's self
+- Creative tab: CCTV Craft
+- Tickrate: 1
+- Map color: Iron
+- Piston Reaction: BLOCK
+- Ai Pathfinding: FENCE
+- Tile entity: false
+- Generation: none
+
 # Tags
 | Type | Tag |
 | --- | --- |
