@@ -12,16 +12,15 @@ Barbed Wire was added in beta 4.1.0. Barbed wire is a block that can be placed d
 | Row 1 |  | A |  |
 | Row 2 | A |  | A |
 | Row 3 |  | A |  |
-- A = Metal Wire
 
-### Recipe tags
-- A: cctvcraft:recipe/metal_wire
+| ID | Name | Tag |
+| --- | --- | --- |
+| A | Metal Wire | cctvcraft:recipe/metal_wire |
 
-### Recipe namespace
-- cctvcraft
-
-### Recipe group
-- barbed_wire
+| Information | Value |
+| --- | --- |
+| Namespace | cctvcraft |
+| Recipe Group | barbed_wire |
 
 # Properties
 - Rotation: Player-side S/W/N/E
