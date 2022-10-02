@@ -7,7 +7,8 @@ The Metal Wire item is used as a crafting resource for some things in CCTV Craft
 | Row 1 |  | A |  |
 | Row 2 |  | B |  |
 | Row 3 |  | A |  |
-- A = Heavy weighted pressure plate
+- A = Wooden Board
+- B = Metal Plate
 
 ### Recipe tags
 - A: cctvcraft:recipe/wooden_board
@@ -22,6 +23,3 @@ The Metal Wire item is used as a crafting resource for some things in CCTV Craft
 # Tags
 ### Item tags
 - cctvcraft:recipe/metal_wire
-
-# NBT
-- None
