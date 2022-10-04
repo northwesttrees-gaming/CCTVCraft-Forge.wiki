@@ -2,6 +2,7 @@
 
 ## 4.3.0 | Forge 1.18.2 & 1.19.2 | Upcoming Version
 * Added Drones
+* Added CCTV Craft Tools, Items, and Blocks Creative Tabs
 * Added Gun projectiles
 * Added new blocks "Drone Charging Station, Solar Panel, 16 Drones"
 * Added Items "Solar Cell, Metal Plate, Wooden Board, Drone Blade, Metal Wire, and Motor"
@@ -24,12 +25,15 @@
 * Drones will shut off when energy points reach 0.
 * Drones can't fly anywhere other than air blocks.
 * Drones docked on top of charging stations will convert FE into energy points for the drone.
+* Moved items and blocks from the old creative tab to the new ones.
 * Permission Cards now use a block tag for allowed blocks.
+* Removed original creative tab.
 * Solar Panel Blocks will charge better in clear weather while thundering will lower charge.
 * The drone flashlight mode can reach a total of 24 blocks away.
 * The drone action "Move Block" will grab blocks in front of the drone and move them.
 * Updated recipe group names.
 * Fixed issue with previous camera button when six cameras are stored.
+* Fixed an issue with flashlight crashing the game due to sync mismatch.
 
 ## 4.2.1 | Forge 1.18.2
 
