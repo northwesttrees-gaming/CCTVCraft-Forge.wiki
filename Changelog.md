@@ -36,9 +36,11 @@
 * The drone flashlight mode can reach a total of 24 blocks away.
 * The drone action "Move Block" will grab blocks in front of the drone and move them.
 * Updated recipe group names.
+* Updated and added some confirmation messages for blocks and items.
 * Fixed issue with the previous camera button when six cameras are stored.
 * Fixed an issue with the flashlight crashing the game due to a sync mismatch.
 * Fixed an issue where zooming was possible behind the camera in some cases.
+* Fixed issue where inventories were cleared.
 
 ## 4.2.1 | Forge 1.18.2
 
