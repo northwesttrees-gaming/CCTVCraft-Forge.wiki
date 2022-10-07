@@ -38,6 +38,7 @@
 * Updated recipe group names.
 * Fixed issue with the previous camera button when six cameras are stored.
 * Fixed an issue with the flashlight crashing the game due to a sync mismatch.
+* Fixed an issue where zooming was possible behind the camera in some cases.
 
 ## 4.2.1 | Forge 1.18.2
 
