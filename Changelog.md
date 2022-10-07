@@ -4,21 +4,25 @@
 * Added Drones
 * Added CCTV Craft Tools, Items, and Blocks Creative Tabs
 * Added Gun projectiles
+* Added Bomb projectiles
 * Added new blocks "Drone Charging Station, Solar Panel, 16 Drones"
 * Added Items "Solar Cell, Metal Plate, Wooden Board, Drone Blade, Metal Wire, and Motor"
 * Added recipes for new resource items.
 * Added Barbed Wire recipe.
 * Added modes to drones "Night Vision, Flashlight"
 * Added many key binds to drones
-* Added drone actions "Move Block"
+* Added drone actions "Move Block, Break Block, Place Block, Gun, and Bomb"
+* Added support to use the Name USB to name drones.
 * Added support for permission cards for drones.
 * Added tags for new recipes
 * Added new recipes
 * Added drone inventory screen
-* Added key bind to rotate drones left or right.
+* Added key binds for drone slot selection.
+* Added key binds to rotate drones left or right.
 * Added key binds to move the drone up, down, left, right, forward, and backward.
 * Added key binds to increase the drone movement speed up or down.
-* Added new overlay for drones when controlling them to display energy left in the block.
+* Added new overlay for drones when controlling them
+* Added new overlay icons for drones
 * Cleaned up overlays for the original camera view mode to add support for drones.
 * Drones use existing key binds for Modes "M" and exiting camera view "X"
 * Drones have a total of 18 storage slots and 6 ammo slots.
@@ -32,8 +36,8 @@
 * The drone flashlight mode can reach a total of 24 blocks away.
 * The drone action "Move Block" will grab blocks in front of the drone and move them.
 * Updated recipe group names.
-* Fixed issue with previous camera button when six cameras are stored.
-* Fixed an issue with flashlight crashing the game due to sync mismatch.
+* Fixed issue with the previous camera button when six cameras are stored.
+* Fixed an issue with the flashlight crashing the game due to a sync mismatch.
 
 ## 4.2.1 | Forge 1.18.2
 
