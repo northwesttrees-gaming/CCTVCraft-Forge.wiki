@@ -1,6 +1,9 @@
 # BETA
 
-## 4.3.0 | Forge 1.18.2 & 1.19.2 | Upcoming Version
+## 4.4.0 | Forge 1.19.2 | Upcoming Version
+* Ported to Minecraft Forge 1.19.2 (planned)
+
+## 4.3.0 | Forge 1.18.2 | Upcoming Version
 * Added Drones
 * Added CCTV Craft Tools, Items, and Blocks Creative Tabs
 * Added Gun projectiles
