@@ -4,28 +4,29 @@
 * Ported to Minecraft Forge 1.19.2 (planned)
 
 ## 4.3.0 | Forge 1.18.2 | Upcoming Version
-* Added Drones
-* Added CCTV Craft Tools, Items, and Blocks Creative Tabs
-* Added Gun projectiles
-* Added Bomb projectiles
-* Added new blocks of Drone Charging Station, Solar Panel, 16 Drones
-* Added Items Solar Cell, Metal Plate, Wooden Board, Drone Blade, Metal Wire, and Motor
-* Added recipes for new resource items
-* Added Barbed Wire recipe
-* Added modes to drones Night Vision, Flashlight
-* Added many key binds to drones
-* Added drone actions Move Block, Break Block, Place Block, Gun, and Bomb
+
+* Added blocks of Drone Charging Station, Solar Panel, 16 Drones
+* Added creative tabs
+* Added drone blocks
+* Added drone actions
+* Added drone bomb projectiles and entities
+* Added drone controller
+* Added drone gun projectiles
+* Added drone inventory screen
+* Added drone key binds
+* Added drone key binds for movement
+* Added drone key binds for movement speed
+* Added drone key binds for slot selection
+* Added drone key binds to rotate drones left or right
+* Added drone modes for Night Vision, Flashlight
+* Added drone overlay
+* Added drone overlay icons for drone mode
+* Added many new recipes
+* Added more resource items
+* Added recipe for Barbed Wire
 * Added support to use the Name USB to name drones
 * Added support for permission cards for drones
 * Added tags for new recipes
-* Added new recipes
-* Added drone inventory screen
-* Added key binds for drone slot selection
-* Added key binds to rotate drones left or right
-* Added key binds to move the drone up, down, left, right, forward, and backward
-* Added key binds to increase the drone movement speed up or down
-* Added new overlay for drones when controlling them
-* Added new overlay icons for drones
 * Cleaned up overlays for the original camera view mode to add support for drones
 * Drone blades will stop moving when the block is off
 * Drones use existing key binds for Modes M and exiting camera view X
@@ -38,13 +39,15 @@
 * Removed original creative tab
 * Solar Panel Blocks will charge better in clear weather while thundering will lower the charge
 * The drone flashlight mode can reach a total of 24 blocks away
-* The drone action "Move Block" will grab blocks in front of the drone and move them
-* Updated recipe group names
+* The drone action Move Block will grab blocks in front of the drone and move them
 * Updated and added some confirmation messages for blocks and items
-* Fixed issue with the previous camera button when six cameras were stored
-* Fixed an issue with the flashlight crashing the game due to a sync mismatch
+* Updated some recipe group names
+* Updated some recipe tags
 * Fixed an issue where zooming was possible behind the camera in some cases
+* Fixed an issue with the flashlight crashing the game due to a sync mismatch
 * Fixed issue where inventories were cleared
+* Fixed issue with the previous camera button when six cameras were stored
+
 
 ## 4.2.1 | Forge 1.18.2
 
