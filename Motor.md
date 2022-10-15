@@ -7,19 +7,20 @@ The Motor item is used as a crafting resource for some things in CCTV Craft.
 | Row 1 |  | A |  |
 | Row 2 | A | B | A |
 | Row 3 |  | A |  |
-- A = Metal Plate
-- B = Copper Ingot
 
-## Uses
-- Drone Blades
+| ID | Name | Tag |
+| --- | --- | --- |
+| A | Metal Plate | cctvcraft:recipe/metal_plate |
+| B | Copper Ingot | cctvcraft:recipe/copper_ingot |
 
-## Details
-- Recipe Group:
-  - resource_motor
-- Namespace:
-  - cctvcraft
-- Recipe Tag:
-  - cctvcraft:recipe/motor
+| Information | Value |
+| --- | --- |
+| Namespace | cctvcraft |
+| Recipe Group | motor |
+
+# Tags
+### Recipe Tag:
+- cctvcraft:recipe/motor
 
 # NBT
 - None
