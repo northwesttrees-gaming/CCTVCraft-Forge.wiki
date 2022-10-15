@@ -7,18 +7,16 @@ The Display item is used as a crafting resource for some things in CCTV Craft.
 | Row 1 | A | A | A |
 | Row 2 | A | B | A |
 | Row 3 | A | A | A |
-- A = Iron Nugget
-- B = Glass
 
-### Recipe tags
-- A: cctvcraft:recipe/iron_nugget
-- B: cctvcraft:recipe/glass
+| ID | Name | Tag |
+| --- | --- | --- |
+| A | Iron Nugget | cctvcraft:recipe/iron_nugget |
+| B | Glass | cctvcraft:recipe/glass |
 
-### Namespace
-- cctvcraft
-
-### Recipe group
-- display
+| Information | Value |
+| --- | --- |
+| Namespace | cctvcraft |
+| Recipe Group | display |
 
 # Tags
 ### Item tags
