@@ -8,21 +8,20 @@ The axe will be consumed when the item is crafted.
 | Row 1 |  |  |  |
 | Row 2 |  | A |  |
 | Row 3 | B |  |  |
-- A = Axe (Any)
-- B = Planks (Any)
 
-## Uses
-- Drone Charging Station
-- Metal Wire
-- Solar Panels
+| ID | Name | Tag |
+| --- | --- | --- |
+| A | Axe | cctvcraft:recipe/axe |
+| B | Planks | cctvcraft:recipe/planks |
 
-## Details
-- Recipe Group:
-  - resource_wooden_board
-- Namespace:
-  - cctvcraft
-- Recipe Tag:
-  - cctvcraft:recipe/wooden_board
+| Information | Value |
+| --- | --- |
+| Namespace | cctvcraft |
+| Recipe Group | wooden_board |
+
+# Tags
+### Recipe Tag:
+- cctvcraft:recipe/wooden_board
 
 # NBT
 - None
