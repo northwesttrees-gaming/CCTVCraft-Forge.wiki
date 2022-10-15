@@ -17,4 +17,7 @@ The Magnetic Coated Disk item is used as a crafting resource for some things in 
 | --- | --- |
 | Namespace | cctvcraft |
 | Recipe Group | magnetic_coated_disk |
-| Recipe Tag | cctvcraft:recipe/magnetic_coated_disk |
+
+# Tag
+### Recipe Tags
+* cctvcraft:recipe/magnetic_coated_disk
