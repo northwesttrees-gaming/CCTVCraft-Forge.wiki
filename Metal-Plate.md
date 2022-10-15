@@ -7,23 +7,19 @@ The Metal Plate item is used as a crafting resource for some things in CCTV Craf
 | Row 1 |  |  |  |
 | Row 2 | A | A |  |
 | Row 3 |  |  |  |
-- A = Heavy weighted pressure plate
 
-## Uses
-- Drone Blade
-- Drone Charging Station 
-- Drones (All)
-- Metal Wire
-- Motor
-- Solar Cell
+| ID | Name | Tag |
+| --- | --- | --- |
+| A | Heavy Weighted Pressure Plate | cctvcraft:recipe/iron_pressure_plate |
 
-## Details
-- Recipe Group:
-  - resource_metal_plate
-- Namespace:
-  - cctvcraft
-- Recipe Tag:
-  - cctvcraft:recipe/metal_plate
+| Information | Value |
+| --- | --- |
+| Namespace | cctvcraft |
+| Recipe Group | metal_plate |
+
+# Tags
+### Recipe Tag:
+- cctvcraft:recipe/metal_plate
 
 # NBT
 - None
