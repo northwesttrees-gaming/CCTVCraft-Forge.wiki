@@ -7,18 +7,16 @@ The Antenna item is used as a crafting resource for some things in CCTV Craft.
 | Row 1 |  |  | A |
 | Row 2 |  | B |  |
 | Row 3 | B |  |  |
-- A = Iron Ingot
-- B = Iron Nugget
 
-### Recipe tags
-- A: cctvcraft:recipe/iron_ingot
-- B: cctvcraft:recipe/iron_nugget
+| ID | Name | Tag |
+| --- | --- | --- |
+| A | Iron Ingot | cctvcraft:recipe/iron_ingot |
+| B | Iron Nugget | cctvcraft:recipe/iron_nugget |
 
-### Namespace
-- cctvcraft
-
-### Recipe group
-- antenna
+| Information | Value |
+| --- | --- |
+| Namespace | cctvcraft |
+| Recipe Group | antenna |
 
 # Tags
 ### Item tags
