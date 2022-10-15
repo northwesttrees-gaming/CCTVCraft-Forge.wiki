@@ -7,19 +7,21 @@ The Solar Cell item is used as a crafting resource for some things in CCTV Craft
 | Row 1 |  |  |  |
 | Row 2 | A | A | A |
 | Row 3 | B | B | B |
-- A = Glass
-- B = Metal Plate
 
-## Uses
-- Solar Panels
+| ID | Name | Tag |
+| --- | --- | --- |
 
-## Details
-- Recipe Group:
-  - resource_solar_cell
-- Namespace:
-  - cctvcraft
-- Recipe Tag:
-  - cctvcraft:recipe/solar_cell
+| A | Glass | cctvcraft:recipe/glass |
+| B | Metal Plate | cctvcraft:recipe/metal_plate |
+
+| Information | Value |
+| --- | --- |
+| Namespace | cctvcraft |
+| Recipe Group | solar_cell |
+
+# Tags
+### Recipe Tag:
+- cctvcraft:recipe/solar_cell
 
 # NBT
 - None
