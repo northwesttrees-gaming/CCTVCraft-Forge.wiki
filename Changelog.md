@@ -47,7 +47,7 @@
 * Fixed an issue with the flashlight crashing the game due to a sync mismatch
 * Fixed issue where inventories were cleared
 * Fixed issue with the previous camera button when six cameras were stored
-
+* Fixed jammer recipe not working
 
 ## 4.2.1 | Forge 1.18.2
 
