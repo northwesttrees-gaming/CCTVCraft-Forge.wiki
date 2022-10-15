@@ -7,18 +7,16 @@ The Metal Wire item is used as a crafting resource for some things in CCTV Craft
 | Row 1 |  | A |  |
 | Row 2 |  | B |  |
 | Row 3 |  | A |  |
-- A = Wooden Board
-- B = Metal Plate
 
-### Recipe tags
-- A: cctvcraft:recipe/wooden_board
-- B: cctvcraft:recipe/metal_plate
+| ID | Name | Tag |
+| --- | --- | --- |
+| A | Wooden Board | cctvcraft:recipe/wooden_board |
+| B | Metal Plate | cctvcraft:recipe/metal_plate |
 
-### Namespace
-- cctvcraft
-
-### Recipe group
-- metal_wire
+| Information | Value |
+| --- | --- |
+| Namespace | cctvcraft |
+| Recipe Group | metal_wire |
 
 # Tags
 ### Item tags
