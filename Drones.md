@@ -25,7 +25,7 @@ This will render the drone useless and require you to retrieve the drone.
 # Turning on/off
 Drones can be turned on or off.
 When the drone is off drone does not consume energy.
-Also when the drone is off it can not be controlled with the [Drone Controller]()
+Also when the drone is off it can not be controlled with the [Drone Controller](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Drone-Controller)
 Dones in the off state is available to open the drone inventory through right shift-clicking the drone.
 
 # Permissions and naming
