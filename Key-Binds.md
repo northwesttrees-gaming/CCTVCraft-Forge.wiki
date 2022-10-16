@@ -25,9 +25,13 @@
 | D | Move Right |
 | X | Exit Drone Mode |
 | M | Cycle Mode |
-| UP | Faster Speed |
-| DOWN | Slower Speed |
+| UP | Faster Action Speed |
+| END | Previous Inventory SLot |
+| HOME | Next Inventory Slot |
+| DOWN | Slower Action Speed |
 | LEFT | Toggle Action On/Off |
 | RIGHT | Cycle Action |
 | SPACE | Move Up |
+| R-CTRL | Slower Move Speed |
+| R-SHIFT | Faster Move Speed |
 | L-SHIFT | Move Down |
