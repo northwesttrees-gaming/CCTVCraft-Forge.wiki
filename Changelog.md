@@ -3,7 +3,7 @@
 ## 4.4.0 | Forge 1.19.2 | Upcoming Version
 * Ported to Minecraft Forge 1.19.2 (planned)
 
-## 4.3.0 | Forge 1.18.2 | Upcoming Version
+## 4.3.0 | Forge 1.18.2
 
 * Added blocks of Drone Charging Station, Solar Panel, 16 Drones
 * Added creative tabs
