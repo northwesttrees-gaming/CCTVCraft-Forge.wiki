@@ -1,7 +1,15 @@
 # BETA
+## 4.5.0 | Forge 1.19.2
+The following things are planned:
 
-## 4.4.0 | Forge 1.19.2 | Upcoming Version
-* Ported to Minecraft Forge 1.19.2 (planned)
+* Ammo Storage
+* Bomb Storage
+* Jammer States (QOL)
+* Realistic Bomb Movement (QOL)
+* Smoother camera view movement (QOL)
+
+## 4.4.0 | Forge 1.19.2
+* Ported to Minecraft Forge 1.19.2
 
 ## 4.3.0 | Forge 1.18.2
 
