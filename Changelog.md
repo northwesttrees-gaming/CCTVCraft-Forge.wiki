@@ -1,5 +1,5 @@
 # BETA
-## 4.5.0 | Forge 1.19.2
+## 4.5.0 | Forge 1.19.2 | Planned
 The following things are planned:
 
 * Ammo Storage
