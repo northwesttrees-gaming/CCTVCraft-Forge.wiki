@@ -1,5 +1,5 @@
 # BETA
-## 4.5.0 | Forge 1.19.2 | Planned
+## 4.6.0 | Forge 1.19.2 | Planned
 The following things are planned:
 
 * Ammo Storage
@@ -7,6 +7,13 @@ The following things are planned:
 * Jammer States (QOL)
 * Realistic Bomb Movement (QOL)
 * Smoother camera view movement (QOL)
+
+## 4.5.0 | Forge 1.19.2 | Planned
+There will be some minor fixes to adjust the code for MCreator 2023.1
+
+* Added custom buttons to the monitor main menu.
+* Fixed the monitor screen name text.
+* Fixed the monitor screen connection text.
 
 ## 4.4.0 | Forge 1.19.2
 * Ported to Minecraft Forge 1.19.2
