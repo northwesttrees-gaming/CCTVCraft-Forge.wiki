@@ -4,16 +4,26 @@ The following things are planned:
 
 * Ammo Storage
 * Bomb Storage
-* Jammer States (QOL)
 * Realistic Bomb Movement (QOL)
 * Smoother camera view movement (QOL)
 
 ## 4.5.0 | Forge 1.19.2 | Planned
 There will be some minor fixes to adjust the code for MCreator 2023.1
 
-* Added custom buttons to the monitor main menu.
-* Fixed the monitor screen name text.
-* Fixed the monitor screen connection text.
+* Added custom buttons to the monitor screens
+* The monitor connection tab now shows camera tags eg. Jammed, On, or Off
+* Monitor lights now indicate if the camera is on or off
+* Monitor switches now indicate if the floppy slot is full or not
+* Camera names can now be updated via the monitor
+* Jammers now show an on/off light depending on their state
+* Fixed the monitor screen name text
+* Fixed the monitor screen connection text
+* Fixed camera zoom for North, East, South-East and North-East directions
+* Fixed zoom-in issue with Noth-East for the ceiling camera
+* Fixed monitor GUI lights not unblinking when the camera is missing
+* Fixed camera view overlay camera name text
+* Fixed overlay for drone inventory slot item and slot number text
+* Fixed Name USB text field adding to the last input.
 
 ## 4.4.0 | Forge 1.19.2
 * Ported to Minecraft Forge 1.19.2
