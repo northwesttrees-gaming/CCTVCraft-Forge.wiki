@@ -4,11 +4,16 @@ You can add Remote Floppy Disks to the monitor with stored camera locations to v
 Cameras and the monitor must be turned on to view the cameras.
 
 # Turning on/off
-To turn the block on or off, while sneaking, right-click the monitor to toggle the block's state.
+To turn the block on or off, while sneaking, right-click the monitor to toggle the block's state.  
+Jammers can turn off cameras automatically when they are on.  
+As of 4.5.0, the state of the camera can be seen on the monitor under the connection screen of the monitor.
 
 # Inventory
 The monitor has a total of six slots for Remote Floppy Disk.  
-The monitor will update the screen to show a new image based on how many slots are being used.
+You can use the remote floppy disk on cameras by right-clicking them without sneaking to copy the position and data.  
+Once you have done that simply right-click on the monitor without sneaking to add the remote floppy disk to the monitor.  
+Right-clicking on the monitor holding a remote floppy disk while sneaking will remove the highest number slot remote floppy disk.  
+The monitor will update the screen to show a new image based on how many slots are being used.  
 
 # GUI
 The monitor has three menus.
@@ -34,6 +39,7 @@ Green/red lights will indicate what connections you have green being linked and 
 You can change the name of the monitor and camera names on the connections page using commands before the name you assign.  
 No space should be between the name you want to assign and the period in the command.  
 Commands should look like the below.
+
 | Command | For | Example |
 | --- | --- | --- |
 | m. | Monitor name | m.Monitor Name |
@@ -43,6 +49,23 @@ Commands should look like the below.
 | c4. | Camera 4 name | c4.Camera 4 Name |
 | c5. | Camera 5 name | c5.Camera 5 Name |
 | c6. | Camera 6 name | c6.Camera 6 Name |
+  
+As of release 4.5.0, it is possible to rename cameras and monitors from the GUI name menu.
+  
+* /name monitor \<name\>
+  * Renames the monitor.
+* /name camera1 \<name\>
+  * Will rename camera 1 if it's connected.
+* /name camera2 \<name\>
+  * Will rename camera 2 if it's connected.
+* /name camera3 \<name\>
+  * Will rename camera 3 if it's connected.
+* /name camera4 \<name\>
+  * Will rename camera 4 if it's connected.
+* /name camera5 \<name\>
+  * Will rename camera 5 if it's connected.
+* /name camera6 \<name\>
+  * Will rename camera 6 if it's connected.
 
 # Key binds
 ## Camera View
