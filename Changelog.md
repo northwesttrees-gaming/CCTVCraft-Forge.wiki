@@ -16,6 +16,7 @@ There will be some minor fixes to adjust the code for MCreator 2023.1
 * Monitor switches now indicate if the floppy slot is full or not
 * Camera names can now be updated via the monitor
 * Jammers now show an on/off light depending on their state
+* Compacted models for monitors, cameras, jammers, and chain fence types
 * Fixed the monitor screen name text
 * Fixed the monitor screen connection text
 * Fixed camera zoom for North, East, South-East and North-East directions
