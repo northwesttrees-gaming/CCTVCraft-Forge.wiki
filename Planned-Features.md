@@ -1,11 +1,3 @@
-# Alarm
-- When on, the block will play a sound loop.
-- Groups of alarms can be linked to Alarm Systems
-- Block listens to Alarm Systems when linked to them.
-- Block can be triggered with Redstone.
-- A few sounds to pick from.
-- New crafting resources called speakers for this block.
-
 # Alarm System
 - Can link to one or more Alarms
 - Alarms will test if this block is on or off and base the alarm being run on this block's state.
