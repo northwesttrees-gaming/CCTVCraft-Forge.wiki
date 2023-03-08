@@ -7,7 +7,7 @@ The following things are planned:
 * Realistic Bomb Movement (QOL)
 * Smoother camera view movement (QOL)
 
-## 4.5.0 | Forge 1.19.2 | Planned
+## 4.5.0 | Forge 1.19.2
 There will be some minor fixes to adjust the code for MCreator 2023.1
 
 * Added custom buttons to the monitor screens
