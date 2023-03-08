@@ -1,16 +1,3 @@
-# Proximity Scanner
-- Can toggle animal detection on/off
-- Can toggle mob detection on/off
-- Can toggle player detection on/off
-- Can toggle member detection on/off
-- Can toggle owner detection on/off
-- Can toggle drone detection on/off
-- Can control the distance for detection.
-- Can control the size of detection.
-- Can enable/disable Redstone signal on detection.
-- Can be linked to Jammers, Dynomite, and Alarm Systems.
-- Permission support.
-
 # Alarm
 - When on, the block will play a sound loop.
 - Groups of alarms can be linked to Alarm Systems
