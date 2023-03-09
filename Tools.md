@@ -1,0 +1,11 @@
+# 💿 Storage Tech
+- [NameUSB](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Name-USB)
+- [Remote Floppy Disk](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Remote-Floppy-Disk)
+
+# 🪓 Tools
+- [Permission Card](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Permission-Card)
+- Screwdriver
+
+# 📡 Wireless
+- Remote 
+- [Drone Controller](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Drone-Controller)
