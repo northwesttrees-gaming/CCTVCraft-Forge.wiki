@@ -17,6 +17,7 @@ CCTV Craft is a Minecraft Modification. Whether you want to spy on your friend's
 * [Electric Chain Fence](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Electric-Chain-Fence)
 * [Jammers](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Jammers)
 * [Monitors](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Monitors)
+* [Sound Block](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Sound-Block)
 
 ## Items
 ### Tools
