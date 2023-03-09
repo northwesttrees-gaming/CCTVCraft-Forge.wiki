@@ -9,14 +9,15 @@ There is some QOL and bug fixes in this update too.
 * Added a Name USB support to the Sound Block
 * Added Permission Card support to the Sound Block
 * Added on/off state to the Sound Block
-* Added block name to the message tag for Sound Blocks, Monitors, Cameras, and Jammers.
+* Added block name to the message tag for Sound Blocks, Monitors, Cameras, and Jammers
 * Added on/off sound to both Jammer blocks.
-* Monitors now are toggled on/off without sneaking.
-* Opening the monitor GUI now requires you to sneak.
-* Cameras, Monitors, Jammers, Drones, and Sound Blocks now use their localization for the default block name.
+* Jammers now have proper hitboxes
+* Monitors now are toggled on/off without sneaking
+* Opening the monitor GUI now requires you to sneak
+* Cameras, Monitors, Jammers, Drones, and Sound Blocks now use their localization for the default block name
 * Improved the permission card script, not it uses just one tag
-* Made custom model and texture for the Sound Block.
-* Sound Blocks have an on/off pixel to indicate the state.
+* Made custom model and texture for the Sound Block
+* Sound Blocks have an on/off pixel to indicate the state
 * Fixed monitor on/off display message
 * Fixed monitor GUI being able to be opened when the monitor was off
 
