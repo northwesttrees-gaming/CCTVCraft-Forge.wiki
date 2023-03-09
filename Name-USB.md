@@ -11,9 +11,49 @@ Typing the name you wish to be used for the block's name and then pressing the n
 # Applying The Name
 Right-click while holding the Name USB in your main hand to apply the stored name to the block or device.
 
-# Recipe
-## Crafting
-Coming soon
+# Recipes
+### Prior to 4.6.0
+| Crafting Table | Column 1 | Column 2 | Column 3 | 
+| --- | --- | --- | --- | 
+| Row 1 |   | A | C |
+| Row 2 | A | B | A |
+| Row 3 | A | A |   |
+
+| ID | Name | Tag |
+| --- | --- | --- |
+| A | Red Dye | cctvcraft:recipe/dye/red |
+| B | Redstone Dust | cctvcraft:recipe/redstone_dust |
+| C | Iron Ingot | cctvcraft:recipe/iron_ingot |
+
+| Information | Value |
+| --- | --- |
+| Namespace | cctvcraft |
+| Recipe Group | cctvcraft_usb_name |
+
+### 4.6.0 and up
+| Crafting Table | Column 1 | Column 2 | Column 3 | 
+| --- | --- | --- | --- | 
+| Row 1 |   | A | C |
+| Row 2 | A | B | A |
+| Row 3 | A | A |   |
+
+| ID | Name | Tag |
+| --- | --- | --- |
+| A | Red Dye | cctvcraft:recipe/dye/red |
+| B | Redstone Dust | cctvcraft:recipe/metal_wire |
+| C | Iron Ingot | cctvcraft:recipe/metal_plate |
+
+| Information | Value |
+| --- | --- |
+| Namespace | cctvcraft |
+| Recipe Group | name_usb |
 
 # Tags
-Coming soon
+| Type | Tag |
+| --- | --- |
+| Item | cctvcraft:tools/name_usb |
+
+# NBT Tags
+| Type | Name | Use |
+| --- | --- | --- |
+| String | Name | Stores the text field input |
