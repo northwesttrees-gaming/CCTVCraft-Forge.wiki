@@ -13,8 +13,7 @@ Jammers can turn off cameras automatically when they are on.
 The monitor has a total of six slots for Remote Floppy Disk.  
 You can use the remote floppy disk on cameras by right-clicking them without sneaking to copy the position and data.  
 Once you have done that simply right-click on the monitor without sneaking to add the remote floppy disk to the monitor.  
-Right-clicking on the monitor holding a remote floppy disk while sneaking will remove the highest number slot remote floppy disk.  
-The monitor will update the screen to show a new image based on how many slots are being used.  
+Right-clicking on the monitor holding a remote floppy disk while sneaking will remove the highest number slot remote floppy disk. The monitor will update the screen to show a new image based on how many slots are being used.  
 
 * As of 4.6.0, monitors require you to sneak to open the user interface.
 
