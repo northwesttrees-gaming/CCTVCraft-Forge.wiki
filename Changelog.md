@@ -1,11 +1,19 @@
 # BETA
 ## 4.6.0 | Forge 1.19.2 | Planned
-The following things are planned:
+This update focuses on proximity sensors and alarm systems.  
+There is some QOL and bug fixes in this update too.
 
-* Ammo Storage
-* Bomb Storage
-* Realistic Bomb Movement (QOL)
-* Smoother camera view movement (QOL)
+* Added Sound Block
+* Added five Sound block alarm sounds
+* Added Sound block GUI
+* Added a Name USB support to the Sound Block
+* Added Permission Card support to the Sound Block
+* Added on/off state to the Sound Block
+* Added block name to the message tag for the Sound Block messages.
+* Improved the permission card script, not it uses just one tag
+* Made custom model and texture for the Sound Block.
+* Sound Blocks have an on/off pixel to indicate the state.
+* Fixed monitor on/off display message
 
 ## 4.5.0 | Forge 1.19.2
 There will be some minor fixes to adjust the code for MCreator 2023.1
