@@ -15,12 +15,11 @@
 | Wireless|  Remote | [Drone Controller](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Drone-Controller) |
 
 # 🧵 Resources
-| | | | | |
-| --- | --- | --- | --- | --- |
-| Hi Tech | [Antenna](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Antenna) | [Display](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Display) | [Drone Blade](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Drone-Blade) | [Lense](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Lense) |
-|  | [Magnetic Coated Disk](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Magnetic-Coated-Disk) | [Motor](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Motor) | [Solar Cell](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Solar-Cell) | |
-| Metal | [Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate) | [Metal Wire](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Wire) | | |
-| Wood | [Wood Board](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Wooden-Board) | | | | 
+| | | | | | | | |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Hi Tech | [Antenna](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Antenna) | [Display](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Display) | [Drone Blade](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Drone-Blade) | [Lense](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Lense) | [Magnetic Coated Disk](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Magnetic-Coated-Disk) | [Motor](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Motor) | [Solar Cell](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Solar-Cell) |
+| Metal | [Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate) | [Metal Wire](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Wire) | | | | | |
+| Wood | [Wood Board](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Wooden-Board) | | | | | | |
 
 # 🎲 Misc
 | | |
