@@ -11,6 +11,11 @@ There is some QOL and bug fixes in this update too.
 * Added on/off state to the Sound Block
 * Added block name to the message tag for Sound Blocks, Monitors, Cameras, and Jammers
 * Added on/off sound to both Jammer blocks.
+* Added Aluminum Ore, Raw Aluminum and Aluminum Ingots
+* Added Blasting and Smelting recipes for Aluminum Ingots
+* Added Copper Wire resourced to replace Redstone Dust in recipes.
+* Added tags for Copper Wire Aluminum Ore, Raw Aluminum, Aluminum Ingot, and Sound Blocks.
+* updated the Permission Card and Remote Floppy Disk recipes.
 * Jammers now have proper hitboxes
 * Monitors now are toggled on/off without sneaking
 * Opening the monitor GUI now requires you to sneak
