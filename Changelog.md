@@ -9,7 +9,8 @@ There is some QOL and bug fixes in this update too.
 * Added a Name USB support to the Sound Block
 * Added Permission Card support to the Sound Block
 * Added on/off state to the Sound Block
-* Added block name to the message tag for the Sound Block messages.
+* Added block name to the message tag for Sound Blocks, Monitors, Cameras, and Jammers.
+* Added on/off sound to both Jammer blocks.
 * Improved the permission card script, not it uses just one tag
 * Made custom model and texture for the Sound Block.
 * Sound Blocks have an on/off pixel to indicate the state.
