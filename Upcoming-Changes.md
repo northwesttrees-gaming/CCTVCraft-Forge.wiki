@@ -1,4 +1,4 @@
-## 4.6.0 | Forge 1.19.2 | Planned
+## 4.6.0 | Forge 1.19.2
 This update focuses on proximity sensors and alarm systems.  
 There is some QOL and bug fixes in this update too.
 
