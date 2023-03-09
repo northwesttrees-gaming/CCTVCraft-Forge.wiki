@@ -1,4 +1,4 @@
-## 🧱 Blocks
+# 🧱 Blocks
 | | | | | |
 | --- | --- | --- | --- | --- |
 | Advanced | [Jammer](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Jammers) | Proximity Sensor | | |
@@ -7,14 +7,14 @@
 | [Cameras](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Cameras) | [Camera Block](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Camera-Block) | [Ceiling Camera](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Ceiling-Camera) | [Small Camera](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Small-Camera) | [Drones](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Drones) |
 | Fences | [Barbed Wire](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Barbed-Wire) | [Chain Fence](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Chain-Fence) | [Electric Chain Fence](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Electric-Chain-Fence) | |
 
-## 🪓 Tools
+# 🪓 Tools
 | | | |
 | --- | --- | --- |
 | Storage | [NameUSB](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Name-USB)| Remote Floppy Disk |
 | Tools | Permission Card | Screwdriver |
 | Wireless|  Remote | [Drone Controller](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Drone-Controller) |
 
-## 🧵 Resources
+# 🧵 Resources
 | | | | | |
 | --- | --- | --- | --- | --- |
 | Hi Tech | [Antenna](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Antenna) | [Display](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Display) | [Drone Blade](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Drone-Blade) | [Lense](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Lense) |
@@ -22,7 +22,7 @@
 | Metal | [Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate) | [Metal Wire](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Wire) | | |
 | Wood | [Wood Board](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Wooden-Board) | | | | 
 
-## 🎲 Misc
+# 🎲 Misc
 | | |
 | --- | --- |
 | [Key Binds](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Key-Binds) | [Tags](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Tags) |
