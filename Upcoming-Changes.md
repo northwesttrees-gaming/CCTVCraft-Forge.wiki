@@ -1,0 +1,26 @@
+## 4.6.0 | Forge 1.19.2 | Planned
+This update focuses on proximity sensors and alarm systems.  
+There is some QOL and bug fixes in this update too.
+
+* Added Sound Block
+* Added five Sound block alarm sounds
+* Added Sound block GUI
+* Added a Name USB support to the Sound Block
+* Added Permission Card support to the Sound Block
+* Added on/off state to the Sound Block
+* Added block name to the message tag for Sound Blocks, Monitors, Cameras, and Jammers
+* Added on/off sound to both Jammer blocks.
+* Added Aluminum Ore, Raw Aluminum and Aluminum Ingots
+* Added Blasting and Smelting recipes for Aluminum Ingots
+* Added Copper Wire resourced to replace Redstone Dust in recipes.
+* Added tags for Copper Wire Aluminum Ore, Raw Aluminum, Aluminum Ingot, and Sound Blocks.
+* updated the Permission Card and Remote Floppy Disk recipes.
+* Jammers now have proper hitboxes
+* Monitors now are toggled on/off without sneaking
+* Opening the monitor GUI now requires you to sneak
+* Cameras, Monitors, Jammers, Drones, and Sound Blocks now use their localization for the default block name
+* Improved the permission card script, not it uses just one tag
+* Made custom model and texture for the Sound Block
+* Sound Blocks have an on/off pixel to indicate the state
+* Fixed monitor on/off display message
+* Fixed monitor GUI being able to be opened when the monitor was off
