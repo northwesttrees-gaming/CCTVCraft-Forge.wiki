@@ -11,6 +11,7 @@ There is some QOL and bug fixes in this update too.
 * Added on/off state to the Sound Block
 * Added block name to the message tag for Sound Blocks, Monitors, Cameras, and Jammers.
 * Added on/off sound to both Jammer blocks.
+* Cameras, Monitors, Jammers, Drones, and Sound Blocks now use their localization for the default block name.
 * Improved the permission card script, not it uses just one tag
 * Made custom model and texture for the Sound Block.
 * Sound Blocks have an on/off pixel to indicate the state.
