@@ -6,7 +6,8 @@ Cameras and the monitor must be turned on to view the cameras.
 # Turning on/off
 To turn the block on or off, while sneaking, right-click the monitor to toggle the block's state.  
 Jammers can turn off cameras automatically when they are on.  
-As of 4.5.0, the state of the camera can be seen on the monitor under the connection screen of the monitor.
+* As of 4.5.0, the state of the camera can be seen on the monitor under the connection screen of the monitor.  
+* As of 4.6.0, monitors will no longer require you to sneak to turn on or off the block.
 
 # Inventory
 The monitor has a total of six slots for Remote Floppy Disk.  
@@ -14,6 +15,9 @@ You can use the remote floppy disk on cameras by right-clicking them without sne
 Once you have done that simply right-click on the monitor without sneaking to add the remote floppy disk to the monitor.  
 Right-clicking on the monitor holding a remote floppy disk while sneaking will remove the highest number slot remote floppy disk.  
 The monitor will update the screen to show a new image based on how many slots are being used.  
+
+* As of 4.6.0, monitors require you to sneak to open the user interface.
+
 
 # GUI
 The monitor has three menus.
