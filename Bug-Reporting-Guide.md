@@ -24,5 +24,5 @@ Make sure to provide your debug.log in your report, any screenshots or files can
 
 # Resources
 * [REPORT A BUG](https://github.com/northwesttrees-gaming/CCTV-Craft/issues/new?assignees=&labels=bug%2Ctriage&template=bug-report.yml&title=%5BBug%5D%3A+)
-* [PROVIDE FEEDBACK](https://github.com/northwesttrees-gaming/CCTV-Craft/discussions/categories/ideas)
+* [PROVIDE FEEDBACK/REQUEST](https://github.com/northwesttrees-gaming/CCTV-Craft/issues/new?assignees=&labels=New%2CFeature&template=feature-request.yml&title=%5BFeature%5D+%3Ctitle%3E)
 * [WIKI](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki)
