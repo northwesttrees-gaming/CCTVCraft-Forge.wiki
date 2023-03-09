@@ -1,3 +1,8 @@
+# Overview
+### Changelogs
+For a full list of past update changes read this [Wiki Page](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Changelog)
+
+# BETA
 ## 4.6.0 | Forge 1.19.2
 This update focuses on proximity sensors and alarm systems.  
 There is some QOL and bug fixes in this update too.
