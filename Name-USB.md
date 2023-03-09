@@ -40,8 +40,8 @@ Right-click while holding the Name USB in your main hand to apply the stored nam
 | ID | Name | Tag |
 | --- | --- | --- |
 | A | Red Dye | cctvcraft:recipe/dye/red |
-| B | Metal Wire | cctvcraft:recipe/metal_wire |
-| C | Metal Plate | cctvcraft:recipe/metal_plate |
+| B | [Metal Wire](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Wire) | cctvcraft:recipe/metal_wire |
+| C | [Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate) | cctvcraft:recipe/metal_plate |
 
 | Information | Value |
 | --- | --- |
