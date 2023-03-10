@@ -29,3 +29,5 @@ The Metal Plate item is used as a crafting resource for some things in CCTV Craf
   - Updated the crafting recipe.
   - Updated the crafting recipe group.
   - Updated the texture.
+- [Prior to 4.6.0](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate/1f0d77bc8ae3e8282efc739d99cd9937aca6d5a6)
+  - Unknown
