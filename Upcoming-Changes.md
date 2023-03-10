@@ -1,6 +1,8 @@
 # Overview
 ### Changelogs
 For a full list of past update changes read this [Wiki Page](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Changelog)
+### Work In Progress
+This changelog is not set in stone, things may change, and more changes most likely will be added as development progresses. You can give feedback on the discussions under [feedback](https://github.com/northwesttrees-gaming/CCTV-Craft/discussions/categories/feedback) if you think something might be better.
 
 # BETA
 ## 4.6.0 | Forge 1.19.2
