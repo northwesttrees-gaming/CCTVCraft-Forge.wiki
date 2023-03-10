@@ -10,7 +10,7 @@ The Metal Plate item is used as a crafting resource for some things in CCTV Craf
 
 | ID | Name | Tag |
 | --- | --- | --- |
-| A | Heavy Weighted Pressure Plate | cctvcraft:recipe/iron_pressure_plate |
+| A | Aluminum Ingot | cctvcraft:recipe/aluminum_ingot |
 
 | Information | Value |
 | --- | --- |
@@ -23,3 +23,9 @@ The Metal Plate item is used as a crafting resource for some things in CCTV Craf
 
 # NBT
 - None
+
+# Changes
+- 4.6.0
+  - Updated the crafting recipe.
+  - Updated the crafting recipe group.
+  - Updated the texture.
