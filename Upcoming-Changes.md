@@ -18,7 +18,7 @@ There is some QOL and bug fixes in this update too.
 * Added Aluminum Ore, Raw Aluminum and Aluminum Ingots
 * Added Blasting and Smelting recipes for Aluminum Ingots
 * Added Copper Wire resourced to replace Redstone Dust in recipes.
-* Added tags for Copper Wire Aluminum Ore, Raw Aluminum, Aluminum Ingot, and Sound Blocks.
+* Added tags for Copper Wire, Aluminum Ore, Raw Aluminum, Aluminum Ingot, and Sound Blocks.
 * Updated the Permission Card and Remote Floppy Disk recipes.
 * Updated some of the block and item textures.
 * Jammers now have proper hitboxes
