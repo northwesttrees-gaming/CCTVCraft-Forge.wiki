@@ -1,59 +1,45 @@
-# Alarm System
-- Can link to one or more Alarms
-- Alarms will test if this block is on or off and base the alarm being run on this block's state.
-- Can be triggered by a remote
-- Jammers can deactivate this block by turning off alarms.
-- Uses antennas for main crafting resource
+# Overview
+Things may change over time on what is possible or what I think would work in the modification.  
+So these things are not a guarantee for future features.  
+However, I have kept a running list of things that might be nice to add if I can figure out a way to implement them.
 
-# Tracking
-- Footprints block that is added when entities walk.
-- Saves the entity display name to NBT tags in the block.
-- Blocks will vanish over time.
-- ignores lava, water, dirt paths, and farmland.
-- Can be read with a magnifying glass.
+# Possible Features
+## Alarm System
+**Sound Blocks**  
+These blocks can play alarm sounds when in it's on state.
+They can be linked to alarm systems that will make it possible to link a large amount of them together.
+  
+**Alarm System**  
+A block that can be triggered via monitor, remote, or other automatic devices such as proximity sensors.
+This can trigger sound block states on and off automatically.
 
-# Turrets
-### Targeting
-- Can attack specific animals
-- Can attack specific players
-- Can attack specific mobs
+## Tracking System
+Mechanics to track an entity's footprints might be possible using a type of block that lasts a few minutes before despawning.
 
-### Turret Types
+## Turrets
+Turrets can be used as a defensive system to defend bases, they shoot projectiles at other specified entities.
 - ETG - Explosive Turret Gun (No block damage)
 - RTG - Rail Turret Gun (High damage rounds)
 - NTG - Napalm Turret Gun (Sets entities on fire)
 - BTG - Bullet Turret Gun (Basic rounds)
 
-# Landmine Blocks
-- Triggered when the block is stepped on.
-- Dose 8 hearts of damage.
-- The block is hard to see.
-- Does not do block damage.
-- Can be placed anywhere.
-- Can be found by metal detectors.
-- Uses explosive crafting resource
+## Landmine Blocks
+Land mines can do block damage but are hard to see when players are not paying attention.
+When stepped on they can do a lot of damage to the entity and possibly even kill them.
 
-# Proximity Mines
-- The type of entity can be selected (Player, Animal, Mob)
-- The Owner is exempt from triggering the explosion.
-- Dose 4 hearts of damage.
-- The block is hard to see.
-- Does not do block damage.
-- Can be placed anywhere.
-- Can be found by metal detectors.
-- Uses explosive crafting resource
+## Proximity Mines
+Similar to land mines proximity mines will explode when the target comes near the mine instead but does not require it to be stepped on.
+These do less damage to the entity when they go off but still can do a bit of damage that might make many of them a hard task to deal with.
 
-# Dynamite
-- Dynamite can be placed
-- Does block damage.
-- Can be triggered with a sensor
-- Can be triggered with a remote.
-- Block will break blocks in a sphere of 5x5x5.
+## Dynamite
+Can be placed on blocks and wired to a device such as a switch proximity sensor or other trigger devices.
 
-# Metal Detector
-- Can be used to fine Dynamite, Proximity Mines, and Landmines.
-- Can find blocks using block tag.
+## Metal Detector
+Metal detectors can detect and highlight landmines, proximity mines and dynamite when used, they require a charge to work but can save lives.
 
-# First Aid Kit
-- Can be right-clicked on air/block to heal you.
-- Can be right-clicked on an entity to heal the entity.
+## First Aid Kit
+On-the-fly item that can restore a small bit of health for the player or other entities.
+
+## Fire Extinguisher
+An item that can put out a fire and a wide area without placing down water might spread some foam though but it should go away after a while on its own.
+
