@@ -3,6 +3,23 @@ Things may change over time on what is possible or what I think would work in th
 So these things are not a guarantee for future features.  
 However, I have kept a running list of things that might be nice to add if I can figure out a way to implement them.
 
+# Quick Reference
+A list of current ideas, more might be added later.
+- Alarm System
+- Turrets
+- Landmine Blocks
+- Proximity Mines
+- Dynamite
+- Metal Detector
+- First Aid Kit
+- Fire Extinguisher
+- Better Drone System
+- RC Vehicles
+- Guns & Weapons
+- Vaults And Safes
+- Vehicles
+- Diseases & Cures
+
 # Possible Features
 ## Alarm System
 **Sound Blocks**  
@@ -43,3 +60,64 @@ On-the-fly item that can restore a small bit of health for the player or other e
 ## Fire Extinguisher
 An item that can put out a fire and a wide area without placing down water might spread some foam though but it should go away after a while on its own.
 
+## Better Drone System
+Rework the mechanics for drones, and make them entities to allow better control mechanics, This will most likely need to be done on an experimental branch before I can commit to making it a feature.
+
+## RC Vehicles
+Remote Control vehicles that can be deployed on the fly or used as defensive measures like protecting bases.  
+They can be weaponized and if possible to make drones better as stated above, controlled too.  
+  
+**RC Vehicle Types**
+- Boats RCV
+  - Spy Boat RCV
+  - Gunship RCV
+  - Heavy Gunship RCV
+  - Aircraft Carrier RCV
+  - Minelayer RCV
+- Submarines RCV
+  - Spy Submarine RCV
+  - Tactical Submarine RCV
+  - Nuclear Submarine RCV
+- AIR RCV
+  - Simple Spy Plane RCV
+  - Light Gun Plane RVC
+  - Bomber Plane RVC
+- Ground RCV
+  - Simple Spy RCV
+  - Light Weapon RCV
+  - Heavy Weapon RVC
+
+## Guns & Weapons
+Some guns and weapons would be a nice addition.
+- Pistols
+- Shotguns
+- SMGs
+- Assault Rifles
+- Rifles
+- Rocket Launchers
+- Tactical Knives
+- Grenades
+- Smoke Grenades
+- Tier Gass
+
+## Vaults And Safes
+Can build vault rooms secure rooms that only people with permission can enter. Blocks are unbreakable except for the owner or OPS  
+Vault doors can be made from the same material but can be removed using special tools or items of some kind like tactical gear.  
+Safes are basically the same idea as a vault door but for personal storage of items.
+
+## Defensive Blocks
+More blocks can provide better protection and security.
+
+## Vehicles
+Some personal vehicles could be nice too.
+- Army Jeep
+- Army Transport Truck (With cargo loading capability)
+- Army Boats
+- Army Jets
+- Army Tanks (Maybe)
+- Army Submarines (Might be possible in Minecraft 1.20)
+
+## Diseases & Cures
+Having some kind of diseases that can be given through means of traps or weapons could be an interesting mix.
+Things like gas masks could help prevent some of them and cures might be possible to produce if you can find the resources.
+In addition, they should be dependent on the game difficulty making hard mode harder to deal with than say easy or normal.
