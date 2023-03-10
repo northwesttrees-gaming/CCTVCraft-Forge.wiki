@@ -64,7 +64,7 @@ An item that can put out a fire and a wide area without placing down water might
 Rework the mechanics for drones, and make them entities to allow better control mechanics, This will most likely need to be done on an experimental branch before I can commit to making it a feature.
 
 ## RC Vehicles
-Remote Control vehicles that can be deployed on the fly or used as defensive measures like protecting bases.  
+Remote Control vehicles can be deployed on the fly or used as defensive measures like protecting bases.  
 They can be weaponized and if possible to make drones better as stated above, controlled too.  
   
 **RC Vehicle Types**
@@ -101,7 +101,7 @@ Some guns and weapons would be a nice addition.
 - Tier Gass
 
 ## Vaults And Safes
-Can build vault rooms secure rooms that only people with permission can enter. Blocks are unbreakable except for the owner or OPS  
+Can build vault rooms and secure rooms that only people with permission can enter. Blocks are unbreakable except for the owner or OPS  
 Vault doors can be made from the same material but can be removed using special tools or items of some kind like tactical gear.  
 Safes are basically the same idea as a vault door but for personal storage of items.
 
@@ -117,7 +117,7 @@ Some personal vehicles could be nice too.
 - Army Tanks (Maybe)
 - Army Submarines (Might be possible in Minecraft 1.20)
 
-## Diseases & Cures
-Having some kind of diseases that can be given through means of traps or weapons could be an interesting mix.
+## Disease & Cures
+Having some kind of disease that can be given through means of traps or weapons could be an interesting mix.
 Things like gas masks could help prevent some of them and cures might be possible to produce if you can find the resources.
 In addition, they should be dependent on the game difficulty making hard mode harder to deal with than say easy or normal.
