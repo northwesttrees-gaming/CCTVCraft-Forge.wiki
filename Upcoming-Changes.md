@@ -23,6 +23,8 @@ There is some QOL and bug fixes in this update too.
 * Added tags for Copper Wire, Aluminum Ore, Raw Aluminum, Aluminum Ingot, and Sound Blocks.
 * Updated the Permission Card and Remote Floppy Disk recipes.
 * Updated some of the block and item textures.
+* Removed old recipe unlocking system, this will be replaced using advancements.
+* Max camera distance no longer runs on world tick update, it now runs after the game rule command for it is executed.
 * Jammers now have proper hitboxes
 * Monitors now are toggled on/off without sneaking
 * Opening the monitor GUI now requires you to sneak
