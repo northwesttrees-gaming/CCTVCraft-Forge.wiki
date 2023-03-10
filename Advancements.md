@@ -72,7 +72,7 @@ As of 4.6.0, there is a massive advancement system part of CCTV Craft that I wil
 - Rewards:
   - Experience: 10
 
-# Chain Me Up
+## Chain Me Up
 | [Top](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Advancements#overview) |
 | --- |
 - Prior Advancement:
