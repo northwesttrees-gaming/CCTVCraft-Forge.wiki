@@ -1,4 +1,4 @@
-All rights reserved  
+A quick overview of what you can use the modification for, and what I don't want it used for.
   
 ✅ Mod Packs  
 You can use the modification in mod packs.  
