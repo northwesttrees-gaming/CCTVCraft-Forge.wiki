@@ -35,6 +35,7 @@ The Magnetic Coated Disk is a resource used in the crafting of [Remote Floppy Di
 
 # Changes
 - 4.6.0
+  - Lowered the count of output items given.
   - Updated the texture for the item.
   - Updated the recipe items for crafting.
 - [4.5.0](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Solar-Cell/ca39d94094723ca8131dd2f1a6bfef1c21423d38)
