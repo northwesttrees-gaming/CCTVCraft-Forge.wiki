@@ -4,8 +4,8 @@
   
 **_See below for known changes to this item and older pages._**
   
-Metal Plates are crafted from Aluminum Ingots which can be obtained in the [Overworld](https://minecraft.fandom.com/wiki/Overworld).  
-This item is mostly used as a crafting resource and does not have any other use.
+Wooden Board is a crafting resource used in some recipes that require wood to craft.  
+You can craft them by cutting Planks with a Hand Saw.
 
 ## Recipe
 ### Crafting recipe
