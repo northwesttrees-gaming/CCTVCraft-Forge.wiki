@@ -8,6 +8,9 @@ The monitor is used for viewing cameras.
 You can add Remote Floppy Disks to the monitor with stored camera locations to view them from afar. 
 Cameras and the monitor must be turned on to view the cameras.
 
+## Rotation
+You can use a [Screwdriver](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Screwdriver) to rotate the block without removing it. This will rotate the block along its allowed rotation sides without changing its Forge NBT variables or editing its slot items.
+
 ## Turning On/Off
 To turn the block on or off, while sneaking, right-click the monitor to toggle the block's state.  
 Jammers can turn off cameras automatically when they are on.  
