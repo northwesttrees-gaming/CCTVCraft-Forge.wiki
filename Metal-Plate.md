@@ -8,7 +8,7 @@ Metal Plates are crafted from Aluminum Ingots which can be obtained in the [Over
 This item is mostly used as a crafting resource and does not have any other use.
 
 ## Recipe
-### Crafting recipe
+### Crafting Recipe
 | Crafting Table | Column 1 | Column 2 | Column 3 | 
 | --- | --- | --- | --- | 
 | Row 1 |  |  |  |
@@ -19,13 +19,13 @@ This item is mostly used as a crafting resource and does not have any other use.
 | --- | --- | --- |
 | A | [Aluminum Ingot](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Aluminum-Ingot) | cctvcraft:recipe/aluminum_ingot |
 
-### Recipe group
+### Recipe Group
 | Information | Value |
 | --- | --- |
 | Namespace | cctvcraft |
 | Recipe Group | metal_plate |
 
-## Minecraft tags
+## Minecraft Tags
 | Type | Tag | Use |
 | --- | --- | --- |
 | Item | cctvcraft:recipe/metal_plate | Used in recipes |
