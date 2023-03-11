@@ -26,8 +26,9 @@ This item is mostly used as a crafting resource and does not have any other use.
 | Recipe Group | metal_plate |
 
 ## Minecraft tags
-### Recipe tag
-- cctvcraft:recipe/metal_plate
+| Type | Tag | Use |
+| --- | --- | --- |
+| Item | cctvcraft:recipe/metal_plate | Used in recipes |
 
 ## Forge NBT
 - None
