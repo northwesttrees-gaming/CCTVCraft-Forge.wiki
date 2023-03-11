@@ -17,7 +17,7 @@ This item is mostly used as a crafting resource and does not have any other use.
 
 | ID | Name | Tag |
 | --- | --- | --- |
-| A | Aluminum Ingot | cctvcraft:recipe/aluminum_ingot |
+| A | [Aluminum Ingot](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Aluminum-Ingot) | cctvcraft:recipe/aluminum_ingot |
 
 ### Recipe group
 | Information | Value |
