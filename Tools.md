@@ -3,6 +3,7 @@
 - [Remote Floppy Disk](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Remote-Floppy-Disk)
 
 # 🪓 Tools
+- [Hand Saw](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Hand-Saw)
 - [Permission Card](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Permission-Card)
 - Screwdriver
 
