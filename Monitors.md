@@ -1,24 +1,29 @@
 # Overview
-The monitor is used for viewing cameras.  
-You can add Remote Floppy Disks to the monitor with stored camera locations to view them from afar.  
+| ![Monitor](https://github.com/northwesttrees-gaming/CCTV-Craft/blob/main/Wiki/Images/wiki_monitor.png) |
+| --- |
+  
+**_See below for known changes to this item and older pages._**
+
+The monitor is used for viewing cameras. 
+You can add Remote Floppy Disks to the monitor with stored camera locations to view them from afar. 
 Cameras and the monitor must be turned on to view the cameras.
 
-# Turning on/off
+## Turning On/Off
 To turn the block on or off, while sneaking, right-click the monitor to toggle the block's state.  
 Jammers can turn off cameras automatically when they are on.  
+
 * As of 4.5.0, the state of the camera can be seen on the monitor under the connection screen of the monitor.  
 * As of 4.6.0, monitors will no longer require you to sneak to turn on or off the block.
 
-# Inventory
-The monitor has a total of six slots for Remote Floppy Disk.  
+## Inventory
+The monitor has a total of six slots for [Remote Floppy Disk](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Remote-Floppy-Disk).  
 You can use the remote floppy disk on cameras by right-clicking them without sneaking to copy the position and data.  
 Once you have done that simply right-click on the monitor without sneaking to add the remote floppy disk to the monitor.  
 Right-clicking on the monitor holding a remote floppy disk while sneaking will remove the highest number slot remote floppy disk. The monitor will update the screen to show a new image based on how many slots are being used.  
 
 * As of 4.6.0, monitors require you to sneak to open the user interface.
 
-
-# GUI
+## GUI
 The monitor has three menus.
 - Main Menu
 - Connections
@@ -39,39 +44,21 @@ At the moment the camera names don't hold any real use other than a reference.
 Green/red lights will indicate what connections you have green being linked and red being not linked.
 
 ### Naming menu
-You can change the name of the monitor and camera names on the connections page using commands before the name you assign.  
-No space should be between the name you want to assign and the period in the command.  
-Commands should look like the below.
-
-| Command | For | Example |
-| --- | --- | --- |
-| m. | Monitor name | m.Monitor Name |
-| c1. | Camera 1 name | c1.Camera 1 Name |
-| c2. | Camera 2 name | c2.Camera 2 Name |
-| c3. | Camera 3 name | c3.Camera 3 Name |
-| c4. | Camera 4 name | c4.Camera 4 Name |
-| c5. | Camera 5 name | c5.Camera 5 Name |
-| c6. | Camera 6 name | c6.Camera 6 Name |
-  
+You can change the name of the cameras and monitor from the Name screen of the GUI.   
 As of release 4.5.0, it is possible to rename cameras and monitors from the GUI name menu.
-  
-* /name monitor \<name\>
-  * Renames the monitor.
-* /name camera1 \<name\>
-  * Will rename camera 1 if it's connected.
-* /name camera2 \<name\>
-  * Will rename camera 2 if it's connected.
-* /name camera3 \<name\>
-  * Will rename camera 3 if it's connected.
-* /name camera4 \<name\>
-  * Will rename camera 4 if it's connected.
-* /name camera5 \<name\>
-  * Will rename camera 5 if it's connected.
-* /name camera6 \<name\>
-  * Will rename camera 6 if it's connected.
 
-# Key binds
-## Camera View
+| Command | Use |
+| --- | --- |
+| /name monitor \<name\> | Renames the monitor |
+| /name camera1 \<name\> | Will rename camera 1 if it's connected |
+| /name camera2 \<name\> | Will rename camera 2 if it's connected |
+| /name camera3 \<name\> | Will rename camera 3 if it's connected |
+| /name camera4 \<name\> | Will rename camera 4 if it's connected |
+| /name camera5 \<name\> | Will rename camera 5 if it's connected |
+| /name camera6 \<name\> | Will rename camera 6 if it's connected |
+
+## Key binds
+### Camera View
 | Default Key | Use |
 | --- | --- |
 | W | Zoom in |
@@ -85,7 +72,8 @@ As of release 4.5.0, it is possible to rename cameras and monitors from the GUI 
 At the moment there is only a night vision mode for camera views.  
 You can toggle this mod using the key bind M.
 
-# Recipes
+## Recipes
+### Crafting Recipe
 | Crafting Table | Column 1 | Column 2 | Column 3 | 
 | --- | --- | --- | --- | 
 | Row 1 | A | A | A |
@@ -99,40 +87,13 @@ You can toggle this mod using the key bind M.
 | C | Redstone Dust | cctvcraft:recipe/redstone_dust |
 | D | Gold Ingot | cctvcraft:recipe/gold_ingot |
 
+### Recipe Group
 | Information | Value |
 | --- | --- |
 | Namespace | cctvcraft |
 | Recipe Group | monitor |
 
-# Properties
-- Rotation: Player-side S/W/N/E
-- Transparency type: CUTOUT
-- Water logging: true
-- Material: IRON
-- Hardness: 5
-- Resistance: 15
-- Can Wal though the block: false
-- Tool to break: Pickaxe
-- Tool harvest level: Iron
-- Requires tool: true
-- Sound: METAL
-- Drop: Monitor Off
-- Creative tab: CCTV Craft
-- Tickrate: 1
-- Map color: IRON
-- Piston Reaction: BLOCK
-- Ai Pathfinding: BLOCKED
-- Tile entity: true
-- Generation: none
-
-# Inventory
-- Enabled
-- 6 Slots (0-5)
-- Max Stack Size (64)
-- Drop Items (true)
-- GUI (none)
-
-# Tags
+## Tags
 | Type | Tag |
 | --- | --- |
 | Block / Item | cctvcraft:monitors/monitor |
@@ -141,3 +102,17 @@ You can toggle this mod using the key bind M.
 | Block / Item | cctvcraft:monitors |
 | Block / Item | cctvcraft:monitors/off |
 | Block / Item | cctvcraft:monitors/on |
+
+# Changes
+- 4.5.0
+  - Added custom buttons to the monitor screens
+  - The monitor connection tab now shows camera tags eg. Jammed, On, or Off
+  - Monitor lights now indicate if the camera is on or off
+  - Monitor switches now indicate if the floppy slot is full or not
+  - Compacted models for monitors
+  - Fixed the monitor screen name text
+  - Fixed the monitor screen connection text
+  - Fixed camera zoom for North, East, South-East and North-East directions
+  - Fixed monitor GUI lights not unblinking when the camera is missing
+- [4.4.0](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Monitors/d1cb20455c66917edb5023186b0a466a4a200832) and prior
+  - Unknown
