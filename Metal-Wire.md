@@ -16,7 +16,7 @@ The Metal Wire item is used as a crafting resource for some things in CCTV Craft
 | Information | Value |
 | --- | --- |
 | Namespace | cctvcraft |
-| Recipe Group | metal_wire |
+| Recipe Group | resource_metal_wire |
 
 # Tags
 ### Item tags
