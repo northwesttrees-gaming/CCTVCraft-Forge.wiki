@@ -2,25 +2,27 @@
 ### Changelogs
 For a full list of past update changes read this [Wiki Page](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Changelog)
 ### Work In Progress
-This changelog is not set in stone, things may change, and more changes most likely will be added as development progresses. You can give feedback on the discussions under [feedback](https://github.com/northwesttrees-gaming/CCTV-Craft/discussions/categories/feedback) if you think something might be better.
+This changelog is not set in stone, things may change, and more changes most likely will be added as development progresses.  
+You can give feedback on the discussions under [feedback](https://github.com/northwesttrees-gaming/CCTV-Craft/discussions/categories/feedback) if you think something might be better.
 
 # BETA
 ## 4.6.0 | Forge 1.19.2
 This update focuses on proximity sensors and alarm systems.  
 There is some QOL and bug fixes in this update too.
 
-* Added Sound Block
+* Added Aluminum Ore generation.
+* Added blocks for Aluminum Ore, and the Sound Block
+* Added items for Raw Aluminum, Copper Wire, Aluminum Ingots and the Hand Saw.
+* Added recipes for Raw Aluminum, Copper Wire and the Hand Saw.
+* Added tags for Copper Wire, Aluminum Ore, Raw Aluminum, Aluminum Ingot, Hand Saw, and Sound Blocks.
+* Added Copper Wire resourced to replace Redstone Dust in recipes.
+* Added block name to the message tag for Sound Blocks, Monitors, Cameras, and Jammers
+* Added on/off state to the Sound Block.
+* Added on/off sound to both Jammer blocks.
+* Added Permission Card support to the Sound Block
+* Added a Name USB support to the Sound Block
 * Added five Sound block alarm sounds
 * Added Sound block GUI
-* Added a Name USB support to the Sound Block
-* Added Permission Card support to the Sound Block
-* Added on/off state to the Sound Block
-* Added block name to the message tag for Sound Blocks, Monitors, Cameras, and Jammers
-* Added on/off sound to both Jammer blocks.
-* Added Aluminum Ore, Raw Aluminum and Aluminum Ingots
-* Added Blasting and Smelting recipes for Aluminum Ingots
-* Added Copper Wire resourced to replace Redstone Dust in recipes.
-* Added tags for Copper Wire, Aluminum Ore, Raw Aluminum, Aluminum Ingot, and Sound Blocks.
 * Updated the Permission Card and Remote Floppy Disk recipes.
 * Updated some of the block and item textures.
 * Removed old recipe unlocking system, this will be replaced using advancements.
