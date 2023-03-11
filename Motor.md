@@ -23,4 +23,4 @@ The Motor item is used as a crafting resource for some things in CCTV Craft.
 - cctvcraft:recipe/motor
 
 # NBT
-- None
+- None 
