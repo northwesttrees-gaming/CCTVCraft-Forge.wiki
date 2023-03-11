@@ -9,7 +9,7 @@
   - [Solar Cell](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Solar-Cell)
 - Metal
   - [Aluminum Ingot](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Aluminum-Ingot)
-  - Copper Wire
+  - [Copper Wire](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Copper-Wire)
   - [Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate)
   - [Metal Wire](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Wire)
   - [Raw Aluminum](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Raw-Aluminum)
