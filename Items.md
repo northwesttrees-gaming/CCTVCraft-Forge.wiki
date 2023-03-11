@@ -1,7 +1,7 @@
 # 📐 Crafting Resources
 - Hi-Tech
-  - [Display](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Display) 
   - [Antenna](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Antenna)
+  - [Display](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Display) 
   - [Drone Blade](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Drone-Blade)
   - [Lense](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Lense)
   - [Magnetic Coated Disk](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Magnetic-Coated-Disk)
