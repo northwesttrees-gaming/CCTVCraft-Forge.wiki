@@ -13,7 +13,7 @@ Motors might be used for other devices later on that require a motor in their cr
 | --- | --- | --- | --- | 
 | Row 1 |   | A |   |
 | Row 2 | A | B | A |
-| Row 3 |   | A |   |
+| Row 3 | A | A | A |
 
 | ID | Name | Tag |
 | --- | --- | --- |
@@ -37,6 +37,7 @@ Motors might be used for other devices later on that require a motor in their cr
 # Changes
 - 4.6.0
   - You now get two items when crafted instead of one.
+  - Recipe now requires two more Metal Plates
   - Updated the texture for the item.
   - Updated recipe from "Copper Ingot" to "Copper Wire".
   - Updated group tag from "resource_motor" to just "motor".
