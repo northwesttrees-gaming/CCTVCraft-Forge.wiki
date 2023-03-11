@@ -16,7 +16,7 @@ The Solar Cell item is used as a crafting resource for some things in CCTV Craft
 | Information | Value |
 | --- | --- |
 | Namespace | cctvcraft |
-| Recipe Group | solar_cell |
+| Recipe Group | resource_solar_cell |
 
 # Tags
 ### Recipe Tag:
