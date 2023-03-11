@@ -17,7 +17,7 @@ Jammers can turn off cameras automatically when they are on.
 
 ## Inventory
 The monitor has a total of six slots for [Remote Floppy Disk](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Remote-Floppy-Disk).  
-You can use the remote floppy disk on cameras by right-clicking them without sneaking to copy the position and data.  
+You can use the remote floppy disk on [cameras](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Cameras). by right-clicking them without sneaking to copy the position and data.  
 Once you have done that simply right-click on the monitor without sneaking to add the remote floppy disk to the monitor.  
 Right-clicking on the monitor holding a remote floppy disk while sneaking will remove the highest number slot remote floppy disk. The monitor will update the screen to show a new image based on how many slots are being used.  
 
@@ -83,7 +83,7 @@ You can toggle this mod using the key bind M.
 | ID | Name | Tag |
 | --- | --- | --- |
 | A | Iron Ingot | cctvcraft:recipe/iron_ingot |
-| B | Lense | cctvcraft:recipe/display |
+| B | Display | cctvcraft:recipe/display |
 | C | Redstone Dust | cctvcraft:recipe/redstone_dust |
 | D | Gold Ingot | cctvcraft:recipe/gold_ingot |
 
