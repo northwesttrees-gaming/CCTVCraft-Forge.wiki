@@ -11,7 +11,7 @@ Wooden Boards are a resource used in some recipes that require wood materials.
 The item has 192 for durability allowing you to craft three stacks of Wooden Boards or one stack per [Aluminum Ingot](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Aluminum-Ingot) used in the recipe.
 
 ## Recipe
-### Crafting recipe
+### Crafting Recipe
 | Crafting Table | Column 1 | Column 2 | Column 3 | 
 | --- | --- | --- | --- | 
 | Row 1 |   |   | A |
@@ -20,16 +20,16 @@ The item has 192 for durability allowing you to craft three stacks of Wooden Boa
 
 | ID | Name | Tag |
 | --- | --- | --- |
-| A | Aluminum Ingot | cctvcraft:recipe/aluminum_ingot |
-| B | Stick | cctvcraft:recipe/stick |
+| A | [Aluminum Ingot](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Aluminum-Ingot) | cctvcraft:recipe/aluminum_ingot |
+| B | [Stick](https://minecraft.fandom.com/wiki/Stick) | cctvcraft:recipe/stick |
 
-### Recipe group
+### Recipe Group
 | Information | Value |
 | --- | --- |
 | Namespace | cctvcraft |
 | Recipe Group | hand_saw |
 
-## Minecraft tags
+## Minecraft Tags
 | Type | Tag | Use |
 | --- | --- | --- |
 | Item | cctvcraft:recipe/hand_saw | Used in recipes |
