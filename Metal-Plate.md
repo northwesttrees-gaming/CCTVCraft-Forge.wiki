@@ -1,7 +1,14 @@
 # Overview
-The Metal Plate item is used as a crafting resource for some things in CCTV Craft.
+| ![Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/blob/main/Wiki/Images/wiki_metal_plate.png) |
+| --- |
+  
+**_See below for known changes to this item and older pages._**
+  
+Metal Plates are crafted from Aluminum Ingots which can be obtained in the [Overworld](https://minecraft.fandom.com/wiki/Overworld).  
+This item is mostly used as a crafting resource and does not have any other use.
 
-# Recipe
+## Recipe
+### Crafting recipe
 | Crafting Table | Column 1 | Column 2 | Column 3 | 
 | --- | --- | --- | --- | 
 | Row 1 |  |  |  |
@@ -12,16 +19,17 @@ The Metal Plate item is used as a crafting resource for some things in CCTV Craf
 | --- | --- | --- |
 | A | Aluminum Ingot | cctvcraft:recipe/aluminum_ingot |
 
+### Recipe group
 | Information | Value |
 | --- | --- |
 | Namespace | cctvcraft |
 | Recipe Group | metal_plate |
 
-# Tags
-### Recipe Tag:
+## Minecraft tags
+### Recipe tag
 - cctvcraft:recipe/metal_plate
 
-# NBT
+## Forge NBT
 - None
 
 # Changes
