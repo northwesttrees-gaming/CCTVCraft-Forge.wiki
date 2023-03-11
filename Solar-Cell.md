@@ -1,26 +1,40 @@
 # Overview
-The Solar Cell item is used as a crafting resource for some things in CCTV Craft.
+| ![Solar Cell](https://github.com/northwesttrees-gaming/CCTV-Craft/blob/main/Wiki/Images/wiki_solar_cell.png) |
+| --- |
+  
+**_See below for known changes to this item and older pages._**
+  
+The Solar Cell is a recipe resource item that is used in the crafting of the [Solar Panel](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Solar-Panel) block which is used for charging the [Drone Charger](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Drone-Charger) block.
 
-# Recipe
+## Recipe
+### Crafting Recipe
 | Crafting Table | Column 1 | Column 2 | Column 3 | 
 | --- | --- | --- | --- | 
-| Row 1 |  |  |  |
+| Row 1 |   |   |   |
 | Row 2 | A | A | A |
 | Row 3 | B | B | B |
 
 | ID | Name | Tag |
 | --- | --- | --- |
-| A | Glass | cctvcraft:recipe/glass |
-| B | Metal Plate | cctvcraft:recipe/metal_plate |
+| A | [Glass](https://minecraft.fandom.com/wiki/Glass) | cctvcraft:recipe/glass |
+| B | [Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate) | cctvcraft:recipe/metal_plate |
 
+### Recipe Group
 | Information | Value |
 | --- | --- |
 | Namespace | cctvcraft |
-| Recipe Group | resource_solar_cell |
+| Recipe Group | solar_cell |
 
-# Tags
-### Recipe Tag:
-- cctvcraft:recipe/solar_cell
+## Minecraft Tags
+| Type | Tag | Use |
+| --- | --- | --- |
+| Item | cctvcraft:recipe/solar_cell | Used in recipes |
 
-# NBT
+## Forge NBT
 - None
+
+# Changes
+- 4.6.0
+  - Updated the group tag.
+- [4.5.0](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Solar-Cell/ca39d94094723ca8131dd2f1a6bfef1c21423d38)
+  - Unknown
