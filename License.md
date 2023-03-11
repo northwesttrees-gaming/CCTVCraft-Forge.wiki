@@ -1,4 +1,8 @@
 A quick overview of what you can use the modification for, and what I don't want it used for.
+The project is not open-sourced and is not intended to be.
+The modification is created by Kieran Martin known by NorthWestTrees in the Minecraft Community using MCreator software.
+They hold the rights of the modification for all its assets codes and procedures. The following terms grant or revoke permissions for specific things as stated below. If you want to know if something is fine to use you can contact the creator at northwesttreesgaming@gmail.com for further information.
+
   
 ✅ Mod Packs  
 You can use the modification in mod packs.  
