@@ -30,12 +30,16 @@ The item has 192 for durability allowing you to craft three stacks of Wooden Boa
 | Recipe Group | hand_saw |
 
 ## Minecraft tags
-### Recipe tag
-- cctvcraft:recipe/hand_saw
+| Type | Tag | Use |
+| --- | --- | --- |
+| Item | cctvcraft:recipe/hand_saw | Used in recipes |
 
 ## Forge NBT
 - None
 
 # Changes
 - 4.6.0
-  - Created the Texture
+  - Created the texture.
+  - Added an item for the Hand Saw.
+  - Added a recipe for the Hand Saw.
+  - Added a tag for the Hand Saw.
