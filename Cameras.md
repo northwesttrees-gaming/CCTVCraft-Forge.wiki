@@ -47,3 +47,4 @@ Every mode has this filter so it will still happen when using Night Vision Mode.
     * **Layer 5:** _1281 to 2560 Blocks from the monitor._
     * **Layer 6:** _2561 to 5120 Blocks from the monitor._
     * **OUT OF RANGE:** _5121 and >_
+
