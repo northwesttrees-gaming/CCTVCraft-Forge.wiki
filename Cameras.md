@@ -22,7 +22,7 @@ Using a [Permission Card](https://github.com/northwesttrees-gaming/CCTV-Craft/wi
 ## Camera Numbers
 When viewing a camera you will see a red number on the top right position of the screen. This number lists the camera you are viewing from the monitor. The name of the camera will also be displayed on the top right of the screen. If there are any errors such as the camera being out of range this will show below the camera's name. You can change the camera you are viewing by pressing "A" and "D" to go between the cameras installed on the monitor.
 
-| Keybind | Use |
+| Key Bind | Use |
 | --- | --- |
 | A | Previous camera |
 | D | Next camera |
