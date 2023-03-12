@@ -11,6 +11,7 @@ This update focuses on proximity sensors and alarm systems.
 There is some QOL and bug fixes in this update too.
 
 * Added Aluminum Ore generation.
+* Added better Camera View icons when viewing cameras from monitors.
 * Added blocks for Aluminum Ore, and the Sound Block
 * Added items for Raw Aluminum, Copper Wire, Aluminum Ingots and the Hand Saw.
 * Added recipes for Raw Aluminum, Copper Wire and the Hand Saw.
@@ -29,6 +30,8 @@ There is some QOL and bug fixes in this update too.
 * Updated the Permission Card and Remote Floppy Disk recipes.
 * Updated some of the block and item textures.
 * Removed old recipe unlocking system, this will be replaced using advancements.
+* Capped camera view distance to fix a bug.
+* Camera view distance now is between 0 and 320 blocks between the monitor and camera.
 * Max camera distance no longer runs on world tick update, it now runs after the game rule command for it is executed.
 * Jammers now have proper hitboxes
 * Monitors now are toggled on/off without sneaking
