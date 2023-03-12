@@ -8,5 +8,5 @@
 - Screwdriver
 
 # 📡 Wireless
-- Remote 
+- [Remote](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Remote)
 - [Drone Controller](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Drone-Controller)
