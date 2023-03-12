@@ -10,29 +10,29 @@ You can give feedback on the discussions under [feedback](https://github.com/nor
 This update focuses on proximity sensors and alarm systems.  
 There is some QOL and bug fixes in this update too.
 
-* Added Aluminum Ore generation.
-* Added better Camera View icons when viewing cameras from monitors.
+* Added Aluminum Ore generation
+* Added better Camera View icons when viewing cameras from monitors
 * Added blocks for Aluminum Ore, and the Sound Block
-* Added items for Raw Aluminum, Copper Wire, Aluminum Ingots and the Hand Saw.
-* Added recipes for Raw Aluminum, Copper Wire and the Hand Saw.
-* Added tags for Copper Wire, Aluminum Ore, Raw Aluminum, Aluminum Ingot, Hand Saw, and Sound Blocks.
-* Added Copper Wire resourced to replace Redstone Dust in recipes.
+* Added items for Raw Aluminum, Copper Wire, Aluminum Ingots and the Hand Saw
+* Added recipes for Raw Aluminum, Copper Wire and the Hand Saw
+* Added tags for Copper Wire, Aluminum Ore, Raw Aluminum, Aluminum Ingot, Hand Saw, and Sound Blocks
+* Added Copper Wire resourced to replace Redstone Dust in recipes
 * Added block name to the message tag for Sound Blocks, Monitors, Cameras, and Jammers
-* Added on/off state to the Sound Block.
-* Added on/off sound to both Jammer blocks.
+* Added on/off state to the Sound Block
+* Added on/off sound to both Jammer blocks
 * Added Permission Card support to the Sound Block
 * Added a Name USB support to the Sound Block
 * Added five Sound block alarm sounds
 * Added Sound block GUI
-* Updated several recipes.
-* Updated several recipe groups for items.
-* Updated several textures for items and blocks.
-* Updated the Permission Card and Remote Floppy Disk recipes.
-* Updated some of the block and item textures.
-* Removed old recipe unlocking system, this will be replaced using advancements.
-* Capped camera view distance to fix a bug.
-* Camera view distance now is between 0 and 320 blocks between the monitor and camera.
-* Max camera distance no longer runs on world tick update, it now runs after the game rule command for it is executed.
+* Updated several recipes
+* Updated several recipe groups for items
+* Updated several textures for items and blocks
+* Updated the Permission Card and Remote Floppy Disk recipes
+* Updated some of the block and item textures
+* Removed old recipe unlocking system, this will be replaced using advancements
+* Capped camera view distance to fix a bug
+* Camera view distance now is between 0 and 320 blocks between the monitor and camera
+* Max camera distance no longer runs on world tick update, it now runs after the game rule command for it is executed
 * Jammers now have proper hitboxes
 * Monitors now are toggled on/off without sneaking
 * Opening the monitor GUI now requires you to sneak
@@ -40,5 +40,6 @@ There is some QOL and bug fixes in this update too.
 * Improved the permission card script, not it uses just one tag
 * Made custom model and texture for the Sound Block
 * Sound Blocks have an on/off pixel to indicate the state
+* Fixed player in creative mode flying after exiting the camera view mode
 * Fixed monitor on/off display message
 * Fixed monitor GUI being able to be opened when the monitor was off
