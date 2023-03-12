@@ -4,9 +4,9 @@ The Drone Blade item is used as a crafting resource for some things in CCTV Craf
 # Recipe
 | Crafting Table | Column 1 | Column 2 | Column 3 | 
 | --- | --- | --- | --- | 
-| Row 1 |  | A |  |
+| Row 1 |   | A |   |
 | Row 2 | A | B | A |
-| Row 3 |  | A |  |
+| Row 3 |   | A |   |
 
 | ID | Name | Tag |
 | --- | --- | --- |
