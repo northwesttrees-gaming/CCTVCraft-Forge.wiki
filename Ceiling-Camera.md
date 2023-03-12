@@ -20,27 +20,6 @@ This is a sub-page of the wiki page for [cameras](https://github.com/northwesttr
 | Namespace | cctvcraft |
 | Recipe Group | ceiling_camera |
 
-# Properties
-- Rotation: Player-side S/W/N/E
-- Transparency type: Cutout
-- Water logging: true
-- Material: IRON
-- Hardness: 5
-- Resistance: 15
-- Can Wal though the block: false
-- Tool to break: Pickaxe
-- Tool harvest level: Iron
-- Requires tool: true
-- Sound: METAL
-- Drop: Ceiling Camera Off
-- Creative tab: CCTV Craft
-- Tickrate: 1
-- Map color: IRON
-- Piston Reaction: BLOCK
-- Ai Pathfinding: BLOCKED
-- Tile entity: true
-- Generation: none
-
 # Tags
 | Type | Tag |
 | --- | --- |
