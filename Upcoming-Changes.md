@@ -25,6 +25,7 @@ There is some QOL and bug fixes in this update too.
 * Added five Sound block alarm sounds
 * Added Sound block GUI
 * Added Out Of Rage text to monitor's connections page when a camera is out of range.
+* Added remote support for cameras, monitors, and sound blocks.
 * Updated several recipes
 * Updated several recipe groups for items
 * Updated several textures for items and blocks
