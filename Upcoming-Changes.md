@@ -24,6 +24,7 @@ There is some QOL and bug fixes in this update too.
 * Added a Name USB support to the Sound Block
 * Added five Sound block alarm sounds
 * Added Sound block GUI
+* Added Out Of Rage text to monitor's connections page when a camera is out of range.
 * Updated several recipes
 * Updated several recipe groups for items
 * Updated several textures for items and blocks
