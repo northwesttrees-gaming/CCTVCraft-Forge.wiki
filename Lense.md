@@ -11,7 +11,7 @@ This resource is used in crafting [Camera](https://github.com/northwesttrees-gam
 | Crafting Table | Column 1 | Column 2 | Column 3 | 
 | --- | --- | --- | --- | 
 | Row 1 | A | B | A |
-| Row 2 | A | A | A |
+| Row 2 | A |   | A |
 | Row 3 | A | B | A |
 
 | ID | Name | Tag |
