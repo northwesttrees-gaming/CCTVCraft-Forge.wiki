@@ -42,9 +42,9 @@ The Remote is an item that can turn on or off devices remotely. The item durabil
 ## Forge NBT
 | Type | NBT Name | Use |
 | --- | --- | --- |
-| Item | remoteX | Stores the block's X position |
-| Item | remoteY | Stores the block's Y position |
-| Item | remoteZ | Stores the block's Z position |
+| Number | remoteX | Stores the block's X position |
+| Number | remoteY | Stores the block's Y position |
+| Number | remoteZ | Stores the block's Z position |
 
 # Changes
 - 4.6.0
