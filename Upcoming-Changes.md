@@ -13,9 +13,9 @@ There is some QOL and bug fixes in this update too.
 * Added Aluminum Ore generation
 * Added better Camera View icons when viewing cameras from monitors
 * Added blocks for Aluminum Ore, and the Sound Block
-* Added items for Raw Aluminum, Copper Wire, Aluminum Ingots and the Hand Saw
-* Added recipes for Raw Aluminum, Copper Wire and the Hand Saw
-* Added tags for Copper Wire, Aluminum Ore, Raw Aluminum, Aluminum Ingot, Hand Saw, and Sound Blocks
+* Added items for Raw Aluminum, Copper Wire, Speaker, Aluminum Ingots and the Hand Saw
+* Added recipes for Raw Aluminum, Copper Wire, Sound Blocks, Speaker, and the Hand Saw
+* Added tags for Copper Wire, Aluminum Ore, Raw Aluminum, Aluminum Ingot, Speaker, Hand Saw, and Sound Blocks
 * Added Copper Wire resourced to replace Redstone Dust in recipes
 * Added block name to the message tag for Sound Blocks, Monitors, Cameras, and Jammers
 * Added on/off state to the Sound Block
@@ -40,8 +40,11 @@ There is some QOL and bug fixes in this update too.
 * Opening the monitor GUI now requires you to sneak
 * Cameras, Monitors, Jammers, Drones, and Sound Blocks now use their localization for the default block name
 * Improved the permission card script, not it uses just one tag
+* Players using screwdrivers now require admin block permission to rotate the block.
 * Made custom model and texture for the Sound Block
 * Sound Blocks have an on/off pixel to indicate the state
+* Barbed Wire and Electric Fences no longer damage items.
+* Barbed Wire is now seen as "open" for pathfinding entities.
 * Fixed player in creative mode flying after exiting the camera view mode
 * Fixed monitor on/off display message
 * Fixed monitor GUI being able to be opened when the monitor was off
