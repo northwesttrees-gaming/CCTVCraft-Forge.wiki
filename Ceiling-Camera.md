@@ -1,5 +1,5 @@
 # Overview
-| ![Electric Chain Fence](https://github.com/northwesttrees-gaming/CCTV-Craft/blob/main/Wiki/Images/wiki_ceiling_camera.png) |
+| ![Ceiling Camera](https://github.com/northwesttrees-gaming/CCTV-Craft/blob/main/Wiki/Images/wiki_ceiling_camera.png) |
 | --- |
   
 ** _Please take a look below for known changes to this item and older pages._**  
