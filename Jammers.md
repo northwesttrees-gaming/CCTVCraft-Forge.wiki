@@ -6,6 +6,9 @@
   
 Jammers have a short-range signal that can disrupt camera states. When the jammer is off all cameras in the area will not be affected. 
 
+### Range
+Jammers affect a cube area of 65, 65, 65, or 32 blocks in radius.
+
 ### Breaking 
 If the jammer is broken in the on-state cameras will automatically go back to the default state they were in. 
 
@@ -51,6 +54,7 @@ Jammers can be turned on/off by right-clicking the block. When the jammer is tur
 # Changes
 - 4.6.0
   - Updated the crafting recipe
+  - Jammers now only affect a 32-block radius so a cube of 65 around the block.
 - [4.5.0](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Jammers/82086da9d7a2a2e03a9ee09ce28289f3b43ff5fb)
   - Added on/off models with unique textures for the block.
 - 4.3.0
