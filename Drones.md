@@ -1,16 +1,21 @@
 # Overview
+| ![Drone Block](https://github.com/northwesttrees-gaming/CCTV-Craft/blob/main/Wiki/Images/wiki_drone_block.png) |
+| --- |
+  
+** _Please take a look below for known changes to this item and older pages._**  
+  
 Drones are basically moveable cameras.
 
-# Movement and rotation
+### Movement and rotation
 Drones can be moved and rotated using key binds, rotation of the drone requires the drone to not be moving.
 
-# Modes
+### Modes
 Drones also have modes you can use modes by pressing the "M" key to cycle through a couple of modes
 * None
 * Flashlight
 * Night Vision
 
-# Actions
+### Actions
 Drones also have actions consisting of the following actions.
 * Bombs
 * Guns
@@ -18,33 +23,33 @@ Drones also have actions consisting of the following actions.
 * Break Block
 * Place Block
   
-# Jammers
+### Jammers
 Drones are affected by the jammer block and will turn off if they come near an active jammer.
 This will render the drone useless and require you to retrieve the drone.
 
-# Turning on/off
+### Turning on/off
 Drones can be turned on or off.
 When the drone is off drone does not consume energy.
 Also when the drone is off it can not be controlled with the [Drone Controller](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Drone-Controller)
-Dones in the off state is available to open the drone inventory through right shift-clicking the drone.
+Dones in the off-state is available to open the drone inventory through right shift-clicking the drone.
 
-# Permissions and naming
+### Permissions and naming
 Drones also support custom names using the Name USB.
 Also, they support setting permissions through the permission card like other cameras.
 
-# Energy
+### Energy
 Drones require energy provided by a [Drone Charger]() block.
 The drone must be placed directly on top of the block to start charging.
 The overlay when controlling the drone will show a yellow bar, when this bar is full the drone is fully charged.
 Drones will turn off when they run out of energy, this will kick the player from controlling the drone.
 
-# Inventory
+### Inventory
 Drones have two inventory sections, the left side has 18 slots that can be used for building and block breaking.
 The 6 slots on the right side are used for drone ammunition (bombs and rounds).
 The size slots on the right are used according to the top left to the bottom right slots.
 The slots for building can be cycled through to change your selected slot.
 
-## Supported Ammo
+### Supported Ammo
 - Regular Rounds
 - Blindness Rounds
 - Poison Rounds
@@ -57,27 +62,11 @@ The slots for building can be cycled through to change your selected slot.
 - Water Bombs
 - Lava Bombs
 
-# Drone Controls
-| Key | Use |
-| --- | --- |
-| W | Move Forward |
-| S | Move Backward |
-| A | Move Left |
-| D | Move Right |
-| X | Exit Drone Mode |
-| M | Cycle Mode |
-| UP | Faster Action Speed |
-| END | Previous Inventory SLot |
-| HOME | Next Inventory Slot |
-| DOWN | Slower Action Speed |
-| LEFT | Toggle Action On/Off |
-| RIGHT | Cycle Action |
-| SPACE | Move Up |
-| R-CTRL | Slower Move Speed |
-| R-SHIFT | Faster Move Speed |
-| L-SHIFT | Move Down |
+### Drone Controls
+See the [Key Bind](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Key-Binds) page for controls
 
-# Recipes
+## Recipes
+### Crafting Recipe
 | Crafting Table | Column 1 | Column 2 | Column 3 | 
 | --- | --- | --- | --- | 
 | Row 1 | A | B | A |
@@ -90,17 +79,49 @@ The slots for building can be cycled through to change your selected slot.
 | B | Metal Plate | ctvcraft:recipe/metal_plate |
 | C | Dye | cctvcraft:recipe/dye/\<color> |
 
+### Recipe Group
 | Information | Value |
 | --- | --- |
 | Namespace | cctvcraft |
 | Recipe Group | drone |
 
-# Tags
+## Minecraft Tags
 | Type | Tag |
 | --- | --- |
-| Block / Item | cctvcraft:drone |
-| Block / Item | cctvcraft:drone/off |
-| Block / Item | cctvcraft:drone/on |
+| Block/item | cctvcraft:drone |
+| Block/item | cctvcraft:drone/off |
+| Block/item | cctvcraft:drone/on |
 | Block | cctvcraft:drone/\<color> |
 | Block | cctvcraft:drone/\<color>/off |
 | Block | cctvcraft:drone/\<color>/on |
+
+## Forge NBT
+| Variable Type | Type | Name | Use |
+| --- | --- | --- | --- |
+| String | Block | Name | The name of the drone |
+| String | Block | State | The value of the block being on/off |
+| String | Block | JammedState | The state in which the drone was before it was jammed |
+| Logic | Block | IsBlockJammed | The value of the jammer is on/off |
+| Number | Block | JammerPosX | The position of the jammer |
+| Number | Block | JammerPosY | The position of the jammer |
+| Number | Block | JammerPosZ | The position of the jammer |
+| Number | Block | Energy | How much stored energy the drone has |
+| Number | Block | ViewX | The view position for the drone |
+| Number | Block | ViewY | The view position for the drone |
+| Number | Block | ViewZ | The view position for the drone |
+| Number | Block | HomePosX | The home location for the drone |
+| Number | Block | HomePosY | The home location for the drone |
+| Number | Block | HomePosZ | The home location for the drone |
+
+# Changes
+- 4.3.0
+  - Added drone blocks
+  - Added support for Drone Chargers
+  - Added Jammer support
+  - Added crafting recipe
+  - Added Minecraft tags
+  - Added custom overlay
+  - Added custom model
+  - Added dye support
+  - Added block textures.
+  - Added movement controls
