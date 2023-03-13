@@ -6,7 +6,7 @@
   - [Lense](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Lense)
   - [Magnetic Coated Disk](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Magnetic-Coated-Disk)
   - [Motor](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Motor)
-  - Speaker
+  - [Speaker](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Speaker)
   - [Solar Cell](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Solar-Cell)
 - Metal
   - [Aluminum Ingot](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Aluminum-Ingot)
