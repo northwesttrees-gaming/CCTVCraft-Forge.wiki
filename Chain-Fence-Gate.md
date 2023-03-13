@@ -47,6 +47,6 @@ When the gate is closed entities see this block as a "Fence" and they will gener
   - Updated the crafting recipe
   - Updated the block and item textures
   - Updated the recipe group.
-- [4.5.0]()
+- 4.5.0
    - Before 4.6.0 Metal Wire was Iron Nuggets.
    - Before 4.6.0 Metal Plates were Iron Ingots.
