@@ -1,18 +1,23 @@
 # Overview
+| ![Display](https://github.com/northwesttrees-gaming/CCTV-Craft/blob/main/Wiki/Images/wiki_name_usb.png) |
+| --- |
+  
+**_See below for known changes to this item and older pages._**
+  
 Name USB items are tools that can change some more advanced block names.  
 Names might have some function for the blocks such as display names for cameras or sound blocks.
 
-# Permisions
+### Permissions
 In most cases, you will need to be added to the device's admin list to change the block's name.
 
-# Interface
+### Interface
 Typing the name you wish to be used for the block's name and then pressing the name button will apply the name to the name USB.  
 
-# Applying The Name
+### Applying The Name
 Right-click while holding the Name USB in your main hand to apply the stored name to the block or device.
 
-# Recipes
-### Prior to 4.6.0
+## Recipe
+### Crafting Recipe
 | Crafting Table | Column 1 | Column 2 | Column 3 | 
 | --- | --- | --- | --- | 
 | Row 1 |   | A | C |
@@ -21,39 +26,31 @@ Right-click while holding the Name USB in your main hand to apply the stored nam
 
 | ID | Name | Tag |
 | --- | --- | --- |
-| A | Red Dye | cctvcraft:recipe/dye/red |
-| B | Redstone Dust | cctvcraft:recipe/redstone_dust |
-| C | Iron Ingot | cctvcraft:recipe/iron_ingot |
-
-| Information | Value |
-| --- | --- |
-| Namespace | cctvcraft |
-| Recipe Group | cctvcraft_usb_name |
-
-### 4.6.0 and up
-| Crafting Table | Column 1 | Column 2 | Column 3 | 
-| --- | --- | --- | --- | 
-| Row 1 |   | A | C |
-| Row 2 | A | B | A |
-| Row 3 | A | A |   |
-
-| ID | Name | Tag |
-| --- | --- | --- |
-| A | Red Dye | cctvcraft:recipe/dye/red |
+| A | [Red Dye](https://minecraft.fandom.com/wiki/Dye) | cctvcraft:recipe/dye/red |
 | B | [Metal Wire](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Wire) | cctvcraft:recipe/metal_wire |
 | C | [Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate) | cctvcraft:recipe/metal_plate |
 
+### Recipe Group
 | Information | Value |
 | --- | --- |
 | Namespace | cctvcraft |
 | Recipe Group | name_usb |
 
-# Tags
-| Type | Tag |
-| --- | --- |
-| Item | cctvcraft:tools/name_usb |
+## Minecraft Tags
+| Type | Tag | Use |
+| --- | --- | --- |
+| Item | cctvcraft:tools/name_usb | Used for mechanics and recipes |
 
 # NBT Tags
 | Type | Name | Use |
 | --- | --- | --- |
 | String | Name | Stores the text field input |
+
+# Changes
+- 4.6.0
+  - Updated the recipe.
+  - Updated the texture
+  - Updated the recipe group
+  - Added support for Sound Blocks
+- [4.5.0](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Name-USB/33bef07636ec203aabe86dfb9aed0ae46de96f97)
+  - Unknown
