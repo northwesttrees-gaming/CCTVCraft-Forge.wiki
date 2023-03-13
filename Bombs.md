@@ -30,7 +30,7 @@ When you craft the item you can place it inside the [drone's](https://github.com
 | B | Lava Bomb | [Lava Bucket](https://minecraft.fandom.com/wiki/Lava_Bucket) | cctvcraft:recipe/lava_bucket |
 | B | Peircing Bomb | [Iron Ingot](https://minecraft.fandom.com/wiki/Iron_Ingot) | cctvcraft:recipe/iron_ingot |
 | B | Poison Bomb | [Spider Eye](https://minecraft.fandom.com/wiki/Spider_Eye) | cctvcraft:recipe/spider_eye |
-| B | Regular Bomb | [Gunpowder]()https://minecraft.fandom.com/wiki/Gunpowder | cctvcraft:recipe/gun_powder |
+| B | Regular Bomb | [Gunpowder]()https://minecraft.fandom.com/wiki/Gunpowder) | cctvcraft:recipe/gun_powder |
 | B | Water Bomb | [Water Bucket](https://minecraft.fandom.com/wiki/Water_Bucket) | cctvcraft:recipe/water_bucket |
 
 ### Recipe Group
