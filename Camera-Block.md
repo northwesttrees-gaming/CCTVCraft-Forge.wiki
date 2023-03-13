@@ -1,5 +1,5 @@
 # Overview
-| ![Electric Chain Fence](https://github.com/northwesttrees-gaming/CCTV-Craft/blob/main/Wiki/Images/wiki_camera_block.png) |
+| ![Camera Block](https://github.com/northwesttrees-gaming/CCTV-Craft/blob/main/Wiki/Images/wiki_camera_block.png) |
 | --- |
   
 ** _Please take a look below for known changes to this item and older pages._**  
