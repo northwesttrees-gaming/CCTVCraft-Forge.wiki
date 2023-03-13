@@ -7,9 +7,7 @@
 Many blocks such as cameras, monitors, and drones use permissions for controlling what people can or can't do.
 
 ### Usage
-Right-clicking on a supported block with the permission card will open the permission editor.  
-The admin permission for that block must be empty or the player trying to use the card must have admin permission to open the interface.  
-Players with a server permission level of 2 Can set permissions without being an admin for the block.
+Right-clicking on a supported block with the permission card will open the permission editor. The admin permission for that block must be empty or the player trying to use the card must have admin permission to open the interface. Players with a server permission level of 2 Can set permissions without being an admin for the block.
 
 ### Text field
 - The text field is where you type the player's display name.  
