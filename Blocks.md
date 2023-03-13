@@ -25,7 +25,7 @@
 - [Monitor](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Monitors)
 
 # ⚡ Forge Energy
-- Drone Charger
+- [Drone Charger](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Drone-Charger)
 - Solar Panel
 
 # 💎 Minerals
