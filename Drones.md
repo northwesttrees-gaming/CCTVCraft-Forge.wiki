@@ -38,7 +38,7 @@ Drones also support custom names using the Name USB.
 Also, they support setting permissions through the permission card like other cameras.
 
 ### Energy
-Drones require energy provided by a [Drone Charger]() block.
+Drones require energy provided by a [Drone Charger](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Drone-Charger) block.
 The drone must be placed directly on top of the block to start charging.
 The overlay when controlling the drone will show a yellow bar, when this bar is full the drone is fully charged.
 Drones will turn off when they run out of energy, this will kick the player from controlling the drone.
