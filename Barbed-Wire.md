@@ -51,6 +51,7 @@ This block does not have Block NBT but it does apply entity NBT to the entity wh
 
 # Notes
 - 4.6.0
+  - Made items not take damage from the block
   - Changed pathfinding to use "open" like gates or doors.
   - Updated item and block textures
 - [4.3.0](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Barbed-Wire/11212d6ff6238a5d911bdf6f28b05b1002c39254)
