@@ -7,9 +7,8 @@
 - [Sound Block](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Sound-Block) 
 
 # 🧱 Building
-- Barbed Wire
+- [Barbed Wire](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Barbed-Wire)
 - Fences
-  - [Barbed Wire](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Barbed-Wire)
   - [Chain Fence](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Chain-Fence)
   - [Electric Chain Fence](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Electric-Chain-Fence)
 - Gates
