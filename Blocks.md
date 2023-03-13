@@ -29,7 +29,7 @@
 - [Solar Panel](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Solar-Panel)
 
 # 💎 Minerals
-- Aluminum Ore
+- [Aluminum Ore](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Aluminum-Ore)
 
 # 🚗 RC Tech
 - [Drones](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Drones)
