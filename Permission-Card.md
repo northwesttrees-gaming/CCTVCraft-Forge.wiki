@@ -67,5 +67,5 @@ This button will apply the changes to the desired role.
 # Changes
 - 4.6.0
   - Added Sound Block support
-- 4.5.0
+- [4.5.0](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Permission-Card/6c2d20e1458af9b2de3c7f8b598a4b23d31290b4)
   - Unknown
