@@ -5,7 +5,7 @@
 # 🪓 Tools
 - [Hand Saw](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Hand-Saw)
 - [Permission Card](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Permission-Card)
-- Screwdriver
+- [Screwdriver](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Screwdriver)
 
 # 📡 Wireless
 - [Remote](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Remote)
