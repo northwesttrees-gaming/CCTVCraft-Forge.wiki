@@ -67,6 +67,5 @@ This button will apply the changes to the desired role.
 # Changes
 - 4.6.0
   - Added Sound Block support
-  
 - 4.5.0
   - Unknown
