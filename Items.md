@@ -16,3 +16,6 @@
   - [Raw Aluminum](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Raw-Aluminum)
 - Wood 
   - [Wood Board](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Wooden-Board)
+# 🧨 Ammo
+- [Bombs](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Bombs)
+- [Rounds](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Rounds)
