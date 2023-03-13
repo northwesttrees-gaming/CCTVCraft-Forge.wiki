@@ -44,22 +44,29 @@ This button will apply the changes to the desired role.
 
 | ID | Name | Tag |
 | --- | --- | --- |
-| A | Cyan Dye | cctvcraft:recipe/dye/cyan |
-| B | Iron Nugget | cctvcraft:recipe/iron_nugget |
-| C | Redstone Dust | cctvcraft:recipe/redstone_dust |
-| D | Gold Nuget | cctvcraft:recipe/gold_nugget |
+| A | [Cyan Dye](https://minecraft.fandom.com/wiki/Dye) | cctvcraft:recipe/dye/cyan |
+| B | [Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate) | cctvcraft:recipe/metal_plate |
+| C | [Copper Wire](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Copper-Wire) | cctvcraft:recipe/copper_wire |
+| D | [Gold Nuget](https://minecraft.fandom.com/wiki/Gold_Nugget) | cctvcraft:recipe/gold_nugget |
 
+### Recipe Group
 | Information | Value |
 | --- | --- |
 | Namespace | cctvcraft |
-| Recipe Group | cctvcraft_permission_card |
+| Recipe Group | permission_card |
 
-## Tags
+## Minecraft Tags
 | Type | Tag | Use |
 | --- | --- | --- |
 | Item | cctvcraft:tools/permission_card | Recipe and general mechanics |
 | Block | cctvcraft:permission_card/blocks | Blocks that can be used on |
 
+## Forge NBT
+- None
+
 # Changes
+- 4.6.0
+  - Added Sound Block support
+  
 - 4.5.0
   - Unknown
