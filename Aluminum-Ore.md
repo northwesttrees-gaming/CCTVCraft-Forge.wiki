@@ -16,7 +16,7 @@ The block will drop [Raw Aluminum](https://github.com/northwesttrees-gaming/CCTV
 ## Minecraft Tags
 | Type | Tag | Use |
 | --- | --- | --- |
-| Block/item | cctvcraft:aluminum_ore | Recipes and some mechanics |
+| Block/item | cctvcraft:ore/aluminum | Recipes and some mechanics |
 
 ## Forge NBT
 - None
