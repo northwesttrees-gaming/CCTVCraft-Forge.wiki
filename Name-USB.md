@@ -41,7 +41,7 @@ Right-click while holding the Name USB in your main hand to apply the stored nam
 | --- | --- | --- |
 | Item | cctvcraft:tools/name_usb | Used for mechanics and recipes |
 
-# Forge NBT
+## Forge NBT
 | Type | Name | Use |
 | --- | --- | --- |
 | String | Name | Stores the text field input |
