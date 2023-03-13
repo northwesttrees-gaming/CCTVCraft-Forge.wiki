@@ -26,7 +26,7 @@
 
 # ⚡ Forge Energy
 - [Drone Charger](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Drone-Charger)
-- Solar Panel
+- [Solar Panel](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Solar-Panel)
 
 # 💎 Minerals
 - Aluminum Ore
