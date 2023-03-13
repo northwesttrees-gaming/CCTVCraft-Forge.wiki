@@ -11,6 +11,10 @@
   - [Barbed Wire](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Barbed-Wire)
   - [Chain Fence](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Chain-Fence)
   - [Electric Chain Fence](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Electric-Chain-Fence)
+- Barbed Wire
+- Gates
+  - Chain Fence Gate
+  - Double Chain Fence Gate
 
 # 📷 Cameras
 - [Cameras](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Cameras)
@@ -30,4 +34,3 @@
 
 # 🚗 RC Tech
 - [Drones](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Drones)
-
