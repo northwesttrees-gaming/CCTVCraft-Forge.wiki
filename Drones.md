@@ -45,7 +45,7 @@ Drones will turn off when they run out of energy, this will kick the player from
 
 ### Inventory
 Drones have two inventory sections, the left side has 18 slots that can be used for building and block breaking.
-The 6 slots on the right side are used for drone ammunition (bombs and rounds).
+The 6 slots on the right side are used for drone ammunition ([bombs](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Bombs) and [rounds](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Rounds)).
 The size slots on the right are used according to the top left to the bottom right slots.
 The slots for building can be cycled through to change your selected slot.
 
