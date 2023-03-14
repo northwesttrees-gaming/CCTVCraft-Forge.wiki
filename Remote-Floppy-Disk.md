@@ -59,5 +59,7 @@ Monitors use this item to read the position of the camera for connecting to the 
 - 4.6.0
   - Updated the texture
   - Updated the recipe group
+  - Updated Forge NBT tags by removing the Camera in the name.
+  - Monitors now get the new forge variable tags from the item.
 - [4.5.0](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Remote-Floppy-Disk/6196de30c95bf4a6ccb73e6f2fa0c869e57c8c8c)
   - Unknown
