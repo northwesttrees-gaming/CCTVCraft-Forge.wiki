@@ -50,10 +50,10 @@ Monitors use this item to read the position of the camera for connecting to the 
 ## Forge NBT
 | Type | NBT Name | Use |
 | --- | --- | --- |
-| String | CameraName | Stores the block's name |
-| Number | CameraPosX | Stores the block's X position |
-| Number | CameraPosY | Stores the block's Y position |
-| Number | CameraPosZ | Stores the block's Z position |
+| String | name | Stores the block's name |
+| Number | posX | Stores the block's X position |
+| Number | posY | Stores the block's Y position |
+| Number | posZ | Stores the block's Z position |
 
 # Changes
 - 4.6.0
