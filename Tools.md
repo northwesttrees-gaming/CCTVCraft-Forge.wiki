@@ -1,3 +1,7 @@
+# 🧨 Ammo
+- [Bombs](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Bombs)
+- [Rounds](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Rounds)
+
 # 💿 Storage Tech
 - [NameUSB](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Name-USB)
 - [Remote Floppy Disk](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Remote-Floppy-Disk)
