@@ -26,12 +26,14 @@ There is some QOL and bug fixes in this update too.
 * Added Sound block GUI
 * Added Out Of Rage text to monitor's connections page when a camera is out of range.
 * Added remote support for cameras, monitors, and sound blocks.
+* Updated Remote Floppy Disk Forge NBT tags
 * Updated several recipes
 * Updated several recipe groups for items
 * Updated several textures for items and blocks
 * Updated the Permission Card and Remote Floppy Disk recipes
 * Updated some of the block and item textures
 * Removed old recipe unlocking system, this will be replaced using advancements
+* Monitors now read the new NBT variables from Remote Floppy Disks.
 * Capped camera view distance to fix a bug
 * Camera view distance now is between 0 and 320 blocks between the monitor and camera
 * Max camera distance no longer runs on world tick update, it now runs after the game rule command for it is executed
