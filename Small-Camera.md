@@ -62,7 +62,7 @@ You can use a [Remote](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/
 | Variable Type | Type | Name | Use |
 | --- | --- | --- | --- |
 | String | Block | State | Sets the blocks on/off state |
-| String | Block | Name | Sets the blocks display name |
+| String | Block | name | Sets the blocks display name |
 | String | Block | JammedState | Used to know the jammer block state |
 | Logic | Block | IsBlockJammed | Used to know the jammer block state |
 | Number | Block | ViewX | Sets the view position for the block |
