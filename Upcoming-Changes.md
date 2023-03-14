@@ -27,6 +27,7 @@ There is some QOL and bug fixes in this update too.
 * Added Out Of Rage text to monitor's connections page when a camera is out of range.
 * Added remote support for cameras, monitors, and sound blocks.
 * Updated Remote Floppy Disk Forge NBT tags
+* Updated camera's Name variable to use a lowercase N instead.
 * Updated several recipes
 * Updated several recipe groups for items
 * Updated several textures for items and blocks
