@@ -78,5 +78,6 @@ You can use a [Remote](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/
   - Added support for remotes
   - Updated the crafting recipe
   - Updated the recipe group
+  - Updated the camera's Name variable to use a lowercase N instead.
 - 4.5.0
   - Unknown
