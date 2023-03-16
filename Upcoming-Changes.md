@@ -7,10 +7,13 @@ You can give feedback on the discussions under [feedback](https://github.com/nor
 
 # BETA
 ## 4.6.0 | Forge 1.19.2
-This update focuses on proximity sensors and alarm systems.  
-There is some QOL and bug fixes in this update too.
+This update focuses on proximity sensors, sound blocks and alarm systems. There is some QOL and bug fixes in this update too. A new system for NBT variables has been added to help manage the variable names. Local variables are also getting an overhaul with prefix names to help with the new NBT name system. Older elements that use NBT will require another update to add them to this system converting procedures takes a lot of time but new blocks, items and entities will all use this new system so it is easier to manage in the future.
 
 * Added Aluminum Ore generation
+* Added Main and Settings GUI for Alarm System
+* Added A way to override sounds from Sound Blocks using the Alarm System.
+* Added Support for renaming Alarm Systems and Sound Blocks.
+* Added a new variable naming system to help manage NBT names in the future.
 * Added better Camera View icons when viewing cameras from monitors
 * Added blocks for Aluminum Ore, and the Sound Block
 * Added items for Raw Aluminum, Copper Wire, Speaker, Aluminum Ingots and the Hand Saw
@@ -24,8 +27,9 @@ There is some QOL and bug fixes in this update too.
 * Added a Name USB support to the Sound Block
 * Added five Sound block alarm sounds
 * Added Sound block GUI
-* Added Out Of Rage text to monitor's connections page when a camera is out of range.
-* Added remote support for cameras, monitors, and sound blocks.
+* Added Out Of Rage text to monitor's connections page when a camera is out of range
+* Added remote support for cameras, monitors, and sound blocks
+* Added an easy way to update variables for Sound Blocks and Alarm Systems
 * Updated Remote Floppy Disk Forge NBT tags
 * Updated the camera's Name variable to use a lowercase N instead.
 * Updated several recipes
@@ -34,7 +38,7 @@ There is some QOL and bug fixes in this update too.
 * Updated the Permission Card and Remote Floppy Disk recipes
 * Updated some of the block and item textures
 * Removed old recipe unlocking system, this will be replaced using advancements
-* Monitors now read the new NBT variables from Remote Floppy Disks.
+* Monitors now read the new NBT variables from Remote Floppy Disks
 * Capped camera view distance to fix a bug
 * Camera view distance now is between 0 and 320 blocks between the monitor and camera
 * Max camera distance no longer runs on world tick update, it now runs after the game rule command for it is executed
