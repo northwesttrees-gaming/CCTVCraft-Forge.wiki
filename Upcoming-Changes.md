@@ -15,7 +15,7 @@ This update focuses on proximity sensors, sound blocks and alarm systems. There 
 * Added Support for renaming Alarm Systems and Sound Blocks.
 * Added a new variable naming system to help manage NBT names in the future.
 * Added better Camera View icons when viewing cameras from monitors
-* Added blocks for Aluminum Ore, and the Sound Block
+* Added blocks for Aluminum Ore, Sound Block, and Wall and Floor Alarm Systems.
 * Added items for Raw Aluminum, Copper Wire, Speaker, Aluminum Ingots and the Hand Saw
 * Added recipes for Raw Aluminum, Copper Wire, Sound Blocks, Speaker, and the Hand Saw
 * Added tags for Copper Wire, Aluminum Ore, Raw Aluminum, Aluminum Ingot, Speaker, Hand Saw, and Sound Blocks
