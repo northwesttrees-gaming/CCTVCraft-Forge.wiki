@@ -10,7 +10,6 @@ You can give feedback on the discussions under [feedback](https://github.com/nor
 This update focuses on proximity sensors, sound blocks and alarm systems. There is some QOL and bug fixes in this update too. A new system for NBT variables has been added to help manage the variable names. Local variables are also getting an overhaul with prefix names to help with the new NBT name system. Older elements that use NBT will require another update to add them to this system converting procedures takes a lot of time but new blocks, items and entities will all use this new system so it is easier to manage in the future.
 
 * Added Aluminum Ore generation
-* Added Main and Settings GUI for Alarm System
 * Added A way to override sounds from Sound Blocks using the Alarm System.
 * Added Support for renaming Alarm Systems and Sound Blocks.
 * Added a new variable naming system to help manage NBT names in the future.
@@ -26,7 +25,7 @@ This update focuses on proximity sensors, sound blocks and alarm systems. There 
 * Added Permission Card support to the Sound Block
 * Added a Name USB support to the Sound Block
 * Added five Sound block alarm sounds
-* Added Sound block GUI
+* Added Sound Block and Alarm System GUIs
 * Added Out Of Rage text to monitor's connections page when a camera is out of range
 * Added remote support for cameras, monitors, and sound blocks
 * Added an easy way to update variables for Sound Blocks and Alarm Systems
