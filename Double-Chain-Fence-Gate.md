@@ -36,19 +36,24 @@ When the gate is closed entities see this block as a "Fence" and they will gener
 | Type | Tag | Use |
 | --- | --- | --- |
 | Block/item | cctvcraft:double_chain_fence_gate | Recipes and some mechanics |
+| Block | cctvcraft:double_chain_fence_gate/bottom | Mainly mechanics |
+| Block | cctvcraft:double_chain_fence_gate/top | Mainly mechanics |
 
 ## Forge NBT
 | Variable Type | Type | Name | Use |
 | --- | --- | --- | --- |
-| Logic | Block | isPlaced | Makes sure the placement condition does not break the block when opening/closing the gate. |
+| Logic | Block | isPlaced | Helps with the placement of the block. |
+| Logic | Block | beingUsed | This is toggled before and after the blocks are replaced |
 
 # Changes
 - 4.6.0
   - Added isPlaced Forge NBT variable
+  - Added beingUsed| Forge NBT variable
   - Updated the crafting recipe
   - Updated the block and item textures
   - Updated the recipe group.
   - Removed AlternateRotation Forge NBT variable
+  - Fixed issue with the fence rotating when the block was clicked on the side.
 - 4.5.0
    - Before 4.6.0 Metal Wire was Iron Nuggets.
    - Before 4.6.0 Metal Plates were Iron Ingots.
