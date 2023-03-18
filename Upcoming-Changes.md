@@ -38,6 +38,7 @@ This update focuses on proximity sensors, sound blocks and alarm systems. There 
 * Updated the Permission Card and Remote Floppy Disk recipes
 * Updated some of the block and item textures
 * Removed old recipe unlocking system, this will be replaced using advancements
+* Removed fence gate and double fence gate AlternateRotation Forge NBT variable
 * Monitors now read the new NBT variables from Remote Floppy Disks
 * Capped camera view distance to fix a bug
 * Camera view distance now is between 0 and 320 blocks between the monitor and camera
@@ -55,3 +56,4 @@ This update focuses on proximity sensors, sound blocks and alarm systems. There 
 * Fixed player in creative mode flying after exiting the camera view mode
 * Fixed monitor on/off display message
 * Fixed monitor GUI being able to be opened when the monitor was off
+* Fixed issue with the fence gates and double fence gates rotating when the block was clicked on the side.
