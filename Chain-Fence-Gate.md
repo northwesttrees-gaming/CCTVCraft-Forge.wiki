@@ -40,13 +40,14 @@ When the gate is closed entities see this block as a "Fence" and they will gener
 ## Forge NBT
 | Variable Type | Type | Name | Use |
 | --- | --- | --- | --- |
-| Logic | Block | AlternateRotation | Mechanics for rotating the model when the gate is opened. |
 
 # Changes
 - 4.6.0
   - Updated the crafting recipe
   - Updated the block and item textures
   - Updated the recipe group.
+  - Removed AlternateRotation Forge NBT variable
+  - Fixed issue with the fence rotating when the block was clicked on the side.
 - 4.5.0
    - Before 4.6.0 Metal Wire was Iron Nuggets.
    - Before 4.6.0 Metal Plates were Iron Ingots.
