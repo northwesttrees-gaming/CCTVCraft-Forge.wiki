@@ -1,8 +1,8 @@
 # Overview
 ### Changelogs
-For a full list of past update changes read this [Wiki Page](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Changelog)
+For a complete list of past update changes read this [Wiki Page](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Changelog)
 ### Work In Progress
-This changelog is not set in stone, things may change, and more changes most likely will be added as development progresses.  
+This changelog is not set in stone, things may change, and more changes will likely be added as development progresses.  
 You can give feedback on the discussions under [feedback](https://github.com/northwesttrees-gaming/CCTV-Craft/discussions/categories/feedback) if you think something might be better.
 
 # BETA
@@ -29,6 +29,7 @@ This update focuses on proximity sensors, sound blocks and alarm systems. There 
 * Added Out Of Rage text to monitor's connections page when a camera is out of range
 * Added remote support for cameras, monitors, and sound blocks
 * Added an easy way to update variables for Sound Blocks and Alarm Systems
+* Added distance, pitch and minimum volume control for Alarm System for even more customizability.
 * Updated Remote Floppy Disk Forge NBT tags
 * Updated the camera's Name variable to use a lowercase N instead.
 * Updated several recipes
