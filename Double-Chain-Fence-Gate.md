@@ -40,10 +40,11 @@ When the gate is closed entities see this block as a "Fence" and they will gener
 ## Forge NBT
 | Variable Type | Type | Name | Use |
 | --- | --- | --- | --- |
-| Logic | Block | AlternateRotation | Mechanics for rotating the model when the gate is opened. |
+| Logic | Block | isPlaced | Makes sure the placement condition does not break the block when opening/closing the gate. |
 
 # Changes
 - 4.6.0
+  - Added isPlaced Forge NBT variable
   - Updated the crafting recipe
   - Updated the block and item textures
   - Updated the recipe group.
