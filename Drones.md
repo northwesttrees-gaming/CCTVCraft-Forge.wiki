@@ -35,7 +35,7 @@ Dones in the off-state is available to open the drone inventory through right sh
 
 ### Permissions and naming
 Drones also support custom names using the [Name USB](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Name-USB).
-Also, they support setting permissions through the permission card like other cameras.
+Also, they support setting permissions through the [permission card](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Permission-Card) like other cameras.
 
 ### Energy
 Drones require energy provided by a [Drone Charger](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Drone-Charger) block.
