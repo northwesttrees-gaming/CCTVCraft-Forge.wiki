@@ -16,6 +16,13 @@ Typing the name you wish to be used for the block's name and then pressing the n
 ### Applying The Name
 Right-click while holding the Name USB in your main hand to apply the stored name to the block or device.
 
+### Supported Blocks
+- [Camera Block](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Camera-Block)
+- [Ceiling Camera](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Ceiling-Camera)
+- [Drones](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Drones)
+- [Small Camera](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Small-Camera)
+- [Sound Block](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Sound-Block)
+
 ## Recipe
 ### Crafting Recipe
 | Crafting Table | Column 1 | Column 2 | Column 3 | 
