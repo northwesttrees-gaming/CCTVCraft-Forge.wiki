@@ -30,6 +30,7 @@ This update focuses on proximity sensors, sound blocks and alarm systems. There 
 * Added remote support for cameras, monitors, and sound blocks
 * Added an easy way to update variables for Sound Blocks and Alarm Systems
 * Added distance, pitch and minimum volume control for Alarm System for even more customizability.
+* Added the drone name to "Drone View" mode.
 * Updated Remote Floppy Disk Forge NBT tags
 * Updated the camera's Name variable to use a lowercase N instead.
 * Updated several recipes
