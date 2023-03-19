@@ -34,7 +34,7 @@ Also when the drone is off it can not be controlled with the [Drone Controller](
 Dones in the off-state is available to open the drone inventory through right shift-clicking the drone.
 
 ### Permissions and naming
-Drones also support custom names using the Name USB.
+Drones also support custom names using the [Name USB](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Name-USB).
 Also, they support setting permissions through the permission card like other cameras.
 
 ### Energy
