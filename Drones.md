@@ -114,6 +114,8 @@ See the [Key Bind](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Key-
 | Number | Block | HomePosZ | The home location for the drone |
 
 # Changes
+- 4.6.0
+  - Added drone name to "Drone View Mode"
 - 4.3.0
   - Added drone blocks
   - Added support for Drone Chargers
