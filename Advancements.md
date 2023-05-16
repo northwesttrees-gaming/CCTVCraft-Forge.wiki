@@ -18,3 +18,17 @@ As of 4.6.0, there is a massive advancement system part of CCTV Craft that I wil
   - Recipe for blasting Raw Aluminum
 - Rewards:
   - Experience: 10
+
+## Light Metal
+| [Top](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Advancements#overview) |
+| --- |
+- Prior Advancement:
+  - CCTV Craft
+- Requirements:
+  - Smelt Aluminum Ore
+- Unlocks:
+  - Recipe for crafting Hand Saws
+  - Recipe for crafting Metal Plates
+  - Recipe for crafting Lenses
+- Rewards:
+  - Experience: 10
