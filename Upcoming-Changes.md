@@ -16,7 +16,7 @@ This update focuses on proximity sensors, sound blocks and alarm systems. There 
 * Added better Camera View icons when viewing cameras from monitors
 * Added blocks for Aluminum Ore, Sound Block, and Wall and Floor Alarm Systems.
 * Added items for Raw Aluminum, Copper Wire, Speaker, Aluminum Ingots and the Hand Saw
-* Added recipes for Raw Aluminum, Copper Wire, Sound Blocks, Speaker, and the Hand Saw
+* Added recipes for Alarm System, Raw Aluminum, Copper Wire, Sound Blocks, Speaker, and the Hand Saw
 * Added tags for Copper Wire, Aluminum Ore, Raw Aluminum, Aluminum Ingot, Speaker, Hand Saw, and Sound Blocks
 * Added Copper Wire resourced to replace Redstone Dust in recipes
 * Added block name to the message tag for Sound Blocks, Monitors, Cameras, and Jammers
