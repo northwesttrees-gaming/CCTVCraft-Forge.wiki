@@ -3,6 +3,9 @@
 For upcoming changes read this [Wiki Page](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Upcoming-Changes)
 
 # BETA
+## 4.5.1 | Forge 1.19.4
+* Ported the mod from 1.19.2 to 1.19.4
+
 ## 4.5.0 | Forge 1.19.2
 There will be some minor fixes to adjust the code for MCreator 2023.1
 
