@@ -3,6 +3,16 @@
 For upcoming changes read this [Wiki Page](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Upcoming-Changes)
 
 # BETA
+## 4.6.3 | Forge 1.19.4
+* Ported 4.6.2 to Forge 1.19.4
+
+## 4.6.2 | Forge 1.19.2
+* Backported to 1.19.2
+* Fixed loot table for aluminum ore not working correctly.
+
+## 4.6.1 | Forge 1.19.4
+* Ported 4.6.0 to Minecraft 1.19.4
+
 ## 4.6.0 | Forge 1.19.2
 This update focuses on proximity sensors, sound blocks and alarm systems. There is some QOL and bug fixes in this update too. A new system for NBT variables has been added to help manage the variable names. Local variables are also getting an overhaul with prefix names to help with the new NBT name system. Older elements that use NBT will require another update to add them to this system converting procedures takes a lot of time but new blocks, items and entities will all use this new system so it is easier to manage in the future.
 
