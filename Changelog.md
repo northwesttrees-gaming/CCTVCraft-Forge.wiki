@@ -4,6 +4,7 @@ For upcoming changes read this [Wiki Page](https://github.com/northwesttrees-gam
 
 # BETA
 ## 4.6.3 | Forge 1.19.4
+* Applied fix for aluminum ore loot tables.
 * Ported 4.6.2 to Forge 1.19.4
 
 ## 4.6.2 | Forge 1.19.2
