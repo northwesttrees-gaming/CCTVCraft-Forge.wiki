@@ -20,10 +20,13 @@ The entire system has been redesigned from the ground up. In addition, more feat
 - Added a new drone entity model for the entity version
 - Added a solar panel 'on' block when the solar panel is active.
 - Added command for CCTV Craft to handle script for the drone.
+- Added a Wooden Battery block
 - Changed solar panel power output to 4, 2, 2 and 1 from 100, 50, 50 and 25
-- Changed solar panel textures, it now uses the 16x16 image size.
+- Changed solar panel textures, it now uses the 16x16 image size
 - Removed drone block support
 - Drone energy is now impacted by health, height, weather, and movement speed
+- Wooden Battery blocks can send or receive 32 FE points for each tick
+- Wooden Battery blocks can store 40,000 FE points
 
 ## 4.9.0 | Forge 1.20.1
 This will be a simple port from 1.19.4 to 1.20.1
