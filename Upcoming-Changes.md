@@ -21,9 +21,17 @@ The entire system has been redesigned from the ground up. In addition, more feat
 - Added a solar panel 'on' block when the solar panel is active.
 - Added command for CCTV Craft to handle script for the drone.
 - Added a Wooden Battery block
-- Changed solar panel power output to 4, 2, 2 and 1 from 100, 50, 50 and 25
+- Added a Wooden Drone Charger
+- Added Wooden Solar Panel blocks
+- Wooden Drone Charger can send up to 32 FE/t
+- Changed the solar panel tags to 'cctvcraft:solar_panel/wooden'
+- Changed the drone charger tags to 'cctvcraft:drone_charger/wooden'
+- Changed solar panel now outputs random values based on the weather thunder+rain 0~2 rain/thunder 2~4, and clear 4~8 FE/t
 - Changed solar panel textures, it now uses the 16x16 image size
+- Changed drone charger textures, it now uses the 16x16 image size
 - Removed drone block support
+- Removed drone charger block
+- Removed solar panel block
 - Drone energy is now impacted by health, height, weather, and movement speed
 - Wooden Battery blocks can send or receive 32 FE points for each tick
 - Wooden Battery blocks can store 40,000 FE points
