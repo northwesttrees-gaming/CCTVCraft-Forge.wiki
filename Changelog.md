@@ -3,6 +3,9 @@
 For upcoming changes read this [Wiki Page](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Upcoming-Changes)
 
 # BETA
+## 4.7.0 | 
+* Ported from 4.6.3 to Forge 1.20.1
+
 ## 4.6.3 | Forge 1.19.4
 * Applied changes from 4.6.2
 * Ported 4.6.2 to Forge 1.19.4
