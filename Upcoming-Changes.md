@@ -10,15 +10,20 @@ You can give feedback on the discussions under [feedback](https://github.com/nor
 This update overhauls the drone feature in the mod from something grid-based to something dynamic using entities.
 The entire system has been redesigned from the ground up. In addition, more features are planned for drones as well.
 
+### Changes
 - Added drone entity support
 - Added drone entity movement controls
 - Added drone entity key binds
 - Added drone entity avoidance system
 - Added drone entity energy system
+- Added three new slots to the drone's inventory for upgrades
 - Added a new drone entity model for the entity version
+- Added a solar panel 'on' block when the solar panel is active.
+- Added command for CCTV Craft to handle script for the drone.
 - Changed solar panel power output to 4, 2, 2 and 1 from 100, 50, 50 and 25
+- Changed solar panel textures
 - Removed drone block support
-- Drone energy is now impacted by health, height, weather, and movement speed.
+- Drone energy is now impacted by health, height, weather, and movement speed
 
 ## 4.9.0 | Forge 1.20.1
 This will be a simple port from 1.19.4 to 1.20.1
