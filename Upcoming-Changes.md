@@ -16,7 +16,7 @@ The entire system has been redesigned from the ground up. In addition, more feat
 - Added drone entity avoidance system
 - Added drone entity energy system
 - Added a new drone entity model for the entity version
-- Changed solar panel power output to 25, 15, 15 and 5 from 100, 50, 50 and 25
+- Changed solar panel power output to 4, 2, 2 and 1 from 100, 50, 50 and 25
 - Removed drone block support
 
 ## 4.9.0 | Forge 1.20.1
