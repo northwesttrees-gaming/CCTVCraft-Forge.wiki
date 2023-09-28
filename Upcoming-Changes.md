@@ -6,8 +6,18 @@ This changelog is not set in stone, things may change, and more changes will lik
 You can give feedback on the discussions under [feedback](https://github.com/northwesttrees-gaming/CCTV-Craft/discussions/categories/feedback) if you think something might be better.
 
 # BETA
-## 4.7.0 | Forge 1.20.1
-This will be a quick port to the latest MCreator version, no new features will be added. Once this is done I will start working on the next update.
-
 ## 4.8.0 | Forge 1.19.4
-More information will be released once development starts.
+This update overhauls the drone feature in the mod from something grid-based to something dynamic using entities.
+The entire system has been redesigned from the ground up. In addition, more features are planned for drones as well.
+
+- Added drone entity support
+- Added drone entity movement controls
+- Added drone entity key binds
+- Added drone entity avoidance system
+- Added drone entity energy system
+- Added a new drone entity model for the entity version
+- Changed solar panel power output to 25, 15, 15 and 5 from 100, 50, 50 and 25
+- Removed drone block support
+
+## 4.9.0 | Forge 1.20.1
+This will be a simple port from 1.19.4 to 1.20.1
