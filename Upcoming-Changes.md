@@ -21,7 +21,7 @@ The entire system has been redesigned from the ground up. In addition, more feat
 - Added a solar panel 'on' block when the solar panel is active.
 - Added command for CCTV Craft to handle script for the drone.
 - Changed solar panel power output to 4, 2, 2 and 1 from 100, 50, 50 and 25
-- Changed solar panel textures
+- Changed solar panel textures, it now uses the 16x16 image size.
 - Removed drone block support
 - Drone energy is now impacted by health, height, weather, and movement speed
 
