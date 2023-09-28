@@ -18,6 +18,7 @@ The entire system has been redesigned from the ground up. In addition, more feat
 - Added a new drone entity model for the entity version
 - Changed solar panel power output to 4, 2, 2 and 1 from 100, 50, 50 and 25
 - Removed drone block support
+- Drone energy is now impacted by health, height, weather, and movement speed.
 
 ## 4.9.0 | Forge 1.20.1
 This will be a simple port from 1.19.4 to 1.20.1
