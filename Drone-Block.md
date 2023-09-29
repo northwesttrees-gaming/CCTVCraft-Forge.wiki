@@ -2,9 +2,11 @@
 | ![Drone Block](https://github.com/northwesttrees-gaming/CCTV-Craft/blob/main/Wiki/Images/wiki_drone_block.png) |
 | --- |
   
-** _Please take a look below for known changes to this item and older pages._**  
-  
-Drones are basically moveable cameras.
+## Post 4.8.0
+These blocks were removed in CCTV Craft 4.8.0 in favour of a [Drone Entity](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Drone-Entity).
+
+## Pre 4.8.0
+Drone blocks are basically moveable cameras. They can be controlled by the player using keybinds to do specific things like actions movement and so on. Though they are limited to a grid-based control system they can allow the player to move a remote camera around the world.
 
 ### Movement and rotation
 Drones can be moved and rotated using key binds, rotation of the drone requires the drone to not be moving.
@@ -31,7 +33,7 @@ This will render the drone useless and require you to retrieve the drone.
 Drones can be turned on or off.
 When the drone is off drone does not consume energy.
 Also when the drone is off it can not be controlled with the [Drone Controller](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Drone-Controller)
-Dones in the off-state is available to open the drone inventory through right shift-clicking the drone.
+Dones in the off-state are available to open the drone inventory through right shift-clicking the drone.
 
 ### Permissions and naming
 Drones also support custom names using the [Name USB](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Name-USB).
@@ -41,7 +43,7 @@ Also, they support setting permissions through the [permission card](https://git
 Drones require energy provided by a [Drone Charger](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Drone-Charger) block.
 The drone must be placed directly on top of the block to start charging.
 The overlay when controlling the drone will show a yellow bar, when this bar is full the drone is fully charged.
-Drones will turn off when they run out of energy, this will kick the player from controlling the drone.
+Drones will turn off when they run out of energy, this will prevent the player from controlling the drone.
 
 ### Inventory
 Drones have two inventory sections, the left side has 18 slots that can be used for building and block breaking.
@@ -114,6 +116,8 @@ See the [Key Bind](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Key-
 | Number | Block | HomePosZ | The home location for the drone |
 
 # Changes
+- 4.8.0
+  - Removed Drone Blocks to use Drone Entities.
 - 4.6.0
   - Added drone name to "Drone View Mode"
 - 4.3.0
