@@ -30,6 +30,7 @@
 
 # 💎 Minerals
 - [Aluminum Ore](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Aluminum-Ore)
+- [Tin Ore](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Tin-Ore)
 
 # 🚗 RC Tech
 - [Drones](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Drones)
