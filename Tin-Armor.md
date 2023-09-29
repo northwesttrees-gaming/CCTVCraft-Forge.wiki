@@ -1,5 +1,5 @@
 # Overview
-Tin Armor can be made like regular armor but using [Tin Ingots]() for the resource. The armor can be repaired using Tin Ingots as you would normally for other armor types. Though it's not as strong as Iron Armor or as durable it is better than Leather or Gold.
+Tin Armor can be made like regular armor but using [Tin Ingots](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Tin-Ingot) for the resource. The armor can be repaired using Tin Ingots as you would normally for other armor types. Though it's not as strong as Iron Armor or as durable it is better than Leather or Gold.
 
 # Settings
 You can find the settings for each armor piece below.
