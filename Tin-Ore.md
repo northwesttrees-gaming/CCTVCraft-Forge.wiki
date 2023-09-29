@@ -9,7 +9,7 @@ The block will drop [Raw Tin](https://github.com/northwesttrees-gaming/CCTV-Craf
 ## Minecraft Tags
 | Type | Tag | Use |
 | --- | --- | --- |
-| Block/item | forge:ore/tin | Recipes and some mechanics |
+| Block/item | forge:ores/tin | Recipes and some mechanics |
 
 # Changes
 - 4.8.0
