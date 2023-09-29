@@ -58,6 +58,45 @@ The entire system has been redesigned from the ground up. In addition, more feat
   - Added a Wooden Battery block
   - Wooden Battery blocks can send or receive 32 FE points for each tick
   - Wooden Battery blocks can store 40,000 FE points  
+  
+**Raw Tin:**
+  - Added Raw Tin item
+  - Added Raw Tin tags
+  - Added Raw Tin textures
+  - Added Raw Tin smelting and blasting recipes
+  
+**Tin Ingot:**
+  - Added Tin Ingot item
+  - Added Tin Ingot tags
+  - Added Tin Ingot textures
+  - Added Tin Ingot crafting, smelting and blasting recipes
+  
+**Tin Block:**
+  - Added Tin Block
+  - Added Tin Block tags
+  - Added Tin Block texture
+  - Added Tin Block crafting recipes.
+  
+**Tin Nugget:
+  - Added Tin Nugget item
+  - Added Tin Nugget tags
+  - Added Tin Nugget texture
+  - Added Tin Nugget crafting, smelting and blasting recipes.
+  
+**Tin Armor**
+  - Added Tin Armor
+  - Added Tin Armor texture
+  - Added Tin Armor recipes
+  - Added Tin Armor tags
+  
+**Tin Ore:**
+  - Added the tags
+  - Added Tin Ore and Deepslate Tin Ore blocks
+  - Added Tin Ore and Deepslate Tin Ore Loot Tables
+  - Deepslate Tin Ore will only generate at or below Y level 0 in the overworld
+  - Tin Ore will only generate at or above Y level 0 in the overworld
+  - Tin Ore and Deepslate Tin Ore Generate between Y level -32 and 32
+  - Created textures
 
 ## 4.9.0 | Forge 1.20.1
 This will be a simple port from 1.19.4 to 1.20.1
