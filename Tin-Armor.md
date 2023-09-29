@@ -22,3 +22,48 @@ Tags can be used for cross-mod support.
 | Chestplate | cctvcraft:chestplate/tin |
 | Leggings | cctvcraft:leggings/tin |
 | Boots | cctvcraft:boots/tin |
+| Gear | forge:gear/tin |
+
+# Recipes
+### Smelting and Blasting
+Tin armor can be smelted for Tin Nuggets in both the blast furnace and regular furnace.
+
+| Furnace | Input | Output |
+| --- | --- | --- |
+| Item/Tag | forge:gear/tin | Tin Nugget |
+
+| Blast Furnace | Input | Output |
+| --- | --- | --- |
+| Item/Tag | forge:gear/tin | Tin Nugget |
+
+### Crafting
+Armor can be crafted using the templates below in the crafting table.  
+Items should be Tin Ingots.
+
+**Tin Helmet:**
+| Crafting Table | Column 1 | Column 2 | Column 3 | 
+| --- | --- | --- | --- | 
+| Row 1 | A | A | A |
+| Row 2 | A |   | A |
+| Row 3 |   |   |   |
+
+**Tin Chestplate:**
+| Crafting Table | Column 1 | Column 2 | Column 3 | 
+| --- | --- | --- | --- | 
+| Row 1 | A |   | A |
+| Row 2 | A | A | A |
+| Row 3 | A | A | A |
+
+**Tin Leggings:**
+| Crafting Table | Column 1 | Column 2 | Column 3 | 
+| --- | --- | --- | --- | 
+| Row 1 | A | A | A |
+| Row 2 | A |   | A |
+| Row 3 | A |   | A |
+
+**Tin Boots:**
+| Crafting Table | Column 1 | Column 2 | Column 3 | 
+| --- | --- | --- | --- | 
+| Row 1 |   |   |   |
+| Row 2 | A |   | A |
+| Row 3 | A |   | A |
