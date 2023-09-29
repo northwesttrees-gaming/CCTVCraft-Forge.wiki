@@ -38,7 +38,10 @@ Tin armor can be smelted for Tin Nuggets in both the blast furnace and regular f
 
 ### Crafting
 Armor can be crafted using the templates below in the crafting table.  
-Items should be Tin Ingots.
+Items should be Tin Ingots.  
+  
+Recipes used the following tag for the crafting items.
+> forge:ingots/tin
 
 **Tin Helmet:**
 | Crafting Table | Column 1 | Column 2 | Column 3 | 
