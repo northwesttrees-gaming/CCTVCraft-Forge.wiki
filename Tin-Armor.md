@@ -28,11 +28,7 @@ Tags can be used for cross-mod support.
 ### Smelting and Blasting
 Tin armor can be smelted for Tin Nuggets in both the blast furnace and regular furnace.
 
-| Furnace | Input | Output |
-| --- | --- | --- |
-| Item/Tag | forge:gear/tin | Tin Nugget |
-
-| Blast Furnace | Input | Output |
+| Furnace/Blasting Furnace | Input | Output |
 | --- | --- | --- |
 | Item/Tag | forge:gear/tin | Tin Nugget |
 
