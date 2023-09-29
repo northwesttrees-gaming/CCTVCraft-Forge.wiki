@@ -42,14 +42,13 @@ Thins with the * are things that need to be worked on still.
 | *O | Enabled/Disable Drone Overlay |
 | *Up + A | Next Action |
 | *Up + I | Next Inventory Slot |
-| *Up + S | Increase Speed |
+| Up + S | Increase Speed |
 | *Up + W | Next Weapon Slot |
 | *Down + A | Previous Action |
 | *Down + I | Previous Inventory Slot |
-| *Down + S | Decrease Speed |
+| Down + S | Decrease Speed |
 | *Down + W | Previous Weapon Slot |
-| *Left-Click | Use Primary Action |
-| *Right-Click | Use Secondary Action |
+| *Space | Use Action |
 
 # Changes
 - 4.8.0
