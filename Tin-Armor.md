@@ -77,3 +77,4 @@ Recipes used the following tag for the crafting items.
   - Added Tin Armor textures
   - Added Tin Armor crafting recipes
   - Added Tin Armor tags
+  - Tin Armor can be smelted/blasted to get Tin Nugget
