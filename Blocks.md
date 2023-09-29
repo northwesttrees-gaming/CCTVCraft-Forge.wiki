@@ -1,6 +1,5 @@
 # 🧪 Advanced
 - [Jammer](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Jammers)
-- Proximity Sensor
 
 # 🔊 Alarms
 - Alarm System
@@ -8,12 +7,12 @@
 
 # 🧱 Building
 - [Barbed Wire](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Barbed-Wire)
-- Fences
-  - [Chain Fence](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Chain-Fence)
-  - [Electric Chain Fence](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Electric-Chain-Fence)
-- Gates
-  - [Chain Fence Gate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Chain-Fence-Gate)
-  - [Double Chain Fence Gate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Double-Chain-Fence-Gate)
+- [Chain Fence](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Chain-Fence)
+- [Chain Fence Gate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Chain-Fence-Gate)
+- [Double Chain Fence Gate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Double-Cha-=in-Fence-Gate)
+- [Electric Chain Fence](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Electric-Chain-Fence)
+- Doors
+- Trapdoors
 
 # 📷 Cameras
 - [Cameras](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Cameras)
@@ -25,12 +24,16 @@
 - [Monitor](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Monitors)
 
 # ⚡ Forge Energy
+- Battery
 - [Drone Charger](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Drone-Charger)
 - [Solar Panel](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Solar-Panel)
+- Tin Cable
 
 # 💎 Minerals
 - [Aluminum Ore](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Aluminum-Ore)
 - [Tin Ore](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Tin-Ore)
+- Tin Block
+- Raw Tin Block
 
 # 🚗 RC Tech
-- [Drones](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Drones)
+- [Drones Blocks](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Drones)
