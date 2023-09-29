@@ -18,10 +18,10 @@ These tags are used in smelting recipes for crafting [Tin Nuggets]().
 Tags can be used for cross-mod support.
 | Item | Tag |
 | --- | --- |
-| Helmet | cctvcraft:helmet/tin |
-| Chestplate | cctvcraft:chestplate/tin |
-| Leggings | cctvcraft:leggings/tin |
-| Boots | cctvcraft:boots/tin |
+| Helmet | forge:helmets/tin |
+| Chestplate | forge:chestplates/tin |
+| Leggings | forge:leggings/tin |
+| Boots | forge:boots/tin |
 | Gear | forge:gear/tin |
 
 # Recipes
