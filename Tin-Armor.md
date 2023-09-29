@@ -67,3 +67,10 @@ Items should be Tin Ingots.
 | Row 1 |   |   |   |
 | Row 2 | A |   | A |
 | Row 3 | A |   | A |
+
+# Changes
+- 4.8.0
+  - Added Tin Armor
+  - Added Tin Armor textures
+  - Added Tin Armor crafting recipes
+  - Added Tin Armor tags
