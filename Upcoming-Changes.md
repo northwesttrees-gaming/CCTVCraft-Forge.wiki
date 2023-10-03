@@ -77,18 +77,25 @@ The entire system has been redesigned from the ground up. In addition, more feat
   - Added Tin Block texture
   - Added Tin Block crafting recipes.
   
-**Tin Nugget:
-  - Added Tin Nugget item
-  - Added Tin Nugget tags
-  - Added Tin Nugget texture
-  - Added Tin Nugget crafting, smelting and blasting recipes.
-  
-**Tin Armor**
+**Tin Armor:**
   - Added Tin Armor
   - Added Tin Armor texture
   - Added Tin Armor recipes
   - Added Tin Armor tags
   
+**Tin Cable:**
+- Added Tin Cable blocks
+- Added Tin Cable textures
+- Added Tin Cable recipes
+- Added Tin Cable tag
+- Added Tin Cable NBT tags
+  
+**Tin Nugget:**
+  - Added Tin Nugget item
+  - Added Tin Nugget tags
+  - Added Tin Nugget texture
+  - Added Tin Nugget crafting, smelting and blasting recipes.
+   
 **Tin Ore:**
   - Added the tags
   - Added Tin Ore and Deepslate Tin Ore blocks
