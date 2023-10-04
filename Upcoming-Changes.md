@@ -11,8 +11,12 @@ This update overhauls the drone feature in the mod from something grid-based to 
 The entire system has been redesigned from the ground up. In addition, more features are planned for drones as well.
 
 ### Changes
+**Advancements:**
+  - Added some new advancement
+  - Resorted some old advancements
+  
 **Commands:**
-  - Added command for CCTV Craft to handle script for the drone.
+  - Added command for CCTV Craft to handle script for the drone
   
 **Drone Block:**
 - Removed Drone block support
@@ -51,8 +55,8 @@ The entire system has been redesigned from the ground up. In addition, more feat
   - Wooden Solar Panel blocks can now generate 0-2 FE/t when it's raining and thundering
   - Wooden Solar Panel blocks can now generate 2-4 FE/t when it's raining or thundering
   - Wooden Solar Panel blocks can now generate 4-8 FE/t when it's clear
-  - Wooden Solar Panel blocks no longer store energy.
-  - Wooden Solar Panel blocks no longer receive energy.
+  - Wooden Solar Panel blocks no longer store energy
+  - Wooden Solar Panel blocks no longer receive energy
   
 **Wooden Battery:**
   - Added a Wooden Battery block
@@ -75,7 +79,7 @@ The entire system has been redesigned from the ground up. In addition, more feat
   - Added Tin Block
   - Added Tin Block tags
   - Added Tin Block texture
-  - Added Tin Block crafting recipes.
+  - Added Tin Block crafting recipes
   
 **Tin Armor:**
   - Added Tin Armor
@@ -94,7 +98,7 @@ The entire system has been redesigned from the ground up. In addition, more feat
   - Added Tin Nugget item
   - Added Tin Nugget tags
   - Added Tin Nugget texture
-  - Added Tin Nugget crafting, smelting and blasting recipes.
+  - Added Tin Nugget crafting, smelting and blasting recipes
    
 **Tin Ore:**
   - Added the tags
