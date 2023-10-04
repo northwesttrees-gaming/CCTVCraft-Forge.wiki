@@ -108,6 +108,12 @@ The entire system has been redesigned from the ground up. In addition, more feat
   - Tin Ore will only generate at or above Y level 0 in the overworld
   - Tin Ore and Deepslate Tin Ore Generate between Y level -32 and 32
   - Created textures
+  
+**Aluminum Battery:**
+  - Added textures
+  - Added states
+  - Added crafting recipe
+  - Added resource tag 
 
 ## 4.9.0 | Forge 1.20.1
 This will be a simple port from 1.19.4 to 1.20.1
