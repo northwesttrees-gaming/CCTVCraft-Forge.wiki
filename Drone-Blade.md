@@ -2,7 +2,9 @@
 | ![Drone Blades](https://github.com/northwesttrees-gaming/CCTV-Craft/blob/main/Wiki/Images/wiki_drone_blade.png) |
 | --- |
   
-Drone Blades are resources used in the crafting recipes for [Drones](). They require Motors and Metal Plates.  
+Drone Blades are resources used in the crafting recipes for [Drones](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Drones).  
+  
+To craft Drone Blades they require one [Motor](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Motor) and four [Metal Plates](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate).  
   
 There are not many other uses for this resource at the moment other than drones.
 
@@ -30,9 +32,6 @@ There are not many other uses for this resource at the moment other than drones.
 | --- | --- | --- | --- |
 | Item | cctvcraft:recipe/drone_blade | Used in recipes | 1.7.0 and before |
 | Item | forge:blades/drone | Used in recipes | 1.8.0 and after |
-
-# Forge NBT
-- None
 
 # Changes
 - 1.8.0
