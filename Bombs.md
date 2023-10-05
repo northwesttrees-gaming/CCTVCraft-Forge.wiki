@@ -46,6 +46,9 @@ When you craft the item you can place it inside the [drone's](https://github.com
 | Item | cctvcraft:recipe/display| Used in recipes |
 
 # Changes
+- 4.8.0
+  - Updated tags for some resources
+  - Updated some of the crafting recipes to use new tags
 - 4.3.0
   - Added items
   - Added textures
