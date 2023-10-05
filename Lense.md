@@ -2,9 +2,11 @@
 | ![Solar Cell](https://github.com/northwesttrees-gaming/CCTV-Craft/blob/main/Wiki/Images/wiki_lense.png) |
 | --- |
   
-**_See below for known changes to this item and older pages._**
+This resource is used in crafting [Camera](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Cameras) blocks.  
   
-This resource is used in crafting [Camera](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Cameras) blocks. Cameras can be used with [Monitors](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Monitor) to view remote locations. This item is mainly a crafting resource.
+Cameras can be used with [Monitors](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Monitor) to view remote locations.  
+  
+This item is mainly a crafting resource.
 
 ## Recipe
 ### Crafting Recipe
@@ -16,7 +18,7 @@ This resource is used in crafting [Camera](https://github.com/northwesttrees-gam
 
 | ID | Name | Tag |
 | --- | --- | --- |
-| A | [Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate) | cctvcraft:recipe/metal_plate |
+| A | [Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate) | forge:plates/aluminum |
 | B | [Glass](https://minecraft.fandom.com/wiki/Glass) | cctvcraft:recipe/glass |
 
 
