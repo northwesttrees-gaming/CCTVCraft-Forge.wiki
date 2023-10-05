@@ -1,10 +1,12 @@
 # Overview
 | ![Speaker](https://github.com/northwesttrees-gaming/CCTV-Craft/blob/main/Wiki/Images/wiki_speaker.png) |
 | --- |
+    
+Speakers are used in the crafting recipe for [Sound Blocks](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Sound-Block).  
   
-**_See below for known changes to this item and older pages._**
+These items are generally used in devices that produce sounds.  
   
-Speakers are used in the crafting recipe for [Sound Blocks](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Sound-Block). These items are generally used in devices that produce sounds. Mainly this is a crafting resource used in other recipes.
+Mainly this is a crafting resource used in other recipes.
 
 ## Recipe
 ### Crafting Recipe
