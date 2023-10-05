@@ -17,7 +17,7 @@ Speakers are used in the crafting recipe for [Sound Blocks](https://github.com/n
 | ID | Name | Tag |
 | --- | --- | --- |
 | A | [Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate) | cctvcraft:recipe/metal_plate |
-| B | [Gray Dye](https://minecraft.fandom.com/wiki/Dye) | cctvcraft:recipe/dye/gray |
+| B | [Gray Dye](https://minecraft.fandom.com/wiki/Dye) | forge:dyes/gray |
 
 ### Recipe Group
 | Information | Value |
@@ -34,6 +34,9 @@ Speakers are used in the crafting recipe for [Sound Blocks](https://github.com/n
 - None
 
 # Changes
+- 4.8.0
+  - Updated tags for some resources
+  - Updated some of the crafting recipes to use new tags
 - 4.6.0
   - Created the texture
   - Added the item
