@@ -42,6 +42,8 @@ Screwdrivers are used for rotating blocks around without having to break them an
 - None
 
 # Changes
+- 4.8.0
+  - Updated tags for some resources
 - 4.6.0
   - Added support for sound blocks
   - Added support for jammers
