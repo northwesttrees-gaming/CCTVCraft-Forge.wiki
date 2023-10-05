@@ -14,9 +14,9 @@ This resource is used in many crafting recipes that require metal plating.
 | Row 2 | A | A |   |
 | Row 3 |   |   |   |
 
-| ID | Name |
-| --- | --- |
-| A | [Aluminum Ingot](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Aluminum-Ingot) |
+| ID | Name | Tags |
+| --- | --- | --- |
+| A | [Aluminum Ingot](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Aluminum-Ingot) |  |
 
 ### Recipe Group
 | Information | Value |
