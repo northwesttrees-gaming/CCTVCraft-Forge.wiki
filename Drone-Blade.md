@@ -3,6 +3,7 @@
 | --- |
   
 Drone Blades are resources used in the crafting recipes for [Drones](). They require Motors and Metal Plates.  
+  
 There are not many other uses for this resource at the moment other than drones.
 
 # Recipe
@@ -28,14 +29,14 @@ There are not many other uses for this resource at the moment other than drones.
 | Type | Tag | Use | Version |
 | --- | --- | --- | --- |
 | Item | cctvcraft:recipe/drone_blade | Used in recipes | 1.7.0 and before |
-| Item | cctvcraft:resources/drone_blade | Used in recipes | 1.8.0 and after |
+| Item | forge:blades/drone | Used in recipes | 1.8.0 and after |
 
 # Forge NBT
 - None
 
 # Changes
 - 1.8.0
-  - Resources now use 'cctvcraft:resources/' for the tag system now.
+  - Updated tags for some resources.
   - Drone blades are readded to drone recipes.
 - 4.6.0
   - Updated the texture.
