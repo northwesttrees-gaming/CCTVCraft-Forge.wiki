@@ -16,10 +16,10 @@ There are not many other uses for this resource at the moment other than drones.
 | Row 2 | A | B | A |
 | Row 3 |   | A |   |
 
-| ID | Name |
-| --- | --- |
-| A | [Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate) |
-| B | [Motor](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Motor) |
+| ID | Name | Tag |
+| --- | --- | --- | 
+| A | [Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate) | forge:plates/aluminum |
+| B | [Motor](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Motor) | |
 
 ### Recipe Group
 | Information | Value |
