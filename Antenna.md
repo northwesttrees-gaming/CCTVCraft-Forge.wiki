@@ -12,7 +12,7 @@ Antennas are normally for wireless devices and blocks for crafting recipes.
 
 # Recipe
 ## Crafting recipe
-| Crafting Table | Column 1 | Column 2 | Column 3 | 
+| Crafting table | Column 1 | Column 2 | Column 3 | 
 | --- | --- | --- | --- | 
 | Row 1 |   |   | B |
 | Row 2 |   | A |   |
@@ -27,7 +27,7 @@ Antennas are normally for wireless devices and blocks for crafting recipes.
 | Information | Value |
 | --- | --- |
 | Namespace | cctvcraft |
-| Recipe Group | antenna |
+| Recipe group | antenna |
 
 # Minecraft tags
 | Type | Tag | Use |
