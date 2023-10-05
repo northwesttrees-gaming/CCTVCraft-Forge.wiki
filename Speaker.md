@@ -8,8 +8,8 @@ These items are generally used in devices that produce sounds.
   
 Mainly this is a crafting resource used in other recipes.
 
-## Recipe
-### Crafting Recipe
+# Recipe
+## Crafting Recipe
 | Crafting Table | Column 1 | Column 2 | Column 3 | 
 | --- | --- | --- | --- | 
 | Row 1 |   | A |   |
@@ -27,13 +27,10 @@ Mainly this is a crafting resource used in other recipes.
 | Namespace | cctvcraft |
 | Recipe Group | speaker |
 
-## Minecraft Tags
+# Minecraft Tags
 | Type | Tag | Use |
 | --- | --- | --- |
 | Item | cctvcraft:recipe/speaker | Used in recipes |
-
-## Forge NBT
-- None
 
 # Changes
 - 4.8.0
