@@ -18,4 +18,3 @@
 # 🧵 Wires
 - [Copper Wire](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Copper-Wire)
 - [Metal Wire](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Wire)
-- Tin Wire
