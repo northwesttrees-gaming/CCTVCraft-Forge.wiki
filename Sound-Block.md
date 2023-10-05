@@ -36,7 +36,7 @@ Sound blocks have a total of five unique alarm sounds to choose from.
 | ID | Name | Tag |
 | --- | --- | --- |
 | A | [Speaker](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Speaker) | cctvcraft:recipe/speaker |
-| B | [Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate) | cctvcraft:recipe/metal_plate |
+| B | [Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate) | forge:plates/aluminum |
 
 ### Recipe Group
 | Information | Value |
