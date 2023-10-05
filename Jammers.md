@@ -31,7 +31,7 @@ Jammers can be turned on/off by right-clicking the block. When the jammer is tur
 | ID | Name | Tag |
 | --- | --- | --- |
 | A | [Antenna](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Antenna) | cctvcraft:recipe/antenna |
-| B | [Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate) | ctvcraft:recipe/meta_plate |
+| B | [Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate) | forge:plates/aluminum |
 | C | [Copper Wire](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Copper-Wire) | cctvcraft:recipe/copper_wire |
 | D | [Gold Ingot](https://minecraft.fandom.com/wiki/Gold_Ingot) | cctvcraft:recipe/gold_ingot |
 
