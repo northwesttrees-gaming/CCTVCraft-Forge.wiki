@@ -2,12 +2,14 @@
 | ![Magnetic Coated Disk ](https://github.com/northwesttrees-gaming/CCTV-Craft/blob/main/Wiki/Images/wiki_magnetic_coated_disk.png) |
 | --- |
   
-**_See below for known changes to this item and older pages._**
+The Magnetic Coated Disk is a resource used in the crafting of [Remote Floppy Disks](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Remote-Floppy-Disk).  
   
-The Magnetic Coated Disk is a resource used in the crafting of [Remote Floppy Disks](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Remote-Floppy-Disk). There is no other use for this resource at this time other than Floppy Disk. Real-life floppy disks actually use this kind of component in the hardware.
+There is no other use for this resource at this time other than Floppy Disk.  
+  
+Real-life floppy disks actually use this kind of component in the hardware.
 
-## Recipe
-### Crafting Recipe
+# Recipe
+## Crafting Recipe
 | Crafting Table | Column 1 | Column 2 | Column 3 | 
 | --- | --- | --- | --- | 
 | Row 1 |   | B |   |
@@ -17,7 +19,7 @@ The Magnetic Coated Disk is a resource used in the crafting of [Remote Floppy Di
 | ID | Name | Tag |
 | --- | --- | --- |
 | A | [Copper Wire](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Copper-Wire) | cctvcraft:recipe/copper_wire |
-| B | [Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate) | cctvcraft:recipe/metal_plate |
+| B | [Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate) | forge:plates/aluminum |
 
 ### Recipe Group
 | Information | Value |
@@ -25,13 +27,10 @@ The Magnetic Coated Disk is a resource used in the crafting of [Remote Floppy Di
 | Namespace | cctvcraft |
 | Recipe Group | magnetic_coated_disk |
 
-## Minecraft Tags
+# Minecraft Tags
 | Type | Tag | Use |
 | --- | --- | --- |
 | Item | cctvcraft:recipe/magnetic_coated_disk | Used in recipes |
-
-## Forge NBT
-- None
 
 # Changes
 - 4.6.0
