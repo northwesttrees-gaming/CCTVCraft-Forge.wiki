@@ -44,7 +44,7 @@ This button will apply the changes to the desired role.
 
 | ID | Name | Tag |
 | --- | --- | --- |
-| A | [Cyan Dye](https://minecraft.fandom.com/wiki/Dye) | cctvcraft:recipe/dye/cyan |
+| A | [Cyan Dye](https://minecraft.fandom.com/wiki/Dye) | forge:dyes/cyan |
 | B | [Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate) | cctvcraft:recipe/metal_plate |
 | C | [Copper Wire](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Copper-Wire) | cctvcraft:recipe/copper_wire |
 | D | [Gold Nuget](https://minecraft.fandom.com/wiki/Gold_Nugget) | cctvcraft:recipe/gold_nugget |
@@ -65,6 +65,8 @@ This button will apply the changes to the desired role.
 - None
 
 # Changes
+- 4.8.0
+  - Updated some of the tag names
 - 4.6.0
   - Added Sound Block support
 - [4.5.0](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Permission-Card/6c2d20e1458af9b2de3c7f8b598a4b23d31290b4)
