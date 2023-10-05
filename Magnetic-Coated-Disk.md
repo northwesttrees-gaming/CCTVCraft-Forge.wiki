@@ -37,6 +37,9 @@ Real-life floppy disks actually use this kind of component in the hardware.
 | Item | cctvcraft:recipe/magnetic_coated_disk | Used in recipes |
 
 # Changes
+- 4.8.0
+  - Updated tags for some resources
+  - Updated some of the crafting recipes to use new tags
 - 4.6.0
   - Lowered the count of output items given.
   - Updated the texture for the item.
