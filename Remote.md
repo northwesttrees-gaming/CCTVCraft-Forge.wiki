@@ -26,7 +26,7 @@ The Remote is an item that can turn on or off devices remotely. The item durabil
 | --- | --- | --- |
 | A | [Antenna](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Antenna) | cctvcraft:recipe/antenna |
 | B | [Copper Wire](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Copper-Wire) | cctvcraft:recipe/copper_wire |
-| C | [Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate) | cctvcraft:recipe/metal_plate |
+| C | [Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate) | forge:plates/aluminum |
 
 ### Recipe Group
 | Information | Value |
