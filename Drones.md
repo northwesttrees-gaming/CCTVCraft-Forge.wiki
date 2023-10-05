@@ -1,5 +1,5 @@
 # Block Drones
-Before 1.8.0 CCTV Craft experimented with [Block Drones](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Block-Drones).  
+Before 1.8.0 CCTV Craft experimented with Block Drones.  
 The CCTV Craft community wanted some features that would have been hard to calculate with blocks.  
 In 1.8.0 CCTV Craft got Entity Drones.
 
