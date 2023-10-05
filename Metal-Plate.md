@@ -31,6 +31,8 @@ This resource is used in many crafting recipes that require metal plating.
 | Item | forge:plates/aluminum | Used in recipes | 1.8.0 and after |
 
 # Changes
+- 4.8.0
+  - Updated tags for some resources.
 - 4.6.0
   - Updated the crafting recipe.
   - Updated the crafting recipe group.
