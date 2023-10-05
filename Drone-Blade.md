@@ -2,6 +2,10 @@
 | ![Drone Blades](https://github.com/northwesttrees-gaming/CCTV-Craft/blob/main/Wiki/Images/wiki_drone_blade.png) |
 | --- |
   
+### Page versions
+> ***Older versions of this page can be viewed [here](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Drone_Blade/_history).***
+  
+### About the item
 Drone Blades are resources used in the crafting recipes for [Drones](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Drones).  
   
 To craft Drone Blades they require one [Motor](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Motor) and four [Metal Plates](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate).  
@@ -9,8 +13,8 @@ To craft Drone Blades they require one [Motor](https://github.com/northwesttrees
 There are not many other uses for this resource at the moment other than drones.
 
 # Recipe
-## Crafting Recipe
-| Crafting Table | Column 1 | Column 2 | Column 3 | 
+## Crafting recipe
+| Crafting table | Column 1 | Column 2 | Column 3 | 
 | --- | --- | --- | --- | 
 | Row 1 |   | A |   |
 | Row 2 | A | B | A |
@@ -21,13 +25,13 @@ There are not many other uses for this resource at the moment other than drones.
 | A | [Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate) | forge:plates/aluminum |
 | B | [Motor](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Motor) | |
 
-### Recipe Group
+### Recipe group
 | Information | Value |
 | --- | --- |
 | Namespace | cctvcraft |
-| Recipe Group | drone_blade |
+| Recipe group | drone_blade |
 
-# Minecraft Tags
+# Minecraft tags
 | Type | Tag | Use | Version |
 | --- | --- | --- | --- |
 | Item | cctvcraft:recipe/drone_blade | Used in recipes | 1.7.0 and before |
