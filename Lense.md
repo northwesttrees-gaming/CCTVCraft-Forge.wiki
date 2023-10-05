@@ -8,8 +8,8 @@ Cameras can be used with [Monitors](https://github.com/northwesttrees-gaming/CCT
   
 This item is mainly a crafting resource.
 
-## Recipe
-### Crafting Recipe
+# Recipe
+## Crafting Recipe
 | Crafting Table | Column 1 | Column 2 | Column 3 | 
 | --- | --- | --- | --- | 
 | Row 1 | A | B | A |
@@ -21,20 +21,16 @@ This item is mainly a crafting resource.
 | A | [Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate) | forge:plates/aluminum |
 | B | [Glass](https://minecraft.fandom.com/wiki/Glass) | cctvcraft:recipe/glass |
 
-
 ### Recipe Group
 | Information | Value |
 | --- | --- |
 | Namespace | cctvcraft |
 | Recipe Group | lense |
 
-## Minecraft Tags
+# Minecraft Tags
 | Type | Tag | Use |
 | --- | --- | --- |
 | Item | cctvcraft:recipe/lense | Used in recipes |
-
-## Forge NBT
-- None
 
 # Changes
 - 4.6.0
