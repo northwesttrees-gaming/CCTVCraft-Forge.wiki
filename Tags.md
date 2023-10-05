@@ -89,7 +89,7 @@ A list of tags for CCTV Craft 4.
 | cctvcraft:recipe/blaze_powder| | ■ | | |
 | cctvcraft:recipe/copper_ingot| | ■ | | |
 | cctvcraft:recipe/display| | ■ | | |
-| cctvcraft:recipe/drone_blade | | ■ | | |
+| cctvcraft:resources/drone_blade | | ■ | | |
 | cctvcraft:recipe/dye/nlack | | ■ | | |
 | cctvcraft:recipe/dye/blue | | ■ | | |
 | cctvcraft:recipe/dye/brown | | ■ | | |
