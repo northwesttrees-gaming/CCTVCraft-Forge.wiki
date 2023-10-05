@@ -25,7 +25,7 @@ Screwdrivers are used for rotating blocks around without having to break them an
 | ID | Name | Tag |
 | --- | --- | --- |
 | A | [Red Dye](https://minecraft.fandom.com/wiki/Dye) | forge:dyes/red |
-| B | [Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate) | cctvcraft:recipe/metal_plate |
+| B | [Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate) | forge:plates/aluminum |
 
 ### Recipe Group
 | Information | Value |
