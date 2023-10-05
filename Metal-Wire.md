@@ -2,13 +2,14 @@
 | ![Metal Wire](https://github.com/northwesttrees-gaming/CCTV-Craft/blob/main/Wiki/Images/wiki_metal_wire.png) |
 | --- |
   
-**_See below for known changes to this item and older pages._**
+***Older versions of this page can be viewed [here](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Wire/_history).***
   
 Metal Wire is a crafting resource used in some recipes in CCTV Craft.  
+  
 You can make Metal Wire using Metal Plates and Wooden Boards.
 
-## Recipe
-### Crafting Recipe
+# Recipe
+## Crafting Recipe
 | Crafting Table | Column 1 | Column 2 | Column 3 | 
 | --- | --- | --- | --- | 
 | Row 1 |   | A |   |
@@ -18,7 +19,7 @@ You can make Metal Wire using Metal Plates and Wooden Boards.
 | ID | Name | Tag |
 | --- | --- | --- |
 | A | [Wooden Board](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Wooden-Board) | cctvcraft:recipe/wooden_board |
-| B | [Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate) | cctvcraft:recipe/metal_plate|
+| B | [Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate) | forge:plates/aluminum |
 
 ### Recipe Group
 | Information | Value |
@@ -26,13 +27,10 @@ You can make Metal Wire using Metal Plates and Wooden Boards.
 | Namespace | cctvcraft |
 | Recipe Group | wires |
 
-## Minecraft Tags
+# Minecraft Tags
 | Type | Tag | Use |
 | --- | --- | --- |
 | Item | cctvcraft:recipe/metal_wire | Used in recipes |
-
-## Forge NBT
-- None
 
 # Changes
 - 4.6.0
