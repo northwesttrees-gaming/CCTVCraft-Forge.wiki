@@ -9,7 +9,7 @@
 - [Barbed Wire](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Barbed-Wire)
 - [Chain Fence](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Chain-Fence)
 - [Chain Fence Gate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Chain-Fence-Gate)
-- [Double Chain Fence Gate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Double-Cha-=in-Fence-Gate)
+- [Double Chain Fence Gate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Double-Chain-Fence-Gate)
 - [Electric Chain Fence](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Electric-Chain-Fence)
 - Doors
 - Trapdoors
