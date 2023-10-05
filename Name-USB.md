@@ -33,7 +33,7 @@ Right-click while holding the Name USB in your main hand to apply the stored nam
 
 | ID | Name | Tag |
 | --- | --- | --- |
-| A | [Red Dye](https://minecraft.fandom.com/wiki/Dye) | cctvcraft:recipe/dye/red |
+| A | [Red Dye](https://minecraft.fandom.com/wiki/Dye) | forge:dyes/red |
 | B | [Metal Wire](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Wire) | cctvcraft:recipe/metal_wire |
 | C | [Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate) | cctvcraft:recipe/metal_plate |
 
@@ -54,6 +54,9 @@ Right-click while holding the Name USB in your main hand to apply the stored nam
 | String | Name | Stores the text field input |
 
 # Changes
+- 4.8.0
+  - Updated tags for some resources
+  - Updated some of the crafting recipes to use new tags
 - 4.6.0
   - Updated the recipe.
   - Updated the texture
