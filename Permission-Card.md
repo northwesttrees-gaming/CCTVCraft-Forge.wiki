@@ -66,7 +66,8 @@ This button will apply the changes to the desired role.
 
 # Changes
 - 4.8.0
-  - Updated some of the tag names
+  - Updated tags for some resources
+  - Updated some of the crafting recipes to use new tags
 - 4.6.0
   - Added Sound Block support
 - [4.5.0](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Permission-Card/6c2d20e1458af9b2de3c7f8b598a4b23d31290b4)
