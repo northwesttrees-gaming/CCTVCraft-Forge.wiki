@@ -33,7 +33,7 @@ Right-click on any drone to save or change the saved drone for that controller.
 | A | Antenna | cctvcraft:recipe/antenna |
 | B | Metal Wire | cctvcraft:recipe/metal_wire |
 | C | Display | cctvcraft:recipe/display |
-| D | Metal Plate | cctvcraft:recipe/metal_plate |
+| D | Metal Plate | forge:plates/aluminum |
 
 ### Recipe Group
 | Information | Value |
