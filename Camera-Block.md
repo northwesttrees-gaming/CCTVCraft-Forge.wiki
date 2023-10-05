@@ -37,7 +37,7 @@ You can use a [Remote](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/
 
 | ID | Name | Tag |
 | --- | --- | --- |
-| A | [Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate) | cctvcraft:recipe/metal_plate|
+| A | [Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate) | forge:plates/aluminum |
 | B | [Lense](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Lense) | cctvcraft:recipe/lense |
 | C | [Copper Wire](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Copper-Wire) | cctvcraft:recipe/copper_wire |
 | D | [Gold Ingot](https://minecraft.fandom.com/wiki/Gold_Ingot) | cctvcraft:recipe/gold_ingot |
