@@ -36,7 +36,8 @@ This resource is used in many crafting recipes that require metal plating.
 
 # Changes
 - 4.8.0
-  - Updated tags for some resources.
+  - Updated tags for some resources
+  - Updated some of the crafting recipes to use new tags
 - 4.6.0
   - Updated the crafting recipe.
   - Updated the crafting recipe group.
