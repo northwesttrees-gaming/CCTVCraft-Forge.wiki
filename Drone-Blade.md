@@ -3,7 +3,7 @@
 | --- |
   
 ### Page versions
-> ***Older versions of this page can be viewed [here](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Drone_Blade/_history).***
+> ***Older versions of this page can be viewed [here](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Drone-Blade/_history).***
   
 ### About the item
 Drone Blades are resources used in the crafting recipes for [Drones](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Drones).  
