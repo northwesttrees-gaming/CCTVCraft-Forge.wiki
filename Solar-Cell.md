@@ -33,6 +33,9 @@ The Solar Cell is a recipe resource item that is used in the crafting of the [So
 | Item | cctvcraft:recipe/solar_cell | Used in recipes |
 
 # Changes
+- 4.8.0
+  - Updated tags for some resources
+  - Updated some of the crafting recipes to use new tags
 - 4.6.0
   - Updated the group tag.
 - [4.5.0](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Solar-Cell/ca39d94094723ca8131dd2f1a6bfef1c21423d38)
