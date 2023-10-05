@@ -32,7 +32,7 @@ Monitors use this item to read the position of the camera for connecting to the 
 
 | ID | Name | Tag |
 | --- | --- | --- |
-| A | [Green Dye](https://minecraft.fandom.com/wiki/Dye) | cctvcraft:recipe/dye/green |
+| A | [Green Dye](https://minecraft.fandom.com/wiki/Dye) | forge:dyes/green |
 | B | [Magnetic Coated Disk](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Magnetic-Coated-Disk) | cctvcraft:recipe/magnetic_coated_disk |
 | C | [Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate) | cctvcraft:recipe/metal_plate |
 
@@ -56,6 +56,9 @@ Monitors use this item to read the position of the camera for connecting to the 
 | Number | posZ | Stores the block's Z position |
 
 # Changes
+- 4.8.0
+  - Updated tags for some resources
+  - Updated some of the crafting recipes to use new tags
 - 4.6.0
   - Updated the texture
   - Updated the recipe group
