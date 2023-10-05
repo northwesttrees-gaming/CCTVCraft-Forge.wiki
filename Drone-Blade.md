@@ -27,9 +27,10 @@ Drone Blades are resources used in the crafting recipes for [Drones](). They req
 | Recipe Group | drone_blade |
 
 ## Minecraft Tags
-| Type | Tag | Use |
-| --- | --- | --- |
-| Item | cctvcraft:recipe/drone_blade | Used in recipes |
+| Type | Tag | Use | Version |
+| --- | --- | --- | --- |
+| Item | cctvcraft:recipe/drone_blade | Used in recipes | 1.7.0 and before |
+| Item | cctvcraft:resources/drone_blade | Used in recipes | 1.8.0 and after |
 
 ## Forge NBT
 - None
