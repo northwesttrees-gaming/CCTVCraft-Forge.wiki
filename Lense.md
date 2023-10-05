@@ -37,6 +37,9 @@ This item is mainly a crafting resource.
 | Item | cctvcraft:recipe/lense | Used in recipes |
 
 # Changes
+- 4.8.0
+  - Updated tags for some resources
+  - Updated some of the crafting recipes to use new tags
 - 4.6.0
   - Updated the crafting recipe.
   - Updated the texture.
