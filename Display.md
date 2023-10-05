@@ -35,6 +35,9 @@ Displays might be used in other features later down the road but at the moment t
 | Item | cctvcraft:recipe/display| Used in recipes |
 
 # Changes
+- 4.8.0
+  - Updated tags for some resources
+  - Updated some of the crafting recipes to use new tags
 - 4.6.0
   - Updated the texture.
   - Updated the recipe.
