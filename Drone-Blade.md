@@ -38,9 +38,9 @@ There are not many other uses for this resource at the moment other than drones.
 | Item | forge:blades/drone | Used in recipes | 1.8.0 and after |
 
 # Changes
-- 1.8.0
-  - Updated tags for some resources.
-  - Drone blades are readded to drone recipes.
+- 4.8.0
+  - Updated tags for some resources
+  - Updated some of the crafting recipes to use new tags
 - 4.6.0
   - Updated the texture.
 - [4.5.0](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Drone-Blade/97dc8dc56d91a526241899ec91fc1d43802fc76f)
