@@ -2,7 +2,7 @@
 | ![Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/blob/main/Wiki/Images/wiki_metal_plate.png) |
 | --- |
   
-Metal Plates are crafted from [Aluminum Ingots]().  
+Metal Plates are crafted from [Aluminum Ingots](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Aluminum-Ingot).  
   
 This resource is used in many crafting recipes that require metal plating.
 
