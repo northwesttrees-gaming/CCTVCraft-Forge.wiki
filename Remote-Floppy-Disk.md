@@ -34,7 +34,7 @@ Monitors use this item to read the position of the camera for connecting to the 
 | --- | --- | --- |
 | A | [Green Dye](https://minecraft.fandom.com/wiki/Dye) | forge:dyes/green |
 | B | [Magnetic Coated Disk](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Magnetic-Coated-Disk) | cctvcraft:recipe/magnetic_coated_disk |
-| C | [Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate) | cctvcraft:recipe/metal_plate |
+| C | [Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate) | forge:plates/aluminum |
 
 ### Recipe Group
 | Information | Value |
