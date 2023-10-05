@@ -12,7 +12,7 @@ Displays might be used in other features later down the road but at the moment t
 
 # Recipe
 ## Crafting recipe
-| Crafting Table | Column 1 | Column 2 | Column 3 | 
+| Crafting table | Column 1 | Column 2 | Column 3 | 
 | --- | --- | --- | --- | 
 | Row 1 | A | A | A |
 | Row 2 | A | B | A |
@@ -27,7 +27,7 @@ Displays might be used in other features later down the road but at the moment t
 | Information | Value |
 | --- | --- |
 | Namespace | cctvcraft |
-| Recipe Group | display |
+| Recipe group | display |
 
 # Minecraft tags
 | Type | Tag | Use |
