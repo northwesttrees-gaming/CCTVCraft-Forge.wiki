@@ -2,12 +2,16 @@
 | ![Display](https://github.com/northwesttrees-gaming/CCTV-Craft/blob/main/Wiki/Images/wiki_display.png) |
 | --- |
   
+### Page versions
+> ***Older versions of this page can be viewed [here](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Display/_history).***
+  
+### About the item
 Displays are a unique crafting resource that is used in the [Monitor](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Monitors) crafting recipe.   
   
 Displays might be used in other features later down the road but at the moment this is the only use for them.
 
 # Recipe
-## Crafting Recipe
+## Crafting recipe
 | Crafting Table | Column 1 | Column 2 | Column 3 | 
 | --- | --- | --- | --- | 
 | Row 1 | A | A | A |
@@ -19,13 +23,13 @@ Displays might be used in other features later down the road but at the moment t
 | A | [Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate) | forge:plates/aluminum |
 | B | [Glass](https://minecraft.fandom.com/wiki/Glass) | cctvcraft:recipe/glass |
 
-### Recipe Group
+### Recipe group
 | Information | Value |
 | --- | --- |
 | Namespace | cctvcraft |
 | Recipe Group | display |
 
-# Minecraft Tags
+# Minecraft tags
 | Type | Tag | Use |
 | --- | --- | --- |
 | Item | cctvcraft:recipe/display| Used in recipes |
