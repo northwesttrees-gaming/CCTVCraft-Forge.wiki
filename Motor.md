@@ -37,6 +37,9 @@ Motors might be used for other devices later on that require a motor in their cr
 | Item | cctvcraft:recipe/motor | Used in recipes |
 
 # Changes
+- 4.8.0
+  - Updated tags for some resources
+  - Updated some of the crafting recipes to use new tags
 - 4.6.0
   - You now get two items when crafted instead of one.
   - Recipe now requires two more Metal Plates
