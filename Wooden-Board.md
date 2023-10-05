@@ -2,14 +2,16 @@
 | ![Wooden Board](https://github.com/northwesttrees-gaming/CCTV-Craft/blob/main/Wiki/Images/wiki_wooden_board.png) |
 | --- |
   
-**_See below for known changes to this item and older pages._**
+### Page versions
+> ***Older versions of this page can be viewed [here](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Wooden-Board/_history).***
   
+### About the item
 Wooden Board is a crafting resource used in some recipes that require wood to craft.  
 You can craft them by cutting Planks with a Hand Saw.
 
 ## Recipe
 ### Crafting recipe
-| Crafting Table | Column 1 | Column 2 | Column 3 | 
+| Crafting table | Column 1 | Column 2 | Column 3 | 
 | --- | --- | --- | --- | 
 | Row 1 |   |   |   |
 | Row 2 |   | A |   |
@@ -20,19 +22,16 @@ You can craft them by cutting Planks with a Hand Saw.
 | A | [Hand Saw](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Hand-Saw) | cctvcraft:recipe/hand_saw |
 | B | [Planks](https://minecraft.fandom.com/wiki/Planks) | cctvcraft:recipe/planks |
 
-### Recipe Group
+### Recipe group
 | Information | Value |
 | --- | --- |
 | Namespace | cctvcraft |
-| Recipe Group | wooden_board |
+| Recipe group | wooden_board |
 
-## Minecraft Tags
+## Minecraft tags
 | Type | Tag | Use |
 | --- | --- | --- |
 | Item | cctvcraft:recipe/wooden_board | Used in recipes |
-
-## Forge NBT
-- None
 
 # Changes
 - 4.6.0
