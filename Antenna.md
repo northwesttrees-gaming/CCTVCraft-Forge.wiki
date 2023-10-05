@@ -2,12 +2,16 @@
 | ![Display](https://github.com/northwesttrees-gaming/CCTV-Craft/blob/main/Wiki/Images/wiki_antenna.png) |
 | --- |
   
+### Page versions
+> ***Older versions of this page can be viewed [here](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Antenna/_history).***
+  
+### About the item
 Antennas are used in the crafting recipes for the [Drone Controller](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Drone-Controller) and the [Remote](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Remote).  
   
 Antennas are normally for wireless devices and blocks for crafting recipes.
 
 # Recipe
-## Crafting Recipe
+## Crafting recipe
 | Crafting Table | Column 1 | Column 2 | Column 3 | 
 | --- | --- | --- | --- | 
 | Row 1 |   |   | B |
@@ -19,13 +23,13 @@ Antennas are normally for wireless devices and blocks for crafting recipes.
 | A | [Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate) | forge:plates/aluminum |
 | B | [Metal Wire](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Wire) | cctvcraft:recipe/metal_wire |
 
-### Recipe Group
+### Recipe group
 | Information | Value |
 | --- | --- |
 | Namespace | cctvcraft |
 | Recipe Group | antenna |
 
-# Minecraft Tags
+# Minecraft tags
 | Type | Tag | Use |
 | --- | --- | --- |
 | Item | cctvcraft:recipe/antenna | Used in recipes |
