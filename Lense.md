@@ -2,6 +2,10 @@
 | ![Solar Cell](https://github.com/northwesttrees-gaming/CCTV-Craft/blob/main/Wiki/Images/wiki_lense.png) |
 | --- |
   
+### Page versions
+> ***Older versions of this page can be viewed [here](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Lense/_history).***
+  
+### About the item
 This resource is used in crafting [Camera](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Cameras) blocks.  
   
 Cameras can be used with [Monitors](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Monitor) to view remote locations.  
@@ -9,8 +13,8 @@ Cameras can be used with [Monitors](https://github.com/northwesttrees-gaming/CCT
 This item is mainly a crafting resource.
 
 # Recipe
-## Crafting Recipe
-| Crafting Table | Column 1 | Column 2 | Column 3 | 
+## Crafting recipe
+| Crafting table | Column 1 | Column 2 | Column 3 | 
 | --- | --- | --- | --- | 
 | Row 1 | A | B | A |
 | Row 2 | A |   | A |
@@ -21,13 +25,13 @@ This item is mainly a crafting resource.
 | A | [Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate) | forge:plates/aluminum |
 | B | [Glass](https://minecraft.fandom.com/wiki/Glass) | cctvcraft:recipe/glass |
 
-### Recipe Group
+### Recipe group
 | Information | Value |
 | --- | --- |
 | Namespace | cctvcraft |
-| Recipe Group | lense |
+| Recipe group | lense |
 
-# Minecraft Tags
+# Minecraft tags
 | Type | Tag | Use |
 | --- | --- | --- |
 | Item | cctvcraft:recipe/lense | Used in recipes |
