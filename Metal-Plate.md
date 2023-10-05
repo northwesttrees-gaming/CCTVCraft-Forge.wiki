@@ -2,22 +2,21 @@
 | ![Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/blob/main/Wiki/Images/wiki_metal_plate.png) |
 | --- |
   
-**_See below for known changes to this item and older pages._**
+Metal Plates are crafted from [Aluminum Ingots]().  
   
-Metal Plates are crafted from Aluminum Ingots which can be obtained in the [Overworld](https://minecraft.fandom.com/wiki/Overworld).  
-This item is mostly used as a crafting resource and does not have any other use.
+This resource is used in many crafting recipes that require metal plating.
 
-## Recipe
-### Crafting Recipe
+# Recipe
+## Crafting Recipe
 | Crafting Table | Column 1 | Column 2 | Column 3 | 
 | --- | --- | --- | --- | 
-| Row 1 |  |  |  |
-| Row 2 | A | A |  |
-| Row 3 |  |  |  |
+| Row 1 |   |   |   |
+| Row 2 | A | A |   |
+| Row 3 |   |   |   |
 
-| ID | Name | Tag |
-| --- | --- | --- |
-| A | [Aluminum Ingot](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Aluminum-Ingot) | cctvcraft:recipe/aluminum_ingot |
+| ID | Name |
+| --- | --- |
+| A | [Aluminum Ingot](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Aluminum-Ingot) |
 
 ### Recipe Group
 | Information | Value |
@@ -25,13 +24,11 @@ This item is mostly used as a crafting resource and does not have any other use.
 | Namespace | cctvcraft |
 | Recipe Group | metal_plate |
 
-## Minecraft Tags
-| Type | Tag | Use |
-| --- | --- | --- |
-| Item | cctvcraft:recipe/metal_plate | Used in recipes |
-
-## Forge NBT
-- None
+# Minecraft Tags
+| Type | Tag | Use | Version |
+| --- | --- | --- | --- |
+| Item | cctvcraft:recipe/metal_plate | Used in recipes | 1.7.0 and before |
+| Item | forge:plates/aluminum | Used in recipes | 1.8.0 and after |
 
 # Changes
 - 4.6.0
