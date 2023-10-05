@@ -35,6 +35,9 @@ Antennas are normally for wireless devices and blocks for crafting recipes.
 | Item | cctvcraft:recipe/antenna | Used in recipes |
 
 # Changes
+- 4.8.0
+  - Updated tags for some resources
+  - Updated some of the crafting recipes to use new tags
 - 4.6.0
   - Updated the recipe.
 - [4.5.0](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Antenna/152ae0de768edb9b9548b03e52c7329e2d033128)
