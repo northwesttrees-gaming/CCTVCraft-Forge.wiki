@@ -85,7 +85,7 @@ You can toggle this mod using the key bind M.
 
 | ID | Name | Tag |
 | --- | --- | --- |
-| A | Iron Ingot | cctvcraft:recipe/iron_ingot |
+| A | Metal Plate | forge:plates/aluminum |
 | B | Display | cctvcraft:recipe/display |
 | C | Redstone Dust | cctvcraft:recipe/redstone_dust |
 | D | Gold Ingot | cctvcraft:recipe/gold_ingot |
