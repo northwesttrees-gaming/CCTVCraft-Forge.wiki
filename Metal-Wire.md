@@ -12,7 +12,7 @@ You can make Metal Wire using Metal Plates and Wooden Boards.
 
 # Recipe
 ## Crafting recipe
-| Crafting Table | Column 1 | Column 2 | Column 3 | 
+| Crafting table | Column 1 | Column 2 | Column 3 | 
 | --- | --- | --- | --- | 
 | Row 1 |   | A |   |
 | Row 2 |   | B |   |
@@ -27,7 +27,7 @@ You can make Metal Wire using Metal Plates and Wooden Boards.
 | Information | Value |
 | --- | --- |
 | Namespace | cctvcraft |
-| Recipe Group | wires |
+| Recipe group | wires |
 
 # Minecraft tags
 | Type | Tag | Use |
