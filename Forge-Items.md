@@ -12,9 +12,7 @@
 # 💎 Ores
 - [Aluminum Ingot](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Aluminum-Ingot)
 - [Raw Aluminum](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Raw-Aluminum)
-- Raw Tin
 - [Tin Ingot](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Tin-Ingot)
-- Tin Nugget
 # 🧵 Wires
 - [Copper Wire](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Copper-Wire)
 - [Metal Wire](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Wire)
