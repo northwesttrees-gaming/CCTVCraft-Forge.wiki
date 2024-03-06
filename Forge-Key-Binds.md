@@ -30,30 +30,7 @@
 | R-SHIFT | Faster Move Speed |
 | L-SHIFT | Move Down |
 
-## Drone Entity
-Thins with the * are things that need to be worked on still.
-
-| Key | Use |
-| --- | --- |
-| W | Move Forward |
-| S | Move Backward |
-| A | Ailerons Up |
-| D | Ailerons Down |
-| *O | Enabled/Disable Drone Overlay |
-| *Up + A | Next Action |
-| *Up + I | Next Inventory Slot |
-| Up + S | Increase Speed |
-| *Up + W | Next Weapon Slot |
-| *Down + A | Previous Action |
-| *Down + I | Previous Inventory Slot |
-| Down + S | Decrease Speed |
-| *Down + W | Previous Weapon Slot |
-| *Space | Use Action |
-
 # Changes
-- 4.8.0
-  - Added Drone entity controls
-  - Removed drone block controls
 - 4.3.0
   - Added Drone block controls
 - [4.0.0](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Key-Binds/54817d68499457ac6df423da2534e7e57fa55fc6)
