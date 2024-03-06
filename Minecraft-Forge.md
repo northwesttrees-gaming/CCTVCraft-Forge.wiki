@@ -14,7 +14,6 @@ Supported versions were on Minecraft Forge:
 - 🏆 [Advancements](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Forge-Advancements)
 - 🛡 [Armor](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Forge-Armor)
 - 🧱 [Blocks](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Forge-Blocks)
-- 🐻 [Entities](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Forge-Entities)
 - 🧵 [Items](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Forge-Items)
 - 🔑 [Key Binds](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Forge-Key-Binds)
 - 🪓 [Tools](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Forge-Tools)
