@@ -20,7 +20,7 @@ You can craft them by cutting Planks with a Hand Saw.
 | ID | Name | Tag |
 | --- | --- | --- |
 | A | [Hand Saw](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Hand-Saw) | cctvcraft:tools/hand_saw |
-| B | [Planks](https://minecraft.fandom.com/wiki/Planks) | forge:boards/wooden |
+| B | [Planks](https://minecraft.fandom.com/wiki/Planks) | minecraft:planks |
 
 ### Recipe group
 | Information | Value |
