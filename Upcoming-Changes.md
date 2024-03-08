@@ -13,10 +13,19 @@ You can give feedback on the discussions under [feedback](https://github.com/nor
 ### Blocks
 - Readded Aluminum Ore, and Sound Blocks.
 
+### Command
+- Added CCTVCraft command to help relieve some of the TPS lag.
+
 ### Items
 - Added items for Aluminum Plates, Aluminum Wire and Copper Plates.
 - Readded items for Raw Aluminum, Hand Saw and Copper Wire.
 - Removed item for Metal Plate and Metal Wire
+
+### Overlays
+- Removed the unused blood overlay.
+
+### Particles
+- Removed the unused particles.
 
 ### Recipes
 - Added crafting recipe for Aluminum Plate, Aluminum Wire, Copper Plate, and Copper Wire.
