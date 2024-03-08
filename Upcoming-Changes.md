@@ -7,57 +7,26 @@ You can give feedback on the discussions under [feedback](https://github.com/nor
 
 # BETA
 ## 4.8.0 | Forge 1.19.4
-This update overhauls the drone feature in the mod from something grid-based to something dynamic using entities.
-The entire system has been redesigned from the ground up. In addition, more features are planned for drones as well.
-
-### Added:
-- Added command for CCTV Craft
-- Added drone entity
-- Added drone entity avoidance system
-- Added drone entity dye support
-- Added drone entity energy system
-- Added drone entity key binds
-- Added drone entity movement controls
-- Added drone entity support for the wooden drone charger
-- Added drone entity upgrade slots
-- Added models for drone entities
-- Added new advancements
-- Added new 16x16 textures for blocks, items and entities
-- Added raw tin, tin ingot, tin nugget and Aluminum Battery items
-- Added tin armor
-- Added wooden drone charger, wooden solar panel, wooden battery, tin ore, deepslate tin ore, tin block and tin cable blocks
-
-
-### Changes:
-- Changed some advancements
-- Changed the Solar Panel tags to 'cctvcraft:solar_panel/wooden'
-- Changed some element tag names
-
-### Removed:
-- Removed drone block support
-- Removed drone charger block
-- Removed Solar Panel block
-
-### Forge Energy
-- Added wooden battery support for receiving 64 FE/t
-- Added wooden battery support for sending 64 FE/t
-- Added wooden battery support for storing 64,000 FE
-- Added wooden drone charger support for receiving 64 FE/t
-- Added wooden drone charger support for sending 32 VE/t 'Variable Energy'
-- Added wooden drone charger support for storing 640 FE
-- Added wooden solar panel support for receiving 64 FE/t
-- Added wooden solar panel support for sending 64 FE/t
-- Added wooden solar panel support for storing 0 FE
-
-### Notes:
-- Command is used for drone script
-- Drone entity energy is impacted by health, height, weather, and movement speed
-- Changed Drone Charger textures, it now uses the 16x16 image size
-- Changed the Drone Charger tags to 'cctvcraft:drone_charger/wooden'
-- Changed the Drone Charger FE input side to the bottom of the block
-- Added an 'on' state for the Wooden Solar Panels
-- Tin Ore will only generate at or above Y level 0 in the overworld
-- Tin Ore and Deepslate Tin Ore Generate between Y level -32 and 0
-
-## 4.9.0 | Forge 1.20.1
-This will be a simple port from 1.19.4 to 1.20.1
+### NOTES
+- Had to roll back workspace to 4.5.0.
+### Blocks
+- Added Sound Block
+- Added Aluminum Ore
+### Items
+- Added Raw Aluminum.
+- Added Hand Saw.
+- Added Aluminum Plate
+- Added Aluminum Wire
+- Removed Metal Plate
+- Removed Metal Wire
+### Config
+- Added Ore Distribution config for mod pack support.
+### Tags
+- Added the biome tag 'cctvcraft:ores/aluminum' for cross-mod and modpack support for biome generation.
+- Added the block/item tag 'forge:ores/aluminum' for some recipes.
+- Added the item tag 'forge:ingots/aluminum' for some recipes.
+### Changes
+- Made Aluminum Ore is not as common but can be configured through config in the /config/cctvcraft/ore_distribution.json file.
+- Ore Distribution chance controls the odds of the ore generating, the value is between 0 and 100.
+- The default aluminum ore distribution chance is 10.
+- Aluminum ore will generate in the overworld naturally.
