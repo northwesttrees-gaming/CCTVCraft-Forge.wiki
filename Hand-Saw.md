@@ -33,6 +33,7 @@ The item has 192 for durability allowing you to craft three stacks of Wooden Boa
 | Type | Tag | Use |
 | --- | --- | --- |
 | Item | cctvcraft:tools/hand_saw | Used in recipes |
+| Item | forge:gear/aluminum | Used in recipes |
 
 ## Forge NBT
 - None
