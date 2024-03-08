@@ -20,7 +20,7 @@ The item has 192 for durability allowing you to craft three stacks of Wooden Boa
 
 | ID | Name | Tag |
 | --- | --- | --- |
-| A | [Aluminum Ingot](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Aluminum-Ingot) | forge:ingots/aluminum |
+| A | [Aluminum Ingot](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Aluminum-Plate) | forge:plates/aluminum |
 | B | [Stick](https://minecraft.fandom.com/wiki/Stick) | forge:rods/wooden |
 
 ### Recipe Group
