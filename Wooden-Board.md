@@ -38,7 +38,7 @@ You can craft them by cutting Planks with a Hand Saw.
   - Readded item
   - Updated recipe.
   - Added new tags.
-- 4.6.0
+- [4.6.0](https://github.com/northwesttrees-gaming/CCTV-Craft-Forge/wiki/Wooden-Board/6beb141a7671dce57cbdc9c851934c27da5ebdd0)
   - Updated the crafting recipe.
   - Updated the crafting recipe group.
 - [Prior to 4.6.0](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Wooden-Board/22f99ad29a5fbbb343bb395d1f83e7bace4b8d0a)
