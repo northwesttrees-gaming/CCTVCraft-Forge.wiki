@@ -34,6 +34,10 @@ You can craft them by cutting Planks with a Hand Saw.
 | Item | forge:boards/wooden | Used in recipes |
 
 # Changes
+- 4.8.0
+  - Readded item
+  - Updated recipe.
+  - Added new tags.
 - 4.6.0
   - Updated the crafting recipe.
   - Updated the crafting recipe group.
