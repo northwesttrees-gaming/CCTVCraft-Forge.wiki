@@ -1,13 +1,13 @@
 # Overview
 | ![Wooden Board](https://github.com/northwesttrees-gaming/CCTV-Craft/blob/main/Wiki/Images/wiki_wooden_board.png) |
 | --- |
-  
-### Page versions
-> ***Older versions of this page can be viewed [here](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Wooden-Board/_history).***
-  
+
 ### About the item
-Wooden Board is a crafting resource used in some recipes that require wood to craft.  
-You can craft them by cutting Planks with a Hand Saw.
+The Wooden Board is a crafting resource that is used in the recipes for 
+[Aluminum Wire](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Aluminum-Wire), 
+[Drone Charger](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Drone-Charger), 
+and [Solar Panel](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Drone-Charger)  
+You can craft them by cutting Planks with a [Hand Saw](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Hand-Saw)  
 
 ## Recipe
 ### Crafting recipe
@@ -34,7 +34,7 @@ You can craft them by cutting Planks with a Hand Saw.
 | Item | forge:boards/wooden | Used in recipes |
 
 # Changes
-- 4.8.0
+- [4.8.0](https://github.com/northwesttrees-gaming/CCTV-Craft-Forge/wiki/Wooden-Board/e5649c1774c05828bde4326a8e378e50f4b6307e)
   - Readded item
   - Updated recipe.
   - Added new tags.
