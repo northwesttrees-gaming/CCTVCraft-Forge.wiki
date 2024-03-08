@@ -69,9 +69,9 @@ These objectives are used to unlock other item's recipes.
   - Updated texture for the lens.
   - Updated tags for some resources
   - Updated some of the crafting recipes to use new tags
-- [4.6.0](https://github.com/northwesttrees-gaming/CCTV-Craft-Forge/wiki/Lens/d87497ff06704862e601f3395a32ac30051a6e80)
+- 4.6.0
   - Updated the crafting recipe.
   - Updated the texture.
   - Updated the recipe group.
-- [4.5.0](https://github.com/northwesttrees-gaming/CCTV-Craft-Forge/wiki/Lens/2a99c8a667b0c2b4450308c29259ec8fd8e80651)
+- 4.5.0
   - Unknown
