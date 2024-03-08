@@ -17,9 +17,10 @@ You can give feedback on the discussions under [feedback](https://github.com/nor
 - Added CCTVCraft command to help relieve some of the TPS lag.
 
 ### Items
-- Added items for Aluminum Plates, Aluminum Wire and Copper Plates.
+- Added items for Aluminum Nuggets, Aluminum Plates, Aluminum Wire and Copper Plates.
 - Readded items for Raw Aluminum, Hand Saw and Copper Wire.
-- Removed item for Metal Plate and Metal Wire
+- Removed item for Metal Plate and Metal Wire.
+- Readded lens item to fix spelling error from 'lense' to 'lens'.
 
 ### Overlays
 - Removed the unused blood overlay.
@@ -28,16 +29,23 @@ You can give feedback on the discussions under [feedback](https://github.com/nor
 - Removed the unused particles.
 
 ### Recipes
-- Added crafting recipe for Aluminum Plate, Aluminum Wire, Copper Plate, and Copper Wire.
-- Updated crafting recipes for the display
+- Added smelting recipes for aluminum ingots and aluminum nuggets.
+- Added crafting recipes for Aluminum Nuggets, Aluminum Plate, Aluminum Wire, Copper Plate, and Copper Wire.
+- Updated crafting recipes for the antenna, display, drone blades, and motors.
+- Changed recipe registry for drone blades and motors.
 
 ### Tags
 - Added biome tag called 'cctvcraft:ores/aluminum' for cross-mod and mod pack support for biome generation.
 - Added block tag called 'forge:ores/aluminum'.
-- Added function tag for 'minecraft:tick', and 'minecraft:load'.
-- Added item tag called 'forge:ingots/aluminum'.
+- Added function tags for 'minecraft:tick' and 'minecraft:load'.
+- Added item tag called 'cctvcraft:resources/antenna'.
+- Added item tag called 'cctvcraft:resources/drone_blade'.
+- Added item tags called 'forge:ingots/aluminum' and 'forge:ingots'.
 - Added item tag called 'forge:glass/colorless'.
-- Added item tag called 'forge:gear/aluminum'.
+- Added item tags called 'forge:plates/aluminum', 'forge:plates/copper' and 'forge:plates'
+- Added item tags called 'forge:gear/aluminum' and 'forge:gear'.
+- Added item tags called 'forge:nuggets/aluminum' and 'forge:nuggets'.
+- Added item tags called 'forge:wires/aluminum', 'forge:wires/copper' and 'forge:wires'.
 
 ### Changes
 - Aluminum ore is not as common anymore.
