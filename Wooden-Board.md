@@ -31,7 +31,7 @@ You can craft them by cutting Planks with a Hand Saw.
 ## Minecraft tags
 | Type | Tag | Use |
 | --- | --- | --- |
-| Item | cctvcraft:recipe/wooden_board | Used in recipes |
+| Item | forge:boards/wooden | Used in recipes |
 
 # Changes
 - 4.6.0
