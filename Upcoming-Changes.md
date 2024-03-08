@@ -9,24 +9,30 @@ You can give feedback on the discussions under [feedback](https://github.com/nor
 ## 4.8.0 | Forge 1.19.4
 ### NOTES
 - Had to roll back workspace to 4.5.0.
+
 ### Blocks
-- Added Sound Block
-- Added Aluminum Ore
+- Readded Aluminum Ore, and Sound Blocks.
+
 ### Items
-- Added Raw Aluminum.
-- Added Hand Saw.
-- Added Aluminum Plate
-- Added Aluminum Wire
-- Removed Metal Plate
-- Removed Metal Wire
-### Config
-- Added Ore Distribution config for mod pack support.
+- Added items for Aluminum Plates, Aluminum Wire and Copper Plates.
+- Readded items for Raw Aluminum, Hand Saw and Copper Wire.
+- Removed item for Metal Plate and Metal Wire
+
+### Recipes
+- Added crafting recipe for Aluminum Plate, Aluminum Wire, Copper Plate, and Copper Wire.
+- Updated crafting recipes for the display
+
 ### Tags
-- Added the biome tag 'cctvcraft:ores/aluminum' for cross-mod and modpack support for biome generation.
-- Added the block/item tag 'forge:ores/aluminum' for some recipes.
-- Added the item tag 'forge:ingots/aluminum' for some recipes.
+- Added biome tag called 'cctvcraft:ores/aluminum' for cross-mod and mod pack support for biome generation.
+- Added block tag called 'forge:ores/aluminum'.
+- Added function tag for 'minecraft:tick', and 'minecraft:load'.
+- Added item tag called 'forge:ingots/aluminum'.
+- Added item tag called 'forge:glass/colorless'.
+- Added item tag called 'forge:gear/aluminum'.
+
 ### Changes
-- Made Aluminum Ore is not as common but can be configured through config in the /config/cctvcraft/ore_distribution.json file.
-- Ore Distribution chance controls the odds of the ore generating, the value is between 0 and 100.
+- Aluminum ore is not as common anymore.
+- Added config file for ore distribution so mod packs have better control over ore generation.
 - The default aluminum ore distribution chance is 10.
-- Aluminum ore will generate in the overworld naturally.
+- Aluminum ore will be generated in the overworld using the 'cctvcraft:ores/aluminum' tag.
+- Recipes are now unlocked using scoreboard objectives and functions for future optimizations.
