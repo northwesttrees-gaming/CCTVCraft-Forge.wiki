@@ -4,11 +4,13 @@
   
 **_See below for known changes to this item and older pages._**
   
-The Hand Saw is an item that can be used in a crafting table to convert Planks into [Wooden Boards](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Wooden-Board).  
+The Hand Saw is an item that can be used in a crafting table to convert Planks into 
+[Wooden Boards](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Wooden-Board).  
 Wooden Boards are a resource used in some recipes that require wood materials.
 
 ### Durability 
-The item has 192 for durability allowing you to craft three stacks of Wooden Boards or one stack per [Aluminum Ingot](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Aluminum-Ingot) used in the recipe.
+Durability in 4.6.0 and 4.7.0 was 192, this however changed to 150 durability in 4.8.0.
+The item will take one damage each time it crafts wooden boards in the crafting table inventory.
 
 ## Recipe
 ### Crafting Recipe
