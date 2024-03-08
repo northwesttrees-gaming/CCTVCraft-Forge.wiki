@@ -31,6 +31,6 @@ You can make Aluminum Wire using an [Aluminum Plate](https://github.com/northwes
 | Item | forge:wires/aluminum | Used in recipes |
 
 # Changes
-- 4.8.0
+- [4.8.0](https://github.com/northwesttrees-gaming/CCTV-Craft-Forge/wiki/Aluminum-Wire/4c76dff67dd4b5c0d1c49119aa8820a71b214e0f)
   - Added the item
   - Item is a replacement for [Metal Wire](https://github.com/northwesttrees-gaming/CCTV-Craft-Forge/wiki/Metal-Wire)
