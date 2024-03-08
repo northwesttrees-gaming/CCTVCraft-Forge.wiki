@@ -14,14 +14,14 @@ The item has 192 for durability allowing you to craft three stacks of Wooden Boa
 ### Crafting Recipe
 | Crafting Table | Column 1 | Column 2 | Column 3 | 
 | --- | --- | --- | --- | 
-| Row 1 |   |   | A |
+| Row 1 | B | B | B |
 | Row 2 |   | A | A |
-| Row 3 | B |   |   |
+| Row 3 |   |   |   |
 
 | ID | Name | Tag |
 | --- | --- | --- |
-| A | [Aluminum Ingot](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Aluminum-Ingot) | cctvcraft:recipe/aluminum_ingot |
-| B | [Stick](https://minecraft.fandom.com/wiki/Stick) | cctvcraft:recipe/stick |
+| A | [Aluminum Ingot](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Aluminum-Ingot) | forge:ingots/aluminum |
+| B | [Stick](https://minecraft.fandom.com/wiki/Stick) | forge:rods/wooden |
 
 ### Recipe Group
 | Information | Value |
@@ -32,12 +32,16 @@ The item has 192 for durability allowing you to craft three stacks of Wooden Boa
 ## Minecraft Tags
 | Type | Tag | Use |
 | --- | --- | --- |
-| Item | cctvcraft:recipe/hand_saw | Used in recipes |
+| Item | cctvcraft:tools/hand_saw | Used in recipes |
 
 ## Forge NBT
 - None
 
 # Changes
+- 4.8.0
+  - Readded item
+  - Readded recipe
+  - Added new tag
 - 4.6.0
   - Created the texture.
   - Added an item for the Hand Saw.
