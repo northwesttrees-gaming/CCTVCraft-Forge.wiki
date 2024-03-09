@@ -52,7 +52,7 @@ These objectives are used in the unlocking of the item's recipe.
 These objectives are used to unlock other item's recipes.
 | Name | Type | Score | Use |
 | --- | --- | --- | --- |
-| cctvcraftRecipe03 | Crafting | 1 or higher | cctvcraft:hands_saw |
+| cctvcraftRecipe03 | Crafting | 1 or higher | cctvcraft:hand_saw |
 
 # Related Pages
 - [Aluminum Ingots](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Aluminum-Ingot)
