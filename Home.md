@@ -15,15 +15,14 @@ Supported versions were on Minecraft Forge:
 - Forge 1.14.4 | CCTV Craft 3.0.0
 
 # Pages
-- 🏆 [Advancements](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Advancements)
-- 🧱 [Blocks](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Blocks)
-- 🧵 [Items](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Items)
-- 🔑 [Key Binds](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Key-Binds)
-- 🪓 [Tools](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Tools)
-- 🏷 [Tags](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Tags)
+- 🧱 [Blocks](https://github.com/northwesttrees-gaming/CCTV-Craft-Forge/wiki/Blocks)
+- 🧵 [Items](https://github.com/northwesttrees-gaming/CCTV-Craft-Forge/wiki/Items)
+- 🔑 [Key Binds](https://github.com/northwesttrees-gaming/CCTV-Craft-Forge/wiki/Key-Binds)
+- 🪓 [Tools](https://github.com/northwesttrees-gaming/CCTV-Craft-Forge/wiki/Tools)
+- 🏷 [Tags](https://github.com/northwesttrees-gaming/CCTV-Craft-Forge/wiki/Tags)
 
 # ⚙ Development
 You can find more about the development on these three pages!
-- [Changelog](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Changelog)
-- [Planned Features](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Planned-Features)
-- [Upcoming Changes](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Upcoming-Changes)
+- [Changelog](https://github.com/northwesttrees-gaming/CCTV-Craft-Forge/wiki/Changelog)
+- [Planned Features](https://github.com/northwesttrees-gaming/CCTV-Craft-Forge/wiki/Planned-Features)
+- [Upcoming Changes](https://github.com/northwesttrees-gaming/CCTV-Craft-Forge/wiki/Upcoming-Changes)
