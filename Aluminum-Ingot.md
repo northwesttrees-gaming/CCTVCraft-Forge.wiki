@@ -1,37 +1,79 @@
-# Overview
-| ![Aluminum Ingot](https://github.com/northwesttrees-gaming/CCTV-Craft/blob/main/Wiki/Images/wiki_aluminum_ingot.png) |
+> [!NOTE]
+> This page is currently updated to CCTVCraft 4.8.0 and above.
+
+# GUI Texture
+| ![Aluminum Ingot](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/blob/main/Wiki/Images/wiki_aluminum_ingot.png) |
 | --- |
   
-Aluminum Ingots are made from smelting or blasting [Raw Aluminum](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Raw-Aluminum).  
+# General
+Aluminum Ingots are used in a few recipes in CCTVCraft.
   
-This is a common resource to find in the [Overworld](https://minecraft.wiki/w/Overworld) dimension.
+### Obtaining
+You can obtain Aluminum Ingots by blasting or smelting Raw Aluminum.  
+Raw Aluminum is obtained through mining Aluminum Ore around the Overworld.
 
-# Recipe
+# Recipes
 ## Smelting Recipe
-| Furnace/Blasting | Input Slot | Output Slot |
+| Input | Input Tag | Output |
 | --- | --- | --- |
-| Both | A | B |
-
-| ID | Name | Tag |
-| --- | --- | --- |
-| A | [Raw Aluminum](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Raw-Aluminum) | cctvcraft:recipe/raw_aluminum |
-| B | Aluminum Ingot | cctvcraft:recipe/aluminum_ingot |
+| Raw Aluminum | forge:raw_materials/aluminum | Aluminum Ingot |
 
 ### Recipe Group
-| Information | Value |
-| --- | --- |
-| Namespace | cctvcraft |
-| Recipe Group | aluminum_ingot|
+- Namespace: cctvcraft
+- Recipe Group: aluminum_ingot
+- Recipe Category: MISC
+
+### Recipe Unlocks
+The recipe will unlock when the player has done the following:
+1. Mine CCTVCraft Aluminum Ore
+
+## Blasting Recipe
+| Input | Input Tag | Output |
+| --- | --- | --- |
+| Raw Aluminum | forge:raw_materials/aluminum | Aluminum Ingot |
+
+### Recipe Group
+- Namespace: cctvcraft
+- Recipe Group: aluminum_ingot
+- Recipe Category: MISC
+
+### Recipe Unlocks
+The recipe will unlock when the player has done the following:
+1. Mine CCTVCraft Aluminum Ore
+
+## Crafting Recipe
+| Crafting table | Column 1 | Column 2 | Column 3 | 
+| --- | --- | --- | --- | 
+| Row 1 | A | A | A |
+| Row 2 | A | A | A |
+| Row 3 | A | A | A |
+
+| ID | Name | Tags |
+| --- | --- | --- |
+| A | Aluminum Nugget | forge:nuggets/aluminum |
+
+### Recipe Group
+- Namespace: cctvcraft
+- Recipe Group: aluminum_ingot
+- Recipe Category: MISC
+
+### Recipe Unlocks
+The recipe will unlock when the player has done the following:
+1. Craft CCTVCraft Aluminum Nugget.
 
 # Minecraft Tags
-| Type | Tag | Use | Version |
-| --- | --- | --- | --- |
-| Item | cctvcraft:recipe/aluminum_ingot| Used in recipes | 1.7.0 and before |
-| Item | forge:ingots/aluminum | Used in recipes | 1.8.0 and after |
+- ``forge:ingots/aluminum``
+  - Tag Type: Item
+  - Uses: Used in some CCTVCraft recipes.
+
+# Related Pages
+- [Aluminum Nugget](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Aluminum-Nugget)
+- [Aluminum Ore](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Aluminum-Ore)
+- [Raw Aluminum](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Raw-Aluminum)
 
 # Changes
 - 4.8.0
-  - Updated tags for some resources.
+  - Added crafting recipe for aluminum ingots.
 - 4.6.0
   - Created texture.
   - Added Aluminum Ingot items.
