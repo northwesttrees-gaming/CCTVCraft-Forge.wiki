@@ -43,13 +43,13 @@ As of 4.8.0, this item recipe is unlocked using scoreboards and objectives.
 Before 4.8.0 recipes were unlocked using procedures.
 
 ### Used Objectives
-These objectives are used in the unlocking of the item's recipe.
+Completing these objectives will unlock this item's recipe.
 | Name | Type | Score | Use |
 | --- | --- | --- | --- |
 | cctvcraftRecipe02 | Crafting | 1 or higher | cctvcraft:aluminum_ingot |
 
 ### Objectives
-These objectives are used to unlock other item's recipes.
+Completing these objectives for this item will unlock the following recipes.
 | Name | Type | Score | Use |
 | --- | --- | --- | --- |
 | cctvcraftRecipe03 | Crafting | 1 or higher | cctvcraft:hand_saw |
