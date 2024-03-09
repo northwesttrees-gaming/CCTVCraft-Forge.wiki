@@ -1,5 +1,5 @@
 # Overview
-| ![Display](https://github.com/northwesttrees-gaming/CCTV-Craft/blob/main/Wiki/Images/wiki_name_usb.png) |
+| ![Name USB](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/blob/main/Wiki/Images/wiki_name_usb.png) |
 | --- |
 
 > [!NOTE]
