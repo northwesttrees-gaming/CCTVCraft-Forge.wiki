@@ -46,8 +46,8 @@ Before 4.8.0 recipes were unlocked using procedures.
 These objectives are used in the unlocking of the item's recipe.
 | Name | Type | Score | Use |
 | --- | --- | --- | --- |
-| cctvcraftRecipe03A | Crafting | 1 or higher | Aluminum Plate |
-| cctvcraftRecipe06A | Crafting | 1 or higher | Glass | 
+| cctvcraftRecipe03 | Crafting | 1 or higher | Aluminum Plate |
+| cctvcraftRecipe06 | Crafting | 1 or higher | Glass | 
 
 ### Objectives
 These objectives are used to unlock other item's recipes.
