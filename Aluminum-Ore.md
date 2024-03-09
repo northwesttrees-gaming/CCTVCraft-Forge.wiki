@@ -2,7 +2,7 @@
 > This page is currently updated to CCTVCraft 4.8.0 and above.
 
 # GUI Texture
-| ![Aluminum Ore](https://github.com/northwesttrees-gaming/CCTV-Craft/blob/main/Wiki/Images/wiki_aluminum_ore.png) |
+| ![Aluminum Ore](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/blob/main/Wiki/Images/wiki_aluminum_ore.png) |
 | --- |
 
 # General
