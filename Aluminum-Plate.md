@@ -13,7 +13,7 @@ This resource is used in many crafting recipes that require aluminum plating.
 Aluminum Plates are crafted from Aluminum Ingots.
 
 # Recipe
-## Crafting recipe
+## Crafting Recipe
 | Crafting table | Column 1 | Column 2 | Column 3 | 
 | --- | --- | --- | --- | 
 | Row 1 |   |   |   |
@@ -52,7 +52,7 @@ These objectives are used in the unlocking of the item's recipe.
 These objectives are used to unlock other item's recipes.
 | Name | Type | Score | Use |
 | --- | --- | --- | --- |
-| cctvcraftRecipe03 | Crafting | 1 or higher | cctvcraft:aluminum_plate |
+| cctvcraftRecipe03 | Crafting | 1 or higher | cctvcraft:hands_saw |
 
 # Related Pages
 - [Aluminum Ingots](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Aluminum-Ingot)
