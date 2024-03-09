@@ -1,7 +1,10 @@
+> [!NOTE]
+> This page is currently updated to CCTVCraft 4.8.0 and above.
+
+# GUI Texture
 | ![Lens](https://github.com/northwesttrees-gaming/CCTV-Craft/blob/main/Wiki/Images/wiki_lense.png) |
 | --- |
-> [!NOTE]
-> This page is currently updated to CCTVCraft 4.8.0!
+
 # General
 The Lens is mainly a crafting resource for CCTVCraft.
 ### Obtaining
