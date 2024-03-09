@@ -66,6 +66,22 @@ The recipe will unlock when the player has done the following:
   - Tag Type: Item
   - Uses: Used in some CCTVCraft recipes.
 
+# Scoreboard
+As of 4.8.0, this item recipe is unlocked using scoreboards and objectives.  
+Before 4.8.0 recipes were unlocked using procedures.
+
+### Used Objectives
+These objectives are used in the unlocking of the item's recipe.
+| Name | Type | Score | Use |
+| --- | --- | --- | --- |
+| cctvcraftRecipe01 | Mine | 1 or higher | cctvcraft:aluminum_ore |
+
+### Objectives
+These objectives are used to unlock other item's recipes.
+| Name | Type | Score | Use |
+| --- | --- | --- | --- |
+| cctvcraftRecipe02 | Crafting | 1 or higher | cctvcraft:aluminum_ingot |
+
 # Related Pages
 - [Aluminum Nugget](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Aluminum-Nugget)
 - [Aluminum Ore](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Aluminum-Ore)
