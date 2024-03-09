@@ -51,8 +51,7 @@ You must use a ``stone pickaxe`` or greater to break this block with drops.
   - Uses: Used in recipes mainly.
 
 # Scoreboard
-As of 4.8.0, this item recipe is unlocked using scoreboards and objectives.  
-Before 4.8.0 recipes were unlocked using procedures.
+As of 4.8.0, this item can unlock recipes using scoreboards and objectives.
 
 ### Objectives
 | Objective Name | Objective Type | Score | Recipe Unlocked |
