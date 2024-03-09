@@ -6,25 +6,24 @@
 > This page is currently updated to CCTVCraft 4.8.0!
 
 # General
-Name USB items are tools that can change some more advanced block names. 
-Names might have some function for the blocks such as display names for cameras or sound blocks.
+The Name USB is a tool that can be crafted in CCTVCraft that can change the ``Name`` Block NBT variable of some blocks.
 
 ### Permissions
-In order to set permission of camera blocks, small cameras, ceiling cameras and sound blocks you must be in a role of member or admin.
+Blocks in the ``cctvcraft:permissions/blocks`` block tag require the member to be a member or admin.  
+To set the permission for camera blocks, small cameras, ceiling cameras, drone blocks, and sound blocks you must be in the role of ``member or admin`` of the block.  
+Players who have admin permission for the block can use a permission card to add members or other admins to the blocks Forge NBT role variables.
 
 ### Interface
 To open the interface you must right-click on a block not in the ``cctvcraft:name_usb/blocks`` block tag.  
-  
 The field name will update to the display name of the Name USB.  
-  
 Type the name you wish to apply to the Name USB forge NBT tag called ``Name``.  
-  
-Once you're happy with the name click the ``Name`` button and the text in the field will be saved to that Name USB.
+Once you're happy with the name click the ``Set Name`` button and the text in the field will be saved to that Name USB.
 
 ### Naming
-Right-clicking on a block that is in the ``cctvcraft:name_usb/blocks`` block tag will set the Forge block NBT to the ``Name`` variable to the name saved to the Name USB item.
+Right-clicking on a block that is in the ``cctvcraft:name_usb/blocks`` block tag sets the Block NBT ``Name`` variable.
 
 ### Supported Blocks
+These are the kinds of blocks are the ones in the ``cctvcraft:name_usb/blocks`` tag.
 - Camera Block
 - Ceiling Camera
 - Drones
