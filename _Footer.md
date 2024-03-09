@@ -1,4 +1,3 @@
-- ## 🏆 [Advancements](https://github.com/northwesttrees-gaming/CCTV-Craft-Forge/wiki/Advancements)
 - ## 🧱 [Blocks](https://github.com/northwesttrees-gaming/CCTV-Craft-Forge/wiki/Blocks)
 - ## 🧵 [Items](https://github.com/northwesttrees-gaming/CCTV-Craft-Forge/wiki/Items)
 - ## 🔑 [Key Binds](https://github.com/northwesttrees-gaming/CCTV-Craft-Forge/wiki/Key-Binds)
