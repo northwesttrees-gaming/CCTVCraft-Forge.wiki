@@ -32,8 +32,8 @@ In CCTVCraft the item is used to make Camera Blocks which can be viewed by the p
 
 ### Recipe Unlocks
 The recipe will unlock when the player has done the following:
-1. Craft Aluminum Plates
-2. Craft Glass
+1. Craft CCTVCraft Aluminum Plate
+2. Craft Minecraft Glass
 
 # Minecraft Tags
 This item can be found in the following Minecraft tags.
