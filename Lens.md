@@ -41,18 +41,21 @@ This item can be found in the following Minecraft tags.
 # Scoreboard
 As of 4.8.0, this item recipe is unlocked using scoreboards and objectives.  
 Before 4.8.0 recipes were unlocked using procedures.
+> [!IMPORTANT]
+> This still needs to be implemented.  
 
 ### Used Objectives
 These objectives are used in the unlocking of the item's recipe.
 | Name | Type | Score | Use |
 | --- | --- | --- | --- |
-| cctvcraftRecipe03 | Crafting | 1 or higher | Aluminum Plate |
-| cctvcraftRecipe06 | Crafting | 1 or higher | Glass | 
+| cctvcraftRecipe03 | Crafting | 1 or higher | cctvcraft:aluminum_plate |
+| cctvcraftRecipe06 | Crafting | 1 or higher | minecraft:glass | 
 
 ### Objectives
 These objectives are used to unlock other item's recipes.
-> [!IMPORTANT]
-> This still needs to be implemented.  
+| Name | Type | Score | Use |
+| --- | --- | --- | --- |
+| | | | |
 
 # Related Pages
 1. [Aluminum Plate](https://github.com/northwesttrees-gaming/CCTV-Craft-Forge/wiki/Aluminum-Plate) 
