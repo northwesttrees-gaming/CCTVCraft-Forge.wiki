@@ -1,29 +1,37 @@
 # Overview
 | ![Display](https://github.com/northwesttrees-gaming/CCTV-Craft/blob/main/Wiki/Images/wiki_name_usb.png) |
 | --- |
-  
-**_See below for known changes to this item and older pages._**
-  
-Name USB items are tools that can change some more advanced block names.  
+
+> [!NOTE]
+> This page is currently updated to CCTVCraft 4.8.0!
+
+# General
+Name USB items are tools that can change some more advanced block names. 
 Names might have some function for the blocks such as display names for cameras or sound blocks.
 
 ### Permissions
-In most cases, you will need to be added to the device's admin list to change the block's name.
+In order to set permission of camera blocks, small cameras, ceiling cameras and sound blocks you must be in a role of member or admin.
 
 ### Interface
-Typing the name you wish to be used for the block's name and then pressing the name button will apply the name to the name USB.  
+To open the interface you must right-click on a block not in the ``cctvcraft:name_usb/blocks`` block tag.  
+  
+The field name will update to the display name of the Name USB.  
+  
+Type the name you wish to apply to the Name USB forge NBT tag called ``Name``.  
+  
+Once you're happy with the name click the ``Name`` button and the text in the field will be saved to that Name USB.
 
-### Applying The Name
-Right-click while holding the Name USB in your main hand to apply the stored name to the block or device.
+### Naming
+Right-clicking on a block that is in the ``cctvcraft:name_usb/blocks`` block tag will set the Forge block NBT to the ``Name`` variable to the name saved to the Name USB item.
 
 ### Supported Blocks
-- [Camera Block](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Camera-Block)
-- [Ceiling Camera](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Ceiling-Camera)
-- [Drones](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Drones)
-- [Small Camera](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Small-Camera)
-- [Sound Block](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Sound-Block)
+- Camera Block
+- Ceiling Camera
+- Drones
+- Small Camera
+- Sound Block
 
-## Recipe
+# Recipes
 ### Crafting Recipe
 | Crafting Table | Column 1 | Column 2 | Column 3 | 
 | --- | --- | --- | --- | 
@@ -33,34 +41,70 @@ Right-click while holding the Name USB in your main hand to apply the stored nam
 
 | ID | Name | Tag |
 | --- | --- | --- |
-| A | [Red Dye](https://minecraft.fandom.com/wiki/Dye) | forge:dyes/red |
-| B | [Metal Wire](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Wire) | cctvcraft:recipe/metal_wire |
-| C | [Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate) | cctvcraft:recipe/metal_plate |
+| A | Red Dye | forge:dyes/red |
+| B | Copper Wire | forge:wires/copper |
+| C | Aluminum Plate | forge:plates/aluminum |
 
 ### Recipe Group
-| Information | Value |
-| --- | --- |
-| Namespace | cctvcraft |
-| Recipe Group | name_usb |
+- Namespace: cctvcraft
+- Recipe Group: name_usb 
+- Recipe Category: MISC
 
-## Minecraft Tags
-| Type | Tag | Use |
-| --- | --- | --- |
-| Item | cctvcraft:tools/name_usb | Used for mechanics and recipes |
+# Minecraft Tags
+This item can be found in the following Minecraft tags.
+### Item Tags
+- ``cctvcraft:tools/name_usb``
+  - Used in some mechanics for CCTVCraft.
 
-## Forge NBT
-| Type | Name | Use |
-| --- | --- | --- |
-| String | Name | Stores the text field input |
+# Forge NBT
+The Name USB uses the following Forge NBT tags.
+- ``Name``
+  - Type: String
+  - Use: Stores the text field input
+
+# Scoreboard
+As of 4.8.0, this item recipe is unlocked using scoreboards and objectives.  
+Before 4.8.0 recipes were unlocked using procedures.
+
+> [!IMPORTANT]
+> This still needs to be implemented. 
+
+### Used Objectives
+These objectives are used in the unlocking of the item's recipe.
+| Name | Type | Score | Use |
+| --- | --- | --- | --- |
+| cctvcraftRecipe08 | Crafting | 1 or higher | cctvcraft:copper_wire |
+
+### Objectives
+These objectives are used to unlock other item's recipes.
+| Name | Type | Score | Use |
+| --- | --- | --- | --- |
+| | | | |
+
+# Related Pages
+1. [Copper Wire](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Copper-Wire)
+2. [Metal Plate](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Aluminum-Plate)
+3. [Camera Block](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Camera-Block)
+4. [Ceiling Camera](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Ceiling-Camera)
+5. [Drones](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Drones)
+6. [Small Camera](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Small-Camera)
+7. [Sound Block](https://github.com/northwesttrees-gaming/CCCTVCraft-Forge/wiki/Sound-Block)
+
+# External Links
+- [Minecraft Wiki - Dye](https://minecraft.wiki/w/Dye)
 
 # Changes
 - 4.8.0
-  - Updated tags for some resources
-  - Updated some of the crafting recipes to use new tags
+  - Added support for Sound Blocks.
+  - Updated the texture.
+  - Updated the recipe tags.
+  - Updated the recipe group.
+  - The recipe is unlocked using a new system.
+  - Fixed Name USB being able to set names of devices regardless if the player is a member or admin.
 - 4.6.0
   - Updated the recipe.
-  - Updated the texture
-  - Updated the recipe group
-  - Added support for Sound Blocks
-- [4.5.0](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Name-USB/33bef07636ec203aabe86dfb9aed0ae46de96f97)
+  - Updated the texture.
+  - Updated the recipe group.
+  - Added support for Sound Blocks.
+- 4.5.0
   - Unknown
