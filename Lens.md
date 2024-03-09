@@ -60,7 +60,7 @@ These objectives are used to unlock other item's recipes.
 3. [Monitors](https://github.com/northwesttrees-gaming/CCTV-Craft-Forge/wiki/Monitor) 
 
 # External Links
-1. [Glass - Minecraft Wiki](https://minecraft.wiki/w/Glass)
+1. [Minecraft Wiki - Glass](https://minecraft.wiki/w/Glass)
 
 # Changes
 - 4.8.0
