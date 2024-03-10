@@ -10,17 +10,17 @@ Electric Chain Fences provide some interesting mechanics for a new fence type.
 Entities that collide with this block will gain the Zapped effect which they will take damage from.
 
 ### Obtaining
-You can obtain this block by crafting them using Copper Wire and Aluminum Wire.
+You can obtain this block by crafting them at a crafting table using Copper Wire and Aluminum Wire.
 
 ### Climbing
-Chain Fences can be climbed over like ladders both by players and other entities that try to pathfind over them.
+Electric Chain Fences can be climbed over like ladders both by players and other entities that try to pathfind over them.
 
 ### Barbed Wire
-You can add Barbed Wire on top of chain fences to prevent players from jumping off the fence.  
+You can add Barbed Wire on top of Electric Chain Fences to prevent players from jumping off the fence. 
 Barbed wire also deals a bit of damage to the player which can help when needing combat.
 
 ### Farming
-Spiders naturally want to climb chain fences so you can create farming mechanics mixed with barbed wire to farm string and spider eyes.
+Spiders naturally want to climb Electric Chain Fences so you can create farming mechanics mixed with barbed wire to farm string and spider eyes.
 
 ### Defence
 Barbed wire can be placed on top of the fence to deal damage to entities that try climbing over the fence.
@@ -29,7 +29,7 @@ Barbed wire can be placed on top of the fence to deal damage to entities that tr
 This block is seen by entities as a "Fence" and they will generally not try to pathfind over the block.
 
 ## Recipes
-### Crafting Recipe
+## Crafting Recipe
 | Crafting Table | Column 1 | Column 2 | Column 3 | 
 | --- | --- | --- | --- | 
 | Row 1 | A |   | A |
