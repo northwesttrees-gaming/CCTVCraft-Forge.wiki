@@ -55,7 +55,9 @@ This block is seen by entities as a "Fence" and they will generally not try to p
 - [Aluminum Wire](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Aluminum-Wire) 
 - [Barbed Wire](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Barbed-Wire)
 - [Chain Fence](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Chain-Fence)
+- [Chain Fence Gate](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Chain-Fence-Gate)
 - [Copper Wire](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Copper-Wire) 
+- [Double Chain Fence Gate](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Double-Chain-Fence-Gate)
 
 # Changes
 - 4.8.0
