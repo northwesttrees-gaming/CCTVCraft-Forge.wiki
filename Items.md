@@ -1,4 +1,3 @@
-# 🧵 Items
 | 📐 Crafting Resources | 💎 Ores | 🧵 Wires |
 | --- | --- | --- |
 | [Aluminum Plate](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Aluminum-Plate) | [Aluminum Ingot](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Aluminum-Ingot) | [Aluminum Wire](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Aluminum-Wire) |
