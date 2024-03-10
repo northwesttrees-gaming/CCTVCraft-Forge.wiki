@@ -1,9 +1,9 @@
-# Overview
+> [!NOTE]
+> This page is currently updated to CCTVCraft 4.8.0 and above.
+
+# GUI Texture
 | ![Name USB](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/blob/main/Wiki/Images/wiki_name_usb.png) |
 | --- |
-
-> [!NOTE]
-> This page is currently updated to CCTVCraft 4.8.0!
 
 # General
 The Name USB is a tool that can be crafted in CCTVCraft that can change the ``Name`` Block NBT variable of some blocks.
@@ -50,10 +50,9 @@ These are the kinds of blocks are the ones in the ``cctvcraft:name_usb/blocks`` 
 - Recipe Category: MISC
 
 # Minecraft Tags
-This item can be found in the following Minecraft tags.
-### Item Tags
 - ``cctvcraft:tools/name_usb``
-  - Used in some mechanics for CCTVCraft.
+  - Tag Type: Item
+  - Uses: Used in some mechanics for CCTVCraft.
 
 # Forge NBT
 The Name USB uses the following Forge NBT tags.
@@ -62,21 +61,10 @@ The Name USB uses the following Forge NBT tags.
   - Use: Stores the text field input
 
 # Scoreboard
-As of 4.8.0, this item recipe is unlocked using scoreboards and objectives.  
-Before 4.8.0 recipes were unlocked using procedures.
-
-> [!IMPORTANT]
-> This still needs to be implemented. 
-
-### Used Objectives
-These objectives are used in the unlocking of the item's recipe.
-| Name | Type | Score | Use |
-| --- | --- | --- | --- |
-| cctvcraftRecipe08 | Crafting | 1 or higher | cctvcraft:copper_wire |
+As of 4.8.0, this item can unlock recipes using scoreboards and objectives.
 
 ### Objectives
-These objectives are used to unlock other item's recipes.
-| Name | Type | Score | Use |
+| Objective Name | Objective Type | Score | Recipe Unlocked |
 | --- | --- | --- | --- |
 | | | | |
 
