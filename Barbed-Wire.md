@@ -46,12 +46,19 @@ While the entity is going through the block it will slow down like how cobwebs w
   - Uses: Used in recipes mainly.
 
 # Forge NBT
-This block does not have Block NBT but it does apply entity NBT to the entity when they collide with the block.
-| Variable Type | Type | Name | Use |
-| --- | --- | --- | --- |
-| Number | Entity | PosX | Used to check position differences |
-| Number | Entity | PosY | Used to check position differences |
-| Number | Entity | PosZ | Used to check position differences |
+The block uses the following Forge NBT tags.
+- ``PosX``
+  - Scope: Entity
+  - Type: Number 
+  - Use: Used to check position differences
+- ``PosY``
+  - Scope: Entity
+  - Type: Number 
+  - Use: Used to check position differences
+- ``PosZ``
+  - Scope: Entity
+  - Type: Number 
+  - Use: Used to check position differences
 
 # Related Pages
 - [Aluminum Wire](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Aluminum-Wire)
