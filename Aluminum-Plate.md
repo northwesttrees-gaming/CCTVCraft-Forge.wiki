@@ -10,7 +10,7 @@ Aluminum Plates are used in CCTVCraft as a crafting resource.
 This resource is used in many crafting recipes that require aluminum plating.
 
 ### Obtaining
-Aluminum Plates are crafted from Aluminum Ingots.
+Aluminum Plates are crafted with two aluminum ingots at the Crafting Table.
 
 # Recipe
 ## Crafting Recipe
