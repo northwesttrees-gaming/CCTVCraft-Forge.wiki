@@ -54,6 +54,8 @@ The recipe will unlock when the player has done the following:
 
 # Changes
 - 4.8.0
+  - The block no longer requires ticking.
+  - The block is no longer a tile entity.
   - Changed tags for the crafting recipe.
   - Changed the recipe group name.
   - Readded the block textures changes.
