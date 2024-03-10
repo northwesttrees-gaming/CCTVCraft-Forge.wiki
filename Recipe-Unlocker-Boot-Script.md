@@ -1,5 +1,8 @@
+# General
 This function is linked to the "minecraft:load" function tag.  
 Its main use is to create the scoreboard objectives for unlocking recipes.
+
+### Function Script
 
 ```
 # This script will run when the world is loaded or reloaded.
