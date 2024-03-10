@@ -51,12 +51,13 @@ These are the kinds of blocks are the ones in the ``cctvcraft:name_usb/blocks`` 
 
 # Minecraft Tags
 - ``cctvcraft:tools/name_usb``
-  - Tag Type: Item
+  - Type: Item
   - Uses: Used in some mechanics for CCTVCraft.
 
 # Forge NBT
 The Name USB uses the following Forge NBT tags.
 - ``Name``
+  - Scope: Item
   - Type: String
   - Use: Stores the text field input
 
