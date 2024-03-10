@@ -28,13 +28,6 @@ Supported versions were on Minecraft Forge:
 - Forge 1.15.2 | CCTVCraft 3.0.0
 - Forge 1.14.4 | CCTVCraft 3.0.0
 
-# 📄 Pages
-- 🧱 [Blocks](https://github.com/northwesttrees-gaming/CCTV-Craft-Forge/wiki/Blocks)
-- 🧵 [Items](https://github.com/northwesttrees-gaming/CCTV-Craft-Forge/wiki/Items)
-- 🔑 [Key Binds](https://github.com/northwesttrees-gaming/CCTV-Craft-Forge/wiki/Key-Binds)
-- 🪓 [Tools](https://github.com/northwesttrees-gaming/CCTV-Craft-Forge/wiki/Tools)
-- 🏷 [Tags](https://github.com/northwesttrees-gaming/CCTV-Craft-Forge/wiki/Tags)
-
 # 🧪 Development
 You can find more about the development on these three pages!
 - [Changelog](https://github.com/northwesttrees-gaming/CCTV-Craft-Forge/wiki/Changelog)
