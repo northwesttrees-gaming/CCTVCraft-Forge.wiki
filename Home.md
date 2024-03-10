@@ -16,6 +16,7 @@ Minecraft Forge supports the early days of CCTV Craft.
 Supported versions were on Minecraft Forge:
 
 ### Upcoming
+- [Upcoming Changes](https://github.com/northwesttrees-gaming/CCTV-Craft-Forge/wiki/Upcoming-Changes)
 - Forge 1.19.4 | CCTVCraft 4.8.0
 - Forge 1.20.1 | CCTVCraft 4.9.0
 ### Released
@@ -27,9 +28,3 @@ Supported versions were on Minecraft Forge:
 - Forge 1.16.5 | CCTVCraft 4.1.0
 - Forge 1.15.2 | CCTVCraft 3.0.0
 - Forge 1.14.4 | CCTVCraft 3.0.0
-
-# 🧪 Development
-You can find more about the development on these three pages!
-- [Changelog](https://github.com/northwesttrees-gaming/CCTV-Craft-Forge/wiki/Changelog)
-- [Planned Features](https://github.com/northwesttrees-gaming/CCTV-Craft-Forge/wiki/Planned-Features)
-- [Upcoming Changes](https://github.com/northwesttrees-gaming/CCTV-Craft-Forge/wiki/Upcoming-Changes)
