@@ -63,6 +63,8 @@ The block uses the following Forge NBT tags.
 # Related Pages
 - [Aluminum Wire](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Aluminum-Wire)
 - [Chain Fence](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Chain-Fence)
+- [Chain Fence Gate](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Chain-Fence-Gate)
+- [Double Chain Fence Gate](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Double-Chain-Fence-Gate)
 - [Electric Chain Fence](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Electric-Chain-Fence)
 
 # Changes
