@@ -19,6 +19,8 @@ You can give feedback on the discussions under [feedback](https://github.com/nor
 - Removed item for Metal Plate and Metal Wire.
 - Removed the unused particles.
 - Removed the unused blood overlay.
+- Fixed issue with double gate rotating when clicked on the side.
+- Fixed issue with double gate breaking.
 
 ## 4.9.0 | Forge 1.20.1
 > To be done still
