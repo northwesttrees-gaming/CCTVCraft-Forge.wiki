@@ -1,14 +1,18 @@
-# Overview
-| ![Metal Wire](https://github.com/northwesttrees-gaming/CCTV-Craft/blob/main/Wiki/Images/wiki_copper_wire.png) |
+> [!NOTE]
+> This page is currently updated to CCTVCraft 4.8.0 and above.
+
+# GUI Texture
+| ![Copper Wire](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/blob/main/Wiki/Images/wiki_copper_wire.png) |
 | --- |
   
-**_See below for known changes to this item and older pages._**
-  
-Copper Wire is a resource that is used to craft components that used to require Redstone Dust.  
-This resource is mainly used as a conductor of sorts in recipes.
+# General
+Copper Wire is a crafting resource in CCTVCraft that is used in some CCTVCraft crafting recipes.
 
-## Recipe
-### Crafting Recipe
+### Obtaining
+Copper Wire is crafted from two Copper Plates on the crafting table.
+
+# Recipe
+## Crafting Recipe
 | Crafting Table | Column 1 | Column 2 | Column 3 | 
 | --- | --- | --- | --- | 
 | Row 1 |   | A |   |
@@ -17,24 +21,33 @@ This resource is mainly used as a conductor of sorts in recipes.
 
 | ID | Name | Tag |
 | --- | --- | --- |
-| A | [Wooden Board](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Wooden-Board) | cctvcraft:recipe/wooden_board |
-| B | [Copper Ingot](https://minecraft.fandom.com/wiki/Copper_Ingot) | cctvcraft:recipe/copper_ingot|
+| A | Wooden Board | forge:boards/wooden |
+| B | Copper Ingot  | forge:ingots/copper |
 
 ### Recipe Group
-| Information | Value |
-| --- | --- |
-| Namespace | cctvcraft |
-| Recipe Group | wires |
+- Namespace: cctvcraft
+- Recipe Group: wires 
+- Recipe Category: MISC
 
-## Minecraft Tags
-| Type | Tag | Use |
-| --- | --- | --- |
-| Item | cctvcraft:recipe/metal_wire | Used in recipes |
+### Recipe Unlocks
+The recipe will unlock when the player has done the following:
+1. Craft CCTVCraft Wooden Board.
 
-## Forge NBT
-- None
+# Minecraft Tags
+- ``forge:wires/copper``
+  - Tag Type: Item
+  - Uses: Used in recipes mainly.
+
+# Related Pages
+- [Copper Plate](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Copper-Plate)
+- [Electric Chain Fence](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Electric-Chain-Fence)
+- [Name USB](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Name-USB)
+- [Wooden Board](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Wooden-Board)
 
 # Changes
+- 4.8.0
+  - Updated crafting recipe tags
+  - Updated the its tags.
 - 4.6.0
   - Created textures
   - Added Copper Wire item
