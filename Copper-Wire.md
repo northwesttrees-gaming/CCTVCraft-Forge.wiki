@@ -22,7 +22,7 @@ You can craft Copper Wire using two Wooden Boards and one Copper Plate at the cr
 | ID | Name | Tag |
 | --- | --- | --- |
 | A | Wooden Board | forge:boards/wooden |
-| B | Copper Ingot  | forge:ingots/copper |
+| B | Copper Plate | forge:plates/copper |
 
 ### Recipe Group
 - Namespace: cctvcraft
