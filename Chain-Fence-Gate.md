@@ -1,19 +1,24 @@
-# Overview
-| ![Chain Fence Gate](https://github.com/northwesttrees-gaming/CCTV-Craft/blob/main/Wiki/Images/wiki_chain_fence_gate.png) |
+> [!NOTE]
+> This page is currently updated to CCTVCraft 4.8.0 and above.
+
+# GUI Texture
+| ![Chain Fence Gate](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/blob/main/Wiki/Images/wiki_chain_fence_gate.png) |
 | --- |
-  
-** _Please take a look below for known changes to this item and older pages._**  
-  
-Chain Fences Gates are defence blocks that can keep out entities. They connect to [Chain Fences](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Chain-Fence) and [Electric Chain Fences](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Electric-Chain-Fence).
+
+# General
+Chain Fence Gates are defence blocks that can keep out entities. They connect to Chain Fences and Electric Chain Fences.
+
+### Obtaining
+You can craft Chain Fence Gates at the crafting table using four Aluminum Plates and two Aluminum Wires.
 
 ### Climbing
 When the gate is closed you can climb the fence gate.
 
 ### Pathfinding
-When the gate is closed entities see this block as a "Fence" and they will generally not try to pathfind over the block. When the gate is open entities will treat the block as "Open" for pathfinding.
+When the gate is closed entities see this block as a fence and they will generally not try to pathfind over the block. When the gate is open entities will treat the block as open for pathfinding.
 
-## Recipes
-### Crafting Recipe
+# Recipes
+## Crafting Recipe
 | Crafting Table | Column 1 | Column 2 | Column 3 | 
 | --- | --- | --- | --- | 
 | Row 1 |   |   |   |
@@ -22,26 +27,31 @@ When the gate is closed entities see this block as a "Fence" and they will gener
 
 | ID | Name | Tag |
 | --- | --- | --- |
-| A | [Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate) | forge:plates/aluminum |
-| B | [Metal Wire](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Wire) | cctvcraft:recipe/metal_wire |
-
+| A | [Aluminum Plate](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Aluminum-Plate) | forge:plates/aluminum |
+| B | [Aluminum Wire](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Aluminum-Wire) | forge:wires/aluminum |
 
 ### Recipe Group
-| Information | Value |
-| --- | --- |
-| Namespace | cctvcraft |
-| Recipe Group | chain_fences_gates |
+- Namespace: cctvcraft
+- Recipe Group: chain_fence_gates
+- Recipe Category: MISC
 
-## Minecraft Tags
-| Type | Tag | Use |
-| --- | --- | --- |
-| Block/item | cctvcraft:chain_fence_gate | Recipes and some mechanics |
+### Recipe Unlocks
+The recipe will unlock when the player has done the following:
+1. Craft CCTVCraft Aluminum Wire.
 
-## Forge NBT
-| Variable Type | Type | Name | Use |
-| --- | --- | --- | --- |
+# Minecraft Tags
+- ``cctvcraft:chain_fence_gate``
+  - Tag Type: Item & Block
+  - Uses: Used in some CCTVCraft recipes.
 
 # Changes
+- 4.8.0
+  - The block no longer requires ticking.
+  - The block is no longer a tile entity.
+  - Changed tags for the crafting recipe.
+  - Changed the recipe group name.
+  - Readded the block textures changes.
+  - Fixed issue with the double gate rotating to the side when clicked on its side face.
 - 4.6.0
   - Updated the crafting recipe
   - Updated the block and item textures
