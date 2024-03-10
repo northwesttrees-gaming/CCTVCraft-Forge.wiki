@@ -50,6 +50,7 @@ The recipe will unlock when the player has done the following:
 - [Aluminum Wire](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Aluminum-Wire)
 - [Barbed Wire](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Barbed-Wire)
 - [Chain Fence](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Chain-Fence)
+- [Chain Fence Gate](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Chain-Fence-Gate)
 - [Electric Chain Fence](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Electric-Chain-Fence)
 
 # Changes
