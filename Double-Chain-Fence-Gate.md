@@ -1,19 +1,25 @@
-# Overview
-| ![Double Chain Fence Gate](https://github.com/northwesttrees-gaming/CCTV-Craft/blob/main/Wiki/Images/wiki_double_chain_fence_gate.png) |
+> [!NOTE]
+> This page is currently updated to CCTVCraft 4.8.0 and above.
+
+# GUI Texture
+| ![Double Chain Fence Gate](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/blob/main/Wiki/Images/wiki_double_chain_fence_gate.png) |
 | --- |
-  
-** _Please take a look below for known changes to this item and older pages._**  
-  
-Double Chain Fences Gates are defence blocks that can keep out entities. They connect to [Chain Fences](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Chain-Fence) and [Electric Chain Fences](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Electric-Chain-Fence). These are actually two blocks that open and close at the same time.
+
+# General
+Double Chain Fences Gates are defence blocks that can keep out entities. They connect to Chain Fences and Electric Chain Fences. 
+These are two blocks that open and close at the same time.
+
+### Obtaining
+It is possible to obtain Double Chain Fence Gates through crafting at the crafting table using six aluminum plates and three aluminum wires.
 
 ### Climbing
 When the gate is closed you can climb the fence gate.
 
 ### Pathfinding
-When the gate is closed entities see this block as a "Fence" and they will generally not try to pathfind over the block. When the gate is open entities will treat the block as "Open" for pathfinding.
+When the gate is closed entities see this block as a chain fence and they will generally not try to pathfind over the block. When the gate is open entities will treat the block as open for pathfinding.
 
-## Recipes
-### Crafting Recipe
+# Recipes
+## Crafting Recipe
 | Crafting Table | Column 1 | Column 2 | Column 3 | 
 | --- | --- | --- | --- | 
 | Row 1 | A | B | A |
@@ -22,30 +28,37 @@ When the gate is closed entities see this block as a "Fence" and they will gener
 
 | ID | Name | Tag |
 | --- | --- | --- |
-| A | [Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate) | forge:plates/aluminum |
-| B | [Metal Wire](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Wire) | cctvcraft:recipe/metal_wire |
-
+| A | Aluminum Plate | forge:plates/aluminum |
+| B | Aluminum Wire | forge:wires/aluminum |
 
 ### Recipe Group
-| Information | Value |
-| --- | --- |
-| Namespace | cctvcraft |
-| Recipe Group | chain_fences_gates |
+- Namespace: cctvcraft
+- Recipe Group: chain_fence_gates
+- Recipe Category: MISC
 
-## Minecraft Tags
-| Type | Tag | Use |
-| --- | --- | --- |
-| Block/item | cctvcraft:double_chain_fence_gate | Recipes and some mechanics |
-| Block | cctvcraft:double_chain_fence_gate/bottom | Mainly mechanics |
-| Block | cctvcraft:double_chain_fence_gate/top | Mainly mechanics |
+### Recipe Unlocks
+The recipe will unlock when the player has done the following:
+1. Craft CCTVCraft Aluminum Wire.
 
-## Forge NBT
-| Variable Type | Type | Name | Use |
-| --- | --- | --- | --- |
-| Logic | Block | isPlaced | Helps with the placement of the block. |
-| Logic | Block | beingUsed | This is toggled before and after the blocks are replaced |
+# Minecraft Tags
+- ``cctvcraft:chain_fence_gate``
+  - Tag Type: Item & Block
+  - Uses: Used in some CCTVCraft recipes.
+
+# Related Pages
+- [Aluminum Plate](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Aluminum-Plate)
+- [Aluminum Wire](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Aluminum-Wire)
+- [Barbed Wire](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Barbed-Wire)
+- [Chain Fence](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Chain-Fence)
+- [Electric Chain Fence](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Electric-Chain-Fence)
 
 # Changes
+- 4.8.0
+  - Changed tags for the crafting recipe.
+  - Changed the recipe group name.
+  - Readded the block textures changes.
+  - Fixed issue with the double gate rotating to the side when clicked on its side face.
+  - Fixed placement issue with the double gate.
 - 4.6.0
   - Added isPlaced Forge NBT variable
   - Added beingUsed| Forge NBT variable
