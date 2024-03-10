@@ -1,3 +1,10 @@
+| 💻 Devices | 🧱 Building | 💎 Minerals |
+| --- | --- | --- |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
 # 🧪 Advanced
 - [Jammer](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Jammers)
 
@@ -5,7 +12,7 @@
 - Alarm System
 - [Sound Block](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Sound-Block) 
 
-# 🧱 Building
+# 
 - [Barbed Wire](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Barbed-Wire)
 - [Chain Fence](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Chain-Fence)
 - [Chain Fence Gate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Chain-Fence-Gate)
@@ -18,14 +25,14 @@
   - [Ceiling Camera](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Ceiling-Camera)
   - [Small Camera](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Small-Camera)
 
-# 💻 Computers
+# 
 - [Monitor](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Monitors)
 
 # ⚡ Forge Energy
 - [Drone Charger](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Drone-Charger)
 - [Solar Panel](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Solar-Panel)
 
-# 💎 Minerals
+# 
 - [Aluminum Ore](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Aluminum-Ore)
 
 # 🚗 RC Tech
