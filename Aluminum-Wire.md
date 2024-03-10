@@ -9,7 +9,7 @@
 Aluminum Wire is a crafting resource used in some recipes in CCTV Craft.
 
 ### Obtaining
-You can craft Cluminum Wire on the crafting table using two wooden boards and an aluminum plate.
+You can craft Aluminum Wire on the crafting table using two wooden boards and an aluminum plate.
 
 # Recipe
 ## Crafting recipe
