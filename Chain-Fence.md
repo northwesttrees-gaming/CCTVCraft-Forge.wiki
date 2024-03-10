@@ -5,6 +5,9 @@
 | ![Chain Fence](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/blob/main/Wiki/Images/wiki_chain_fence.png) |
 | --- |
 
+### Obtaining
+You can obtain this block by crafting them using Aluminum Wire.
+
 # General
 Chain Fences provide some interesting mechanics for a new fence type.
 
