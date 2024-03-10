@@ -1,4 +1,4 @@
-# Cameras
+# 📹 Cameras
 | Key | Use |
 | --- | --- |
 | W | Zoom In |
@@ -8,7 +8,7 @@
 | X | Exit Camera View |
 | M | Camera Mode (Normal/Night-Vision) |
 
-# Drone Blocks
+# 🚁 Drone Blocks
 | Key | Use |
 | --- | --- |
 | W | Move Forward |
