@@ -82,6 +82,7 @@ As of 4.8.0, this item can unlock recipes using scoreboards and objectives.
 - [Aluminum Nugget](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Aluminum-Nugget)
 - [Aluminum Ore](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Aluminum-Ore)
 - [Raw Aluminum](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Raw-Aluminum)
+- [Aluminum Plate](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Aluminum-Plate)
 
 # Changes
 - 4.8.0
