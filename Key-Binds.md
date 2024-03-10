@@ -31,7 +31,7 @@
 # Changes
 - 4.3.0
   - Added Drone block controls
-- [4.0.0](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Key-Binds/54817d68499457ac6df423da2534e7e57fa55fc6)
+- 4.0.0
   - Added Camera Controls
-- [3.0.0](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Key-Binds/c25868579f468b658067ed32c9021cb20e7b97f8)
+- 3.0.0
   - Added Camera Controls
