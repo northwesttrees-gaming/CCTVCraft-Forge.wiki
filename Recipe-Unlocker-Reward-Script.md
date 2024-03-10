@@ -34,3 +34,6 @@ execute as @a if score @s cctvcraftRecipe08 matches 1.. run recipe give @s cctvc
 # | Unlocked when the player crafts "cctvcraft:display"
 # | Unlocked when the player crafts "cctvcraft:lens"
 ```
+# Changes
+- 4.8.0
+  - Added the function.
