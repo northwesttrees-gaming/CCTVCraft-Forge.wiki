@@ -9,7 +9,7 @@
 Aluminum Nugets are used to make Aluminum Ingots.
   
 ### Obtaining
-You can obtain Aluminum Nuggets through smelting and crafting.
+You can obtain Aluminum Nuggets through smelting using the furnace, blasting using the blast furnace or crafting using the crafting table..
 
 # Recipes
 ## Smelting Recipe
