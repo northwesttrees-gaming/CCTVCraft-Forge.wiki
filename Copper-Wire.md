@@ -9,7 +9,7 @@
 Copper Wire is a crafting resource in CCTVCraft that is used in some CCTVCraft crafting recipes.
 
 ### Obtaining
-Copper Wire is crafted from two Copper Plates on the crafting table.
+You can craft Copper Wire using two Wooden Boards and one Copper Plate at the crafting table.
 
 # Recipe
 ## Crafting Recipe
