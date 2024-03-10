@@ -39,23 +39,20 @@ The recipe will unlock when the player has done the following:
   - Uses: Used in recipes mainly.
 
 # Scoreboard
-As of 4.8.0, this item recipe is unlocked using scoreboards and objectives.  
-Before 4.8.0 recipes were unlocked using procedures.
-
-### Used Objectives
-Completing these objectives will unlock this item's recipe.
-| Name | Type | Score | Use |
-| --- | --- | --- | --- |
-| cctvcraftRecipe02 | Crafting | 1 or higher | cctvcraft:aluminum_ingot |
+As of 4.8.0, this item can unlock recipes using scoreboards and objectives.
 
 ### Objectives
-Completing these objectives for this item will unlock the following recipes.
-| Name | Type | Score | Use |
+| Objective Name | Objective Type | Score | Recipe Unlocked |
 | --- | --- | --- | --- |
-| cctvcraftRecipe03 | Crafting | 1 or higher | cctvcraft:hand_saw |
+| cctvcraftRecipe03 | Craft Aluminum Plate | 1 or higher | cctvcraft:display_crafting |
+| cctvcraftRecipe03 | Craft Aluminum Plate | 1 or higher | cctvcraft:hand_saw_crafting |
+| cctvcraftRecipe03 | Craft Aluminum Plate | 1 or higher | cctvcraft:lens_crafting |
 
 # Related Pages
 - [Aluminum Ingots](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Aluminum-Ingot)
+- [Display](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Display)
+- [Hand Saw](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Hand-Saw)
+- [Lens](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Lens)
 
 # Changes
 - 4.8.0
