@@ -2,7 +2,7 @@
 | --- | --- | --- |
 | [Aluminum Plate](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Aluminum-Plate) | [Aluminum Ingot](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Aluminum-Ingot) | [Aluminum Wire](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Aluminum-Wire) |
 | [Antenna](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Antenna) | [Aluminum Nugget](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Aluminum-Nugget) | [Copper Wire](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Copper-Wire) |
-| Copper Plate | [Raw Aluminum](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Raw-Aluminum) | |
+| [Copper Plate](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Copper-Plate) | [Raw Aluminum](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Raw-Aluminum) | |
 | [Display](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Display) | | |
 | [Drone Blade](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Drone-Blade) | | |
 | [Lens](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Lens) | | |
