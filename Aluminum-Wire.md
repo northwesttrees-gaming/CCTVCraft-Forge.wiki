@@ -1,10 +1,15 @@
-# Overview
+> [!NOTE]
+> This page is currently updated to CCTVCraft 4.8.0 and above.
+
+# GUI Texture
 | ![Aluminum Wire](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/blob/main/Wiki/Images/wiki_metal_wire.png) |
 | --- |
 
-### About the item
-Aluminum Wire is a crafting resource used in some recipes in CCTV Craft.  
-You can make Aluminum Wire using an Aluminum Plate and two Wooden Boards.
+# General
+Aluminum Wire is a crafting resource used in some recipes in CCTV Craft.
+
+### Obtaining
+You can craft Cluminum Wire on the crafting table using two wooden boards and an aluminum plate.
 
 # Recipe
 ## Crafting recipe
