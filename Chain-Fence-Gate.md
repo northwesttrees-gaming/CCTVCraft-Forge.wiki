@@ -27,8 +27,8 @@ When the gate is closed entities see this block as a fence and they will general
 
 | ID | Name | Tag |
 | --- | --- | --- |
-| A | [Aluminum Plate](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Aluminum-Plate) | forge:plates/aluminum |
-| B | [Aluminum Wire](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Aluminum-Wire) | forge:wires/aluminum |
+| A | Aluminum Plate | forge:plates/aluminum |
+| B | Aluminum Wire | forge:wires/aluminum |
 
 ### Recipe Group
 - Namespace: cctvcraft
@@ -43,6 +43,14 @@ The recipe will unlock when the player has done the following:
 - ``cctvcraft:chain_fence_gate``
   - Tag Type: Item & Block
   - Uses: Used in some CCTVCraft recipes.
+
+# Related Pages
+- [Aluminum Plate](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Aluminum-Plate)
+- [Aluminum Wire](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Aluminum-Wire)
+- [Barbed Wire](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Barbed-Wire)
+- [Chain Fence](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Chain-Fence)
+- [Double Chain Fence Gate](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Double-Chain-Fence-Gate)
+- [Electric Chain Fence](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Electric-Chain-Fence)
 
 # Changes
 - 4.8.0
