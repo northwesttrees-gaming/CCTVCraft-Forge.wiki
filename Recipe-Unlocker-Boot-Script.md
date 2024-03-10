@@ -24,3 +24,7 @@ scoreboard objectives add cctvcraftRecipe01 minecraft.mined:cctvcraft.aluminum_o
 # | Sets up recipe triggers for when a ITEM IS PICKED UP | minecraft.picked_up:namespace.registry
 # | Sets up recipe triggers for when a ITEM IS USED | minecraft.used:namespace.registry
 ```
+
+# Changes
+- 4.8.0
+  - Added the function.
