@@ -38,6 +38,15 @@ The recipe will unlock when the player has done the following:
   - Tag Type: Item
   - Uses: Used in recipes mainly.
 
+# Scoreboard
+As of 4.8.0, this item can unlock recipes using scoreboards and objectives.
+
+### Objectives
+| Objective Name | Objective Type | Score | Recipe Unlocked |
+| --- | --- | --- | --- |
+| cctvcraftRecipe08 | Craft Copper Wire | 1 or higher | cctvcraft:electric_chain_fence_crafting |
+| cctvcraftRecipe08 | Craft Copper Wire | 1 or higher | cctvcraft:name_usb_crafting |
+
 # Related Pages
 - [Copper Plate](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Copper-Plate)
 - [Electric Chain Fence](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Electric-Chain-Fence)
