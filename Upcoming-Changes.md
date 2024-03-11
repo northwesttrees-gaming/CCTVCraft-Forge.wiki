@@ -8,6 +8,8 @@ You can give feedback on the discussions under [feedback](https://github.com/nor
 # BETA
 ## 4.8.0 | Forge 1.19.4
 - Had to roll back workspace to 4.5.0.
+- Added Aluminum Helmet, Chestplate, Leggings, and Boots.
+- Added Aluminum Axe, Fishing Rod, Hoe, Pickaxe, Shovel, and Sword.
 - Added CCTVCraft command to help relieve some of the TPS lag.
 - Added config file for ore distribution so mod packs have better control over ore generation.
 - Added items for Aluminum Nuggets, Aluminum Plates, Aluminum Wire and Copper Plates.
