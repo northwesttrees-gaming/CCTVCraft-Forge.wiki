@@ -1,3 +1,4 @@
+- ### 👑 [Armor](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Armor)
 - ### 🧱 [Blocks](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Blocks)
 - ### ⛓ [Functions](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Functions)
 - ### 🧵 [Items](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Items)
