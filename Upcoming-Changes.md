@@ -7,6 +7,7 @@ You can give feedback on the discussions under [feedback](https://github.com/nor
 
 # BETA
 ## 4.8.0 | Forge 1.19.4
+### CHANGES DONE
 - Had to roll back workspace to 4.5.0.
 - Added Aluminum Helmet, Chestplate, Leggings, and Boots.
 - Added Aluminum Axe, Fishing Rod, Hoe, Pickaxe, Shovel, and Sword.
