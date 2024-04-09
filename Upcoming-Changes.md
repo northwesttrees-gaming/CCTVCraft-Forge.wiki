@@ -28,13 +28,13 @@ You can give feedback on the discussions under [feedback](https://github.com/nor
 - Fixed issue with drone move action for left and right replacing blocks in some cases.
 - Fixed issue with drone overlay being under the CCTV line overlay.
 - Fixed issue with drone overlay of HUD not being in the top left corner, it should now snap to the top left corner.
+- Fixed issue with drones not returning home after using the drone controller home command.
 
 ### WORK IN PROGRESS
 - Testing drones and resolving issues.
 - All ammo will need to be tested for the drone blocks.
 - All actions need to be tested for the drone block.
 - The drone block backward move action seems to be messing up the controls for the drone, a fix will be needed.
-- The Drone Controller Home command does not seem to work for some reason, a fix will be needed.
 
 ## 4.9.0 | Forge 1.20.1
 > To be done still
