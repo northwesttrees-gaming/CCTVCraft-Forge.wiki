@@ -26,7 +26,7 @@ You can give feedback on the discussions under [feedback](https://github.com/nor
 - Fixed issue with double gate breaking.
 - Fixed issue with double gate rotating when clicked on the side.
 - Fixed issue with drone move action for left and right replacing blocks in some cases.
-- Fixed issue with drone not being affected by jammer blocks. The drone signal will now be jammed when near a jammer that is on.
+- Fixed issue with drone not being affected by jammer blocks.
 - Fixed issue with drone overlay being under the CCTV line overlay.
 - Fixed issue with drone overlay of HUD not being in the top left corner, it should now snap to the top left corner.
 - Fixed issue with drone view not being at the home position when the drone returns home.
