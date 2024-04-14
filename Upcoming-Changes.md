@@ -22,15 +22,16 @@ You can give feedback on the discussions under [feedback](https://github.com/nor
 - Removed item for Metal Plate and Metal Wire.
 - Removed the unused particles.
 - Removed the unused blood overlay.
-- Fixed issue with double gate rotating when clicked on the side.
 - Fixed issue with double gate breaking.
-- Fixed issue with movement for drones.
+- Fixed issue with double gate rotating when clicked on the side.
 - Fixed issue with drone move action for left and right replacing blocks in some cases.
 - Fixed issue with drone overlay being under the CCTV line overlay.
 - Fixed issue with drone overlay of HUD not being in the top left corner, it should now snap to the top left corner.
 - Fixed issue with drone view not being at the home position when the drone returns home.
 - Fixed issue with drones not returning home after using the drone controller home command.
 - Fixed issue with drones moving themselves when going backwards and using the move action.
+- Fixed issue with movement for drones.
+- Fixed issue with piercing bombs not working like they should have.
 
 ### WORK IN PROGRESS
 - Testing drones and resolving issues.
