@@ -31,7 +31,7 @@ You can give feedback on the discussions under [feedback](https://github.com/nor
 - Fixed issue with drones not returning home after using the drone controller home command.
 - Fixed issue with drones moving themselves when going backwards and using the move action.
 - Fixed issue with movement for drones.
-- Fixed issue with piercing bombs not working like they should have.
+- Fixed issues with piercing, flame, water, and lava bombs not working as they should have.
 
 ### WORK IN PROGRESS
 - Testing drones and resolving issues.
