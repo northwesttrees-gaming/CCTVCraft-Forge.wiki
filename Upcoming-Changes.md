@@ -5,7 +5,7 @@ For a complete list of past update changes read this [Wiki Page](https://github.
 This changelog is not set in stone, things may change, and more changes will likely be added as development progresses.  
 You can give feedback on the discussions under [feedback](https://github.com/northwesttrees-gaming/CCTV-Craft/discussions/categories/feedback) if you think something might be better.
 
-# BETA
+# RELEASE
 ## 4.8.0 | Forge 1.19.4
 ### CHANGES DONE
 - Had to roll back workspace to 4.5.0.
@@ -26,6 +26,7 @@ You can give feedback on the discussions under [feedback](https://github.com/nor
 - Fixed issue with double gate breaking.
 - Fixed issue with double gate rotating when clicked on the side.
 - Fixed issue with drone move action for left and right replacing blocks in some cases.
+- Fixed issue with drone not being affected by jammer blocks. The drone signal will now be jammed when near a jammer that is on.
 - Fixed issue with drone overlay being under the CCTV line overlay.
 - Fixed issue with drone overlay of HUD not being in the top left corner, it should now snap to the top left corner.
 - Fixed issue with drone view not being at the home position when the drone returns home.
