@@ -22,6 +22,7 @@ You can give feedback on the discussions under [feedback](https://github.com/nor
 - Removed item for Metal Plate and Metal Wire.
 - Removed the unused particles.
 - Removed the unused blood overlay.
+- Optimized the drone flashlight script.
 - Fixed issue with double gate breaking.
 - Fixed issue with double gate rotating when clicked on the side.
 - Fixed issue with drone move action for left and right replacing blocks in some cases.
