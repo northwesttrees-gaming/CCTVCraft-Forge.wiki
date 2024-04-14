@@ -14,6 +14,7 @@ You can give feedback on the discussions under [feedback](https://github.com/nor
 - Added CCTVCraft command to help relieve some of the TPS lag.
 - Added config file for ore distribution so mod packs have better control over ore generation.
 - Added items for Aluminum Nuggets, Aluminum Plates, Aluminum Wire and Copper Plates.
+- Added jammer support for drone blocks.
 - Readded lens item to fix spelling error from 'lense' to 'lens'.
 - Readded some blocks and items from 4.7.0.
 - Reworked Aluminum Ore generation.
@@ -35,10 +36,16 @@ You can give feedback on the discussions under [feedback](https://github.com/nor
 - Fixed issue with movement for drones.
 - Fixed issues with piercing, flame, water, and lava bombs not working as they should have.
 
+### Tasks Done
+- Tested all drone ammo.
+- Tested all drone modes 'night vision and flashlights'.
+- Tested all drone controller commands with a drone.
+
 ### WORK IN PROGRESS
 - Testing drones and resolving issues.
-- All drone ammo needs to be tested.
+- Retest drone movement controls.
 - All drone actions need to be tested.
+- Added action for rotating blocks.
 
 ## 4.9.0 | Forge 1.20.1
 > To be done still
