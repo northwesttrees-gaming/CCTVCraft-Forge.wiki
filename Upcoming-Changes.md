@@ -28,6 +28,7 @@ You can give feedback on the discussions under [feedback](https://github.com/nor
 - Fixed issue with drone move action for left and right replacing blocks in some cases.
 - Fixed issue with drone overlay being under the CCTV line overlay.
 - Fixed issue with drone overlay of HUD not being in the top left corner, it should now snap to the top left corner.
+- Fixed issue with drone view not being at the home position when the drone returns home.
 - Fixed issue with drones not returning home after using the drone controller home command.
 - Fixed issue with drones moving themselves when going backwards and using the move action.
 
