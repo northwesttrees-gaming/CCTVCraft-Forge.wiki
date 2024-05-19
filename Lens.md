@@ -13,7 +13,7 @@ The Lens can be obtained by crafting only.
 In CCTVCraft the item is used to make Camera Blocks which can be viewed by the player using a Monitor Block.
 
 # Recipes
-### Crafting Recipe
+## Crafting Recipe
 | Crafting table | Column 1 | Column 2 | Column 3 | 
 | --- | --- | --- | --- | 
 | Row 1 | A | B | A |
@@ -25,10 +25,12 @@ In CCTVCraft the item is used to make Camera Blocks which can be viewed by the p
 | A | Aluminum Plate | forge:plates/aluminum |
 | B | Glass | forge:glass/colorless |
 
-### Recipe Group
-- Namespace: cctvcraft
-- Recipe Group: lens
-- Recipe Category: MISC
+### Recipe Information
+- **Recipe namespace:** cctvcraft
+- **Recipe registry name:** lens_crafting
+- **Recipe group name:** lens
+- **Recipe book category:** MISC
+- **Is shapeless:** false
 
 ### Recipe Unlocks
 The recipe will unlock when the player has done the following:
@@ -37,9 +39,9 @@ The recipe will unlock when the player has done the following:
 
 # Minecraft Tags
 This item can be found in the following Minecraft tags.
-### Item Tags
-- cctvcraft:resources/lens
-  - Used in cctvcraft recipes.
+| Type | Tag | Use |
+| --- | --- | --- |
+| Item | cctvcraft:resources/lens | Used in cctvcraft recipes. |
 
 # Scoreboard
 As of 4.8.0, this item recipe is unlocked using scoreboards and objectives.  
@@ -49,21 +51,23 @@ Before 4.8.0 recipes were unlocked using procedures.
 
 ### Used Objectives
 These objectives are used in the unlocking of the item's recipe.
-| Name | Type | Score | Use |
-| --- | --- | --- | --- |
-| cctvcraftRecipe03 | Crafting | 1 or higher | cctvcraft:aluminum_plate |
-| cctvcraftRecipe06 | Crafting | 1 or higher | minecraft:glass | 
+| Name | Type | Score | Source | For |
+| --- | --- | --- | --- | --- |
+| cctvcraftRecipe03 | Crafting | 1 or higher | cctvcraft:aluminum_plate | cctvcraft:lens |
+| cctvcraftRecipe06 | Crafting | 1 or higher | minecraft:glass | cctvcraft:lens |
 
 ### Objectives
 These objectives are used to unlock other item's recipes.
-| Name | Type | Score | Use |
-| --- | --- | --- | --- |
-| | | | |
+| Name | Type | Score | Source | For |
+| --- | --- | --- | --- | --- |
+| cctvcraftRecipe10 | Crafting | 1 or higher | cctvcraft:lens | cctvcraft:camera_block |
+| cctvcraftRecipe10 | Crafting | 1 or higher | cctvcraft:lens | cctvcraft:ceiling_camera |
+| cctvcraftRecipe10 | Crafting | 1 or higher | cctvcraft:lens | cctvcraft:small_camera |
 
 # Related Pages
-1. [Aluminum Plate](https://github.com/northwesttrees-gaming/CCTV-Craft-Forge/wiki/Aluminum-Plate) 
-2. [Cameras](https://github.com/northwesttrees-gaming/CCTV-Craft-Forge/wiki/Cameras)
-3. [Monitors](https://github.com/northwesttrees-gaming/CCTV-Craft-Forge/wiki/Monitor) 
+1. [Aluminum Plate](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Aluminum-Plate)
+2. [Cameras](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Cameras)
+3. [Monitors](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Monitor)
 
 # External Links
 1. [Minecraft Wiki - Glass](https://minecraft.wiki/w/Glass)
