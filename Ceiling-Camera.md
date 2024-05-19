@@ -28,6 +28,18 @@ All camera blocks are affected by signal disruption from Jammer blocks. When the
 ## Remotes
 You can use a Remote to toggle the camera on and off remotely.
 
+# Properties
+- Tool: Pickaxe
+- Harvest level: IRON or better
+- Drops: Itself
+- Hardness: 5
+- Resistance: 15
+- Map colour: White, (Quartz)
+- Piston: Block
+- Pathfinding: Blocked
+- Ticks: true, (1)
+- Tile entity: true
+
 # Recipes
 ## Crafting recipe
 | Crafting Table | Column 1 | Column 2 | Column 3 | 
