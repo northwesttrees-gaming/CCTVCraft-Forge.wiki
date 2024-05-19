@@ -24,6 +24,7 @@ You can give feedback on the discussions under [feedback](https://github.com/nor
 - Removed the unused particles.
 - Removed the unused blood overlay.
 - Optimized the drone flashlight script.
+- Fixed an issue with the double gate not breaking the opposite block.
 - Fixed issue with double gate breaking.
 - Fixed issue with double gate rotating when clicked on the side.
 - Fixed issue with drone move action for left and right replacing blocks in some cases.
