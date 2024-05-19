@@ -3,7 +3,7 @@
 > This is a sub-page of the wiki page for [cameras](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Cameras).
 
 # GUI Texture
-| ![Camera Block](https://github.com/northwesttrees-gaming/CCTV-Craft/blob/main/Wiki/Images/wiki_camera_block.png) |
+| ![Camera Block](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/blob/main/Wiki/Images/wiki_camera_block.png) |
 | --- |
 
 # General
