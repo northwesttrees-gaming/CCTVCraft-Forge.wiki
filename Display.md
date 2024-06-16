@@ -21,7 +21,7 @@ Displays might be used in other features later down the road but at the moment t
 | ID | Name | Tag |
 | --- | --- | --- |
 | A | Aluminum Plate | forge:plates/aluminum |
-| B | Glass | cctvcraft:recipe/glass |
+| B | Glass | forge:glass/colorless |
 
 ### Recipe Group
 - Namespace: cctvcraft
