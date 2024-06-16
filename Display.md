@@ -2,7 +2,7 @@
 > This page is currently updated to CCTVCraft 4.8.0 and above.
 
 # GUI Texture
-| ![Display](https://github.com/northwesttrees-gaming/CCTV-Craft/blob/main/Wiki/Images/wiki_display.png) |
+| ![Display](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/blob/main/Wiki/Images/wiki_display.png) |
 | --- |
 
 # General
@@ -48,8 +48,8 @@ As of 4.8.0, this item can unlock recipes using scoreboards and objectives.
 | cctvcraftRecipe09 | Display | 1 or higher | cctvcraft:monitor_crafting |
 
 # Related Pages
-- [Aluminum Plate](https://github.com/northwesttrees-gaming/CCTVCraft/wiki/Aluminum-Plate)
-- [Monitor](https://github.com/northwesttrees-gaming/CCTVCraft/wiki/Monitors)
+- [Aluminum Plate](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Aluminum-Plate)
+- [Monitor](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Monitors)
 
 # External Sites
 - [Minecraft Wiki: Glass](https://minecraft.wiki/w/Glass)
