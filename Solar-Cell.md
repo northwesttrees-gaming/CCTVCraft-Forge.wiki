@@ -35,7 +35,7 @@ The recipe will unlock when the player has done the following:
 
 # Minecraft Tags
 - ``cctvcraft:resources/solar_cell``
-  - Tag Type: Item
+  - Tag type: Item
   - Uses: Used in recipes mainly.
 
 # Scoreboard
