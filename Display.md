@@ -60,5 +60,5 @@ As of 4.8.0, this item can unlock recipes using scoreboards and objectives.
 - 4.6.0
   - Updated the texture.
   - Updated the recipe.
-- [4.5.0](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Display/296668792fa8a2e58636b137adf7787ceb4091b2)
+- 4.5.0
   - Unknown
