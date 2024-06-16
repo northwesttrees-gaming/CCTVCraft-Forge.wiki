@@ -6,9 +6,10 @@
 | --- |
 
 # General
-Displays are a unique crafting resource that is used in the Monitor crafting recipe.   
-  
-Displays might be used in other features later down the road but at the moment this is the only use for them.
+Displays are a unique crafting resource that is used in the Monitor crafting recipe.
+
+### Obtaining
+Displays are crafted with eight aluminum plates and one glass block at the Crafting Table.
 
 # Recipe
 ## Crafting recipe
