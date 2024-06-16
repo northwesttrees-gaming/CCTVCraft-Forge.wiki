@@ -1,12 +1,15 @@
-# Overview
+> [!NOTE]
+> This page is currently updated to CCTVCraft 4.8.0 and above.
+
+# GUI Texture
 | ![Solar Cell](https://github.com/northwesttrees-gaming/CCTV-Craft/blob/main/Wiki/Images/wiki_solar_cell.png) |
 | --- |
-  
-### Page versions
-> ***Older versions of this page can be viewed [here](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Solar-Cell/_history).***
-  
-### About the item
-The Solar Cell is a recipe resource item that is used in the crafting of the [Solar Panel](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Solar-Panel) block which is used for charging the [Drone Charger](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Drone-Charger) block.
+
+# General
+The Solar Cell is a recipe resource item that is used in the crafting of the Solar Panel block which is used for charging the Drone Charger block.
+
+### Obtaining
+Solar Cells are crafted with three glass blocks and three aluminum plates at the Crafting Table. When crafted you will obtain one Solar Cell.
 
 # Recipe
 ## Crafting recipe
@@ -18,19 +21,38 @@ The Solar Cell is a recipe resource item that is used in the crafting of the [So
 
 | ID | Name | Tag |
 | --- | --- | --- |
-| A | [Glass](https://minecraft.fandom.com/wiki/Glass) | cctvcraft:recipe/glass |
-| B | [Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate) | forge:plates/aluminum |
+| A | Glass | forge:glass/colorless |
+| B | Aluminum Plate | forge:plates/aluminum |
 
-### Recipe group
-| Information | Value |
-| --- | --- |
-| Namespace | cctvcraft |
-| Recipe group | solar_cell |
+### Recipe Group
+- Namespace: cctvcraft
+- Recipe Group: solar_cell
+- Recipe Category: MISC
 
-# Minecraft tags
-| Type | Tag | Use |
-| --- | --- | --- |
-| Item | cctvcraft:recipe/solar_cell | Used in recipes |
+### Recipe Unlocks
+The recipe will unlock when the player has done the following:
+1. Craft CCTVCraft Aluminum Plates.
+
+# Minecraft Tags
+- ``cctvcraft:resources/solar_cell``
+  - Tag Type: Item
+  - Uses: Used in recipes mainly.
+
+# Scoreboard
+As of 4.8.0, this item can unlock recipes using scoreboards and objectives.
+
+### Objectives
+| Objective Name | Objective Type | Score | Recipe Unlocked |
+| --- | --- | --- | --- |
+| cctvcraftRecipe11 | Craft Solar Cell | 1 or higher | cctvcraft:solar_panel_crafting |
+
+# Related Pages
+- [Aluminum Plate](https://github.com/northwesttrees-gaming/CCTVCraft/wiki/Metal-Plate)
+- [Drone Charger](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Drone-Charger)
+- [Solar Panel](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Solar-Panel)
+
+# External Sites
+- [Minecraft Wiki: Glass](https://minecraft.wiki/w/Glass)
 
 # Changes
 - 4.8.0
@@ -38,5 +60,5 @@ The Solar Cell is a recipe resource item that is used in the crafting of the [So
   - Updated some of the crafting recipes to use new tags
 - 4.6.0
   - Updated the group tag.
-- [4.5.0](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Solar-Cell/ca39d94094723ca8131dd2f1a6bfef1c21423d38)
+- 4.5.0
   - Unknown
