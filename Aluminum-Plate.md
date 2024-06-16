@@ -50,12 +50,12 @@ Before 4.8.0 recipes were unlocked using procedures.
 | cctvcraftRecipe03 | Craft an Aluminum Plate | 1 or higher | cctvcraft:lens_crafting |
 
 # Related Pages
-- [Aluminum Ingots](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Aluminum-Ingot)
-- [Chain Fence Gate](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Chain-Fence-Gate)
-- [Display](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Display)
-- [Double Chain Fence Gate](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Double-Chain-Fence-Gate)
-- [Hand Saw](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Hand-Saw)
-- [Lens](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Lens)
+1. [Aluminum Ingots](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Aluminum-Ingot)
+2. [Chain Fence Gate](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Chain-Fence-Gate)
+3. [Display](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Display)
+4. [Double Chain Fence Gate](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Double-Chain-Fence-Gate)
+5. [Hand Saw](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Hand-Saw)
+6. [Lens](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Lens)
 
 # Changes
 - 4.8.0
