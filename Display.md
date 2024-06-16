@@ -1,12 +1,12 @@
-# Overview
+> [!NOTE]
+> This page is currently updated to CCTVCraft 4.8.0 and above.
+
+# GUI Texture
 | ![Display](https://github.com/northwesttrees-gaming/CCTV-Craft/blob/main/Wiki/Images/wiki_display.png) |
 | --- |
-  
-### Page versions
-> ***Older versions of this page can be viewed [here](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Display/_history).***
-  
-### About the item
-Displays are a unique crafting resource that is used in the [Monitor](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Monitors) crafting recipe.   
+
+# General
+Displays are a unique crafting resource that is used in the Monitor crafting recipe.   
   
 Displays might be used in other features later down the road but at the moment this is the only use for them.
 
@@ -20,19 +20,38 @@ Displays might be used in other features later down the road but at the moment t
 
 | ID | Name | Tag |
 | --- | --- | --- |
-| A | [Metal Plate](https://github.com/northwesttrees-gaming/CCTV-Craft/wiki/Metal-Plate) | forge:plates/aluminum |
-| B | [Glass](https://minecraft.fandom.com/wiki/Glass) | cctvcraft:recipe/glass |
+| A | Aluminum Plate | forge:plates/aluminum |
+| B | Glass | cctvcraft:recipe/glass |
 
-### Recipe group
-| Information | Value |
-| --- | --- |
-| Namespace | cctvcraft |
-| Recipe group | display |
+### Recipe Group
+- Namespace: cctvcraft
+- Recipe Registry: display_crafting
+- Recipe Group: display
+- Recipe Category: MISC
 
-# Minecraft tags
-| Type | Tag | Use |
-| --- | --- | --- |
-| Item | cctvcraft:recipe/display| Used in recipes |
+### Recipe Unlocks
+The recipe will unlock when the player has done the following:
+1. Craft CCTVCraft Aluminum Plates.
+
+# Minecraft Tags
+- ``cctvcraft:resources/display``
+  - Tag Type: Item
+  - Uses: Used in recipes mainly.
+
+# Scoreboard
+As of 4.8.0, this item can unlock recipes using scoreboards and objectives.
+
+### Objectives
+| Objective Name | Objective Type | Score | Recipe Unlocked |
+| --- | --- | --- | --- |
+| cctvcraftRecipe09 | Display | 1 or higher | cctvcraft:monitor_crafting |
+
+# Related Pages
+- [Aluminum Plate](https://github.com/northwesttrees-gaming/CCTVCraft/wiki/Aluminum-Plate)
+- [Monitor](https://github.com/northwesttrees-gaming/CCTVCraft/wiki/Monitors)
+
+# External Sites
+- [Minecraft Wiki: Glass](https://minecraft.fandom.com/wiki/Glass)
 
 # Changes
 - 4.8.0
