@@ -40,12 +40,13 @@ The recipe will unlock when the player has done the following:
   - Uses: Used in recipes mainly.
 
 # Scoreboard
-As of 4.8.0, this item can unlock recipes using scoreboards and objectives.
+As of 4.8.0, this item recipe is unlocked using scoreboards and objectives.  
+Before 4.8.0 recipes were unlocked using procedures.
 
 ### Objectives
-| Objective Name | Objective Type | Score | Recipe Unlocked |
+| Objective Name | Objective | Score | Recipe Unlocked |
 | --- | --- | --- | --- |
-| cctvcraftRecipe09 | Display | 1 or higher | cctvcraft:monitor_crafting |
+| cctvcraftRecipe09 | Craft a Display | 1 or higher | cctvcraft:monitor_crafting |
 
 # Related Pages
 - [Aluminum Plate](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Aluminum-Plate)
