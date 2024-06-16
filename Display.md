@@ -52,7 +52,7 @@ As of 4.8.0, this item can unlock recipes using scoreboards and objectives.
 - [Monitor](https://github.com/northwesttrees-gaming/CCTVCraft/wiki/Monitors)
 
 # External Sites
-- [Minecraft Wiki: Glass](https://minecraft.fandom.com/wiki/Glass)
+- [Minecraft Wiki: Glass](https://minecraft.wiki/w/Glass)
 
 # Changes
 - 4.8.0
