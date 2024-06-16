@@ -46,23 +46,13 @@ This item can be found in the following Minecraft tags.
 # Scoreboard
 As of 4.8.0, this item recipe is unlocked using scoreboards and objectives.  
 Before 4.8.0 recipes were unlocked using procedures.
-> [!IMPORTANT]
-> This still needs to be implemented.  
-
-### Used Objectives
-These objectives are used in the unlocking of the item's recipe.
-| Name | Type | Score | Source | For |
-| --- | --- | --- | --- | --- |
-| cctvcraftRecipe03 | Crafting | 1 or higher | cctvcraft:aluminum_plate | cctvcraft:lens |
-| cctvcraftRecipe06 | Crafting | 1 or higher | minecraft:glass | cctvcraft:lens |
 
 ### Objectives
-These objectives are used to unlock other item's recipes.
-| Name | Type | Score | Source | For |
-| --- | --- | --- | --- | --- |
-| cctvcraftRecipe10 | Crafting | 1 or higher | cctvcraft:lens | cctvcraft:camera_block |
-| cctvcraftRecipe10 | Crafting | 1 or higher | cctvcraft:lens | cctvcraft:ceiling_camera |
-| cctvcraftRecipe10 | Crafting | 1 or higher | cctvcraft:lens | cctvcraft:small_camera |
+| Objective Name | Objective | Score | Recipe Unlocked |
+| --- | --- | --- | --- |
+| cctvcraftRecipe10 | Craft a Lens | 1 or higher | cctvcraft:camera_block_crafting |
+| cctvcraftRecipe10 | Craft a Lens | 1 or higher | cctvcraft:ceiling_camera_crafting |
+| cctvcraftRecipe10 | Craft a Lens | 1 or higher | cctvcraft:small_camera_crafting |
 
 # Related Pages
 1. [Aluminum Plate](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Aluminum-Plate)
@@ -70,7 +60,7 @@ These objectives are used to unlock other item's recipes.
 3. [Monitors](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Monitor)
 
 # External Links
-1. [Minecraft Wiki - Glass](https://minecraft.wiki/w/Glass)
+1. [Minecraft Wiki: Glass](https://minecraft.wiki/w/Glass)
 
 # Changes
 - 4.8.0
