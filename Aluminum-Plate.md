@@ -35,7 +35,7 @@ The recipe will unlock when the player has done the following:
 
 # Minecraft Tags
 - ``forge:plates/aluminum``
-  - Tag Type: Item
+  - Tag type: Item
   - Uses: Used in recipes mainly.
 
 # Scoreboard
