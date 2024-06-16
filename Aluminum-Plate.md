@@ -39,14 +39,15 @@ The recipe will unlock when the player has done the following:
   - Uses: Used in recipes mainly.
 
 # Scoreboard
-As of 4.8.0, this item can unlock recipes using scoreboards and objectives.
+As of 4.8.0, this item recipe is unlocked using scoreboards and objectives.  
+Before 4.8.0 recipes were unlocked using procedures.
 
 ### Objectives
-| Objective Name | Objective Type | Score | Recipe Unlocked |
+| Objective Name | Objective | Score | Recipe Unlocked |
 | --- | --- | --- | --- |
-| cctvcraftRecipe03 | Craft Aluminum Plate | 1 or higher | cctvcraft:display_crafting |
-| cctvcraftRecipe03 | Craft Aluminum Plate | 1 or higher | cctvcraft:hand_saw_crafting |
-| cctvcraftRecipe03 | Craft Aluminum Plate | 1 or higher | cctvcraft:lens_crafting |
+| cctvcraftRecipe03 | Craft an Aluminum Plate | 1 or higher | cctvcraft:display_crafting |
+| cctvcraftRecipe03 | Craft an Aluminum Plate | 1 or higher | cctvcraft:hand_saw_crafting |
+| cctvcraftRecipe03 | Craft an Aluminum Plate | 1 or higher | cctvcraft:lens_crafting |
 
 # Related Pages
 - [Aluminum Ingots](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Aluminum-Ingot)
