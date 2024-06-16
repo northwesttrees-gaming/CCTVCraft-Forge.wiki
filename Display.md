@@ -49,11 +49,11 @@ Before 4.8.0 recipes were unlocked using procedures.
 | cctvcraftRecipe09 | Craft a Display | 1 or higher | cctvcraft:monitor_crafting |
 
 # Related Pages
-- [Aluminum Plate](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Aluminum-Plate)
-- [Monitor](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Monitors)
+1. [Aluminum Plate](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Aluminum-Plate)
+2. [Monitor](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Monitors)
 
 # External Sites
-- [Minecraft Wiki: Glass](https://minecraft.wiki/w/Glass)
+1. [Minecraft Wiki: Glass](https://minecraft.wiki/w/Glass)
 
 # Changes
 - 4.8.0
