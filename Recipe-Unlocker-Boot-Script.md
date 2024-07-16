@@ -27,4 +27,4 @@ scoreboard objectives add cctvcraftRecipe01 minecraft.mined:cctvcraft.aluminum_o
 
 # Changes
 - 4.8.0
-  - Added the function.
+  - Added Recipe Unlocker Boot Script
