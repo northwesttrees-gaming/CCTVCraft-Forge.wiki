@@ -9,6 +9,10 @@ This will hopefully decrease the demand on TPS for the mod.
 # | This sets the camera max distance every tick.
 execute in minecraft:overworld run cctvcraft script setCameraMaxDistance
 ```
+
+# Related Pages
+- [Scoreboards](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Scoreboards)
+
 # Changes
 - 4.8.0
   - Added Main Tick Function Script
