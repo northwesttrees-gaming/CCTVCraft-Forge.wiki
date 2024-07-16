@@ -11,4 +11,4 @@ execute in minecraft:overworld run cctvcraft script setCameraMaxDistance
 ```
 # Changes
 - 4.8.0
-  - Added the function.
+  - Added Main Tick Function Script
