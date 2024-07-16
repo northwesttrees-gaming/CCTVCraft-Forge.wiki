@@ -36,4 +36,4 @@ execute as @a if score @s cctvcraftRecipe08 matches 1.. run recipe give @s cctvc
 ```
 # Changes
 - 4.8.0
-  - Added Recipe Unlocker Reward Script
+  - Added Recipe Unlocker Reward Function Script
