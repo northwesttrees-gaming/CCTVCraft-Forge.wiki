@@ -69,7 +69,10 @@ The block uses the following Forge NBT tags.
 
 # Changes
 - 4.8.0
+  - Added proper blockstate support. The double block will auto-convert to the new blockstate in this version.
   - Fixed an issue where barbed wire was not listed in the item tag.
+  - Updated procedures to use blockstates instead of replacing blocks.
+  - Updated crafting recipe output amount from 8 to 4.
   - Updated crafting recipe to use Aluminum Wire now.
   - Updated the block's texture again.
 - 4.6.0
