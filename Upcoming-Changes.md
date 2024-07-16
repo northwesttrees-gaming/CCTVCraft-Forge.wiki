@@ -18,6 +18,7 @@ You can give feedback on the discussions under [feedback](https://github.com/nor
 - Added config file for mod settings such as jammer distance and other things based on gamerules before this update.
 - Added items for Aluminum Nuggets, Aluminum Plates, Aluminum Wire and Copper Plates.
 - Added jammer support for drone blocks.
+- Changed the amount of Barbed Wire the player gets when crafting the block from 8 to 4.
 - Readded lens item to fix spelling error from 'lense' to 'lens'.
 - Readded some blocks and items from 4.7.0.
 - Reworked Aluminum Ore generation.
