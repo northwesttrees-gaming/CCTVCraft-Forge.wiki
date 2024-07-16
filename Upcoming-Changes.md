@@ -12,11 +12,12 @@ You can give feedback on the discussions under [feedback](https://github.com/nor
 - Had to roll back workspace to 4.5.0.
 - Added Aluminum Helmet, Chestplate, Leggings, and Boots.
 - Added Aluminum Axe, Fishing Rod, Hoe, Pickaxe, Shovel, and Sword.
+- Added blockstate support for Solar Panels, Monitors, Camera Block, Ceiling Camera, Small Camera and Barbed Wire.
 - Added CCTVCraft command to help relieve some of the TPS lag.
 - Added config file for ore distribution so mod packs have better control over ore generation.
+- Added config file for mod settings such as jammer distance and other things based on gamerules before this update.
 - Added items for Aluminum Nuggets, Aluminum Plates, Aluminum Wire and Copper Plates.
 - Added jammer support for drone blocks.
-- Added block state support for Solar Panels, Monitors, Camera Block, Ceiling Camera, and Small Camera.
 - Readded lens item to fix spelling error from 'lense' to 'lens'.
 - Readded some blocks and items from 4.7.0.
 - Reworked Aluminum Ore generation.
