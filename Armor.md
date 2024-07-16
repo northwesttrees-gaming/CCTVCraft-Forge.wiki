@@ -1,3 +1,11 @@
-| 👑 Head | 👕 Chest | 👖 Legs | 🥾 Feet |
-| --- | --- | --- | --- |
-| Aluminum Helmet | Aluminum Chestplate | Aluminum Leggings | Aluminum Boots |
+# 👑 Head
+- Aluminum Helmet
+
+# 👕 Chest
+- Aluminum Chestplate
+
+# 👖 Legs
+- Aluminum Leggings
+
+# 🥾 Feet
+- Aluminum Boots
