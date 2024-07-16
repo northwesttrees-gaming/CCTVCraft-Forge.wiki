@@ -25,6 +25,9 @@ scoreboard objectives add cctvcraftRecipe01 minecraft.mined:cctvcraft.aluminum_o
 # | Sets up recipe triggers for when a ITEM IS USED | minecraft.used:namespace.registry
 ```
 
+# Related Pages
+- [Scoreboards](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Scoreboards)
+
 # Changes
 - 4.8.0
-  - Added Recipe Unlocker Boot Script
+  - Added Recipe Unlocker Boot Function Script
