@@ -16,5 +16,8 @@ Future versions of the mod will only support NeoForge.
 - And more to follow!
 
 # Pages
-- Aluminum Block
+- [Aluminum Block](https://github.com/northwesttrees-gaming/CCTVCraft-Forge/wiki/Aluminum-Block)
 - Aluminum Copper Cable
+- Raw Aluminum Block
+- Raw Aluminum
+- 
